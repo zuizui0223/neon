@@ -1,0 +1,20 @@
+name: NEON Yang longitudinal seed networks V34 source
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-yang-source-v34.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 analysis/audit_neon_yang_source_v34.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yang-source-v34
+          path: build/neon_yang_source_v34.json
+          if-no-files-found: error
