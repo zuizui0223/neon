@@ -1,0 +1,83 @@
+name: Seasonal realized diet source audit
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-realized-diet-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u, pathlib, json, hashlib, tarfile, io, xml.etree.ElementTree as ET, re
+          root=pathlib.Path('build')
+          def get(url,cap=20_000_000):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'NEON source audit 1.0'}),timeout=25) as r:
+                  b=r.read(cap+1)
+              if len(b)>cap: raise ValueError('size cap')
+              return b
+          def save(name,b):
+              (root/name).write_bytes(b)
+              return {'file':name,'size':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+          results=[]
+          # Public author-linked filtered diet repository, not raw sequencing archive.
+          r={'source':'Neby et al 2024 filtered data','doi':'10.1002/ece3.11227'}
+          results.append(r)
+          try:
+              p='https://gitlab.com/api/v4/projects/rodent%2Fdiet'
+              b=get(p,1_000_000);meta=json.loads(b);r['metadata']=save('neby_project.json',b)
+              assert meta['path_with_namespace']=='rodent/diet'
+              b=get(p+'/repository/commits/'+meta['default_branch'],1_000_000)
+              sha=json.loads(b)['id'];r['commit']=sha
+              b=get(p+'/repository/archive.tar.gz?sha='+sha,30_000_000)
+              r['archive']=save('neby_filtered.tar.gz',b)
+              with tarfile.open(fileobj=io.BytesIO(b),mode='r:gz') as t:
+                  m=t.getmembers();r['members']=[{'name':x.name,'size':x.size} for x in m if x.isfile()][:200]
+                  r['previews']=[]
+                  for x in m:
+                      if not x.isfile() or x.size>10_000_000: continue
+                      if re.search(r'\.(csv|tsv|txt|r|md)$',x.name,re.I):
+                          f=t.extractfile(x); lines=f.read().decode('utf8',errors='replace').splitlines()
+                          r['previews'].append({'name':x.name,'n_lines':len(lines),'first_lines':[l[:500] for l in lines[:5]]})
+              r['status']='GO'
+          except Exception as e:r.update(status='STOP',error=str(e))
+          # Extract public author-published qPCR selection tables, not invented individual diets.
+          r={'source':'Dell Agnello et al 2019 article tables','doi':'10.1038/s41598-019-50676-1'}
+          results.append(r)
+          try:
+              b=get('https://www.ebi.ac.uk/europepmc/webservices/rest/MED/31575940/fullTextXML',4_000_000)
+              # use the canonical PMC ID if this endpoint does not yield article XML
+              d=ET.fromstring(b)
+              if not d.findall('.//table-wrap'): raise ValueError('no tables')
+          except Exception:
+              try:
+                  b=get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6773709/fullTextXML',4_000_000); d=ET.fromstring(b)
+              except Exception as e:r.update(status='STOP',error=str(e));d=None
+          if d is not None:
+              try:
+                  assert any('10.1038/s41598-019-50676-1' in ''.join(x.itertext()) for x in d.findall('.//article-id'))
+                  r['xml']=save('savi_article.xml',b)
+                  tabs=[]
+                  for t in d.findall('.//table-wrap'):
+                      caption=' '.join(''.join(t.find('caption').itertext()).split()) if t.find('caption') is not None else ''
+                      lab=''.join(t.find('label').itertext()) if t.find('label') is not None else ''
+                      rr=[[' '.join(''.join(c.itertext()).split()) for c in tr if c.tag in ('td','th')] for tr in t.findall('.//tr')]
+                      tabs.append({'label':lab,'caption':caption,'rows':rr,'attributes':[[c.attrib for c in tr if c.tag in ('td','th')] for tr in t.findall('.//tr')]})
+                  assert tabs
+                  r['tables']=tabs;r['status']='GO'
+              except Exception as e:r.update(status='STOP',error=str(e))
+          (root/'receipt.json').write_text(json.dumps(results,indent=2,ensure_ascii=False))
+          print(json.dumps(results,indent=2,ensure_ascii=False))
+          if not any(r['status']=='GO' for r in results):raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seasonal-realized-diet-source-v1
+          path: build/
+          if-no-files-found: error
