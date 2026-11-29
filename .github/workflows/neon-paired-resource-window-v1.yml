@@ -1,0 +1,79 @@
+name: Paired annual resource window V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-paired-resource-window-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rothwald-longterm-source
+          run-id: 46314191992
+          github-token: ${{ github.token }}
+          path: austria
+      - uses: actions/download-artifact@v4
+        with:
+          name: paired-resource-roster-audit
+          run-id: 46314283647
+          github-token: ${{ github.token }}
+          path: table
+      - run: python -m pip install openpyxl
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import pathlib,hashlib,zipfile,csv,json,openpyxl,statistics as st,math,collections
+          root=pathlib.Path('table');out=pathlib.Path('build')
+          def rows(name):
+              with (root/('holt_'+name)).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
+          a=next(pathlib.Path('austria').glob('26426186_*'))
+          assert hashlib.sha256(a.read_bytes()).hexdigest()=='fd23922462b6eb73ac7ca83c156a8f8cafa5b02e1b57eef9d0164b70ca10139e'
+          book=openpyxl.load_workbook(a,read_only=False,data_only=True)
+          matrix=[]
+          for sh in book:
+              mat=list(sh.values)
+              matrix.append({'sheet':sh.title,'dimensions':[sh.max_row,sh.max_column],'first_rows':mat[:6],'last_rows':mat[-2:]})
+              with (out/('austria_sheet_'+str(len(matrix))+'.csv')).open('w',newline='',encoding='utf8') as f:csv.writer(f).writerows(mat)
+          book.close()
+          s=rows('seeds83_20_year_sp_wide2.csv');m=rows('mice83_21_tr_bm_aug.csv')
+          S={int(r['year']):int(r['RO'])/(14.5 if int(r['year'])<1988 else 25.588 if int(r['year'])<=1990 else 11.088) for r in s}
+          M={int(r['year']):int(r['nind']) for r in m}
+          assert len(S)==len(s)==37 and len(M)==len(m)==39 and set(M)==set(range(1983,2022))
+          assert all(v>=0 for v in S.values()) and all(v>0 for v in M.values())
+          assert all(r['month']=='AUG' for r in m)
+          # Use labels only: not interpret offset as physiological lag until raw seed-year convention is confirmed.
+          # Fixed common-year support for comparing literal year vs next year mouse counts.
+          years=sorted(y for y in S if y in M and y+1 in M)
+          def ranks(v):
+              return [(sum(x<z for x in v)+(sum(x==z for x in v)-1)/2)/(len(v)-1) for z in v]
+          def summary(ys):
+              ss=[S[y] for y in ys]; rr=ranks(ss)
+              report={'n':len(ys),'years':ys,'zero_seed_years':[y for y in ys if S[y]==0]}
+              for shift in [0,1]:
+                  mm=[M[y+shift] for y in ys];mr=ranks(mm);delta=[a-b for a,b in zip(rr,mr)]
+                  report[str(shift)]={'spearman':st.correlation(rr,mr),'mean_abs_rank_gap':st.mean(map(abs,delta)),
+                    'resource_high_consumer_low_years':[y for y,a,b in zip(ys,rr,mr) if a>=.75 and b<=.25],
+                    'resource_low_consumer_high_years':[y for y,a,b in zip(ys,rr,mr) if a<=.25 and b>=.75],
+                    'ratio_zero_years':sum(x==0 for x in ss)}
+              return report
+          allreport=summary(years);sensitivity=summary([y for y in years if y>=1991])
+          with (out/'holt_annual.csv').open('w',newline='') as f:
+              w=csv.writer(f);w.writerow(['seed_table_year','seed_density','mice_same_label','mice_next_label'])
+              w.writerows((y,S[y],M[y],M[y+1]) for y in years)
+          # Keep complete original coding evidence near the effect.
+          code=(root/'holt_1_DataOrg.R').read_text(encoding='utf-8-sig').splitlines()
+          code_excerpt=[f'{i+1}: {l}' for i,l in enumerate(code) if i>=520 or 'lag(' in l or 'lead(' in l]
+          report={'scope':'exploratory label-offset descriptive analysis; not true per-capita food or observed fate; no p-value; no post hoc lag selection','holt':allreport,'holt_after_protocol_change':sensitivity,'absent_seed_years':sorted(set(range(1983,2021))-set(S)),'austria_matrix_audit':matrix,'holt_year_alignment_code':code_excerpt}
+          (out/'receipt.json').write_text(json.dumps(report,indent=2,default=str));print(json.dumps(report,indent=2,default=str))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-resource-window-v1
+          path: build/
+          if-no-files-found: error
