@@ -1,4 +1,4 @@
-name: NEON ScienceDB ordinary public UI V34c
+name: NEON ScienceDB ordinary public UI V34d
 on:
   push:
     branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
@@ -8,10 +8,13 @@ permissions:
   contents: read
 jobs:
   source:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: pip install playwright==1.51.0 openpyxl==3.1.5
       - run: python3 -m playwright install chromium
       - run: python3 analysis/diagnose_neon_yang_ui_v34c.py
