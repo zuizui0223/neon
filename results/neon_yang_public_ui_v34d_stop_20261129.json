@@ -1,0 +1,18 @@
+{
+  "status": "STOP_PUBLIC_UI",
+  "source_outcomes_opened": false,
+  "dataset_doi": "10.57760/sciencedb.j00001.00471",
+  "reason": "TimeoutError: expected dataset title not visible within 20000ms after navigation",
+  "boundary": "Browser reached execution but failed the identity visibility gate before any download click. No access refusal or login requirement established. No original data accepted, no biological effect.",
+  "provenance": {
+    "analysis_commit": "823c01873c3c500208797439eadc14f21e9011c0",
+    "initial_install_failure_run": 46273424864,
+    "initial_install_failure": "Playwright 1.51.0 does not support ubuntu26.04-x64",
+    "repaired_run_id": 46273504681,
+    "job_id": 141379453505,
+    "artifact_id": 15314699125,
+    "artifact_zip_sha256_reported": "d78b6547dc62e56190eda6825d34dff086968b5c824b9d82f9d0e7cd72b0bdae",
+    "receipt_from_stdout": true,
+    "zip_bytes_independently_verified": false
+  }
+}
