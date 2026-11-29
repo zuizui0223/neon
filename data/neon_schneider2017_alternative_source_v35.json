@@ -1,0 +1,60 @@
+{
+  "status": "ALTERNATIVE_IDENTIFIED_RAW_NOT_RETRIEVED",
+  "blocked_source": {
+    "doi": "10.57760/sciencedb.j00001.00471",
+    "prior_closure": "405433181162f66581c259f367c3c57f17ae6781",
+    "user_reports_download_failed": true,
+    "decision": "HOLD_NO_MORE_AUTOMATED_RETRIES"
+  },
+  "alternative": {
+    "paper_doi": "10.1111/1365-2664.12886",
+    "data_doi": "10.5061/dryad.d3m23",
+    "paper_year": 2017,
+    "region": "Ontario, Canada, restored prairie",
+    "dataset_landing": "https://datadryad.org/dataset/doi%3A10.5061/dryad.d3m23",
+    "publisher": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.12886",
+    "published_support": {
+      "months": 12,
+      "offered_plant_species": 7,
+      "scat_DNA_pooled_samples": 60,
+      "rodent_captures": 228,
+      "marked_individuals": 87,
+      "captive_individuals": 4
+    },
+    "roster": [
+      [
+        "12MonthSeedRemoval.xls",
+        "143.87 KB"
+      ],
+      [
+        "CaptiveTrialSeedlingDamage.csv",
+        "1.46 KB"
+      ],
+      [
+        "CaptiveTrialSeedRemoval.csv",
+        "7.55 KB"
+      ],
+      [
+        "DNAInstancesDetected.xls",
+        "37.38 KB"
+      ],
+      [
+        "DNARatioData.csv",
+        "1.02 KB"
+      ],
+      [
+        "ExclosureAbundanceRichnessData.csv",
+        "2.07 KB"
+      ],
+      [
+        "RodentPopSizeVsSeedRemoval.xlsx",
+        "18.84 KB"
+      ],
+      [
+        "RodentPopSugarMapleRemovalWeaselPop.xlsx",
+        "9.18 KB"
+      ]
+    ],
+    "boundary": "One annual cycle; cafeteria trials standardized offers of seven native species, five seeds per species; scat pooled across rodents, cannot infer individual or species-specific diet or match experimental seeds to scat. Natural seed availability not directly quantified for native and oldfield plants; no population density or true resource choice inferred from captures alone. Original paper already reports seasonal diet variation, consistent seed preferences, and selective suppression. No new empirical outcomes. Original files and schema not verified; no repeat automated Dryad downloads after earlier HTTP403 STOPs."
+  }
+}
