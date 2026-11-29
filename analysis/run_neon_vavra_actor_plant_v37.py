@@ -35,7 +35,7 @@ def dec(a,b):
     out=[]
     for i,p in enumerate(PLANTS):
         I=F(M1-M0)*(P0[i]+P1[i])/2;A=F(M0+M1,2)
-        c=[q[0][i] for q in corners];b=[q[1][i] for q in corners]
+        c=[q[0][i] for q in corners];within=[q[1][i] for q in corners]
         # Dominance in absolute contributions is identified by checking the
         # 1-D interval and any interior zero of either term. C+B is fixed.
         delta=P1[i]-P0[i];lo,hi=min(c),max(c)
@@ -44,11 +44,11 @@ def dec(a,b):
         dom="actor_weight" if min(dd)>0 else "within_actor" if max(dd)<0 else "unresolved_or_equal"
         out.append({"plant":p,"count0":sum(a[g][i] for g in ACTORS),"count1":sum(b[g][i] for g in ACTORS),
           "share0":float(P0[i]),"share1":float(P1[i]),"delta_share":float(delta),
-          "actor_weight_share_component":bounds(c),"within_actor_share_component":bounds(b),
+          "actor_weight_share_component":bounds(c),"within_actor_share_component":bounds(within),
           "intensity_count_component":float(I),"actor_weight_count_component":bounds([A*x for x in c]),
-          "within_actor_count_component":bounds([A*x for x in b]),
+          "within_actor_count_component":bounds([A*x for x in within]),
           "absolute_share_component_dominance":dom})
-        require(all(I+A*(x+y)==out[-1]["count1"]-out[-1]["count0"] for x,y in zip(c,b)),"count identity")
+        require(all(I+A*(x+y)==out[-1]["count1"]-out[-1]["count0"] for x,y in zip(c,within)),"count identity")
     return {"total0":M0,"total1":M1,"active_actors":active,"unknown_actor_session_simplexes":[list(x) for x in unknown],"n_vertices":len(corners),
       "actor_weights0":{g:float(w0[g]) for g in active},"actor_weights1":{g:float(w1[g]) for g in active},
       "actor_plant_shares0":{g:[float(x) for x in pp[0][g]] if pp[0][g] is not None else None for g in active},

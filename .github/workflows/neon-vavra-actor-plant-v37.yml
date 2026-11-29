@@ -1,4 +1,4 @@
-name: NEON Vavra actor plant seasonal allocation V37
+name: NEON Vavra actor plant seasonal allocation V37b
 on:
   push:
     branches: [analysis/seasonal-seed-fate-stage-v1-20261125]

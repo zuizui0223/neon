@@ -1,0 +1,19 @@
+{
+  "status": "STOP_COMPUTATION_AFTER_SOURCE_VALIDATION",
+  "reason": "TypeError: list indices must be integers or slices, not str; local variable b shadowed second phase count map in dec()",
+  "source_support": {
+    "actor_rows": 504,
+    "tray_rows": 168,
+    "sites": 14,
+    "total_handled": 259,
+    "actor_tray_mismatches": 0
+  },
+  "contrast_scored": false,
+  "provenance": {
+    "analysis_commit": "a5ad2a225c73f8f87dfb886284cc8c76303ddbdd",
+    "run_id": 46280168224,
+    "job_id": 141400307383,
+    "artifact_id": 15317716437,
+    "artifact_zip_sha256_reported": "ea7c18d6172c0e144d3e8dac265e28636d180aa09c40e321394c0f90483e9ed6"
+  }
+}
