@@ -1,0 +1,56 @@
+name: Rothwald long term paired resource source
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-rothwald-longterm-source.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,json,pathlib,hashlib,zipfile,io,csv
+          root=pathlib.Path('build')
+          def get(url,cap):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'NEON source audit 1.0'}),timeout=20) as r: b=r.read(cap+1)
+              if len(b)>cap: raise ValueError('size cap')
+              return b
+          article=13860167
+          rec={'scope':'inventory only; no effect','article':article,'files':[]}
+          try:
+              vers=json.loads(get(f'https://api.figshare.com/v2/articles/{article}/versions',2000000))
+              v=max(x['version'] for x in vers);rec['version']=v
+              raw=get(f'https://api.figshare.com/v2/articles/{article}/versions/{v}',2000000)
+              (root/'metadata.json').write_bytes(raw);meta=json.loads(raw)
+              rec.update(title=meta['title'],doi=meta['doi'])
+              for f in meta['files']:
+                  r={'id':f['id'],'name':f['name'],'size':f['size']};rec['files'].append(r)
+                  try:
+                      assert 0<f['size']<=30_000_000
+                      b=get(f.get('downloadUrl') or f['download_url'],30_000_000)
+                      assert len(b)==f['size']
+                      md5=f.get('computed_md5') or f.get('supplied_md5')
+                      if md5: assert hashlib.md5(b).hexdigest()==md5
+                      r['sha256']=hashlib.sha256(b).hexdigest()
+                      p=root/f"{f['id']}_{pathlib.Path(f['name']).name}";p.write_bytes(b)
+                      if zipfile.is_zipfile(io.BytesIO(b)):
+                          with zipfile.ZipFile(io.BytesIO(b)) as z:r['members']=[{'name':x.filename,'size':x.file_size} for x in z.infolist()[:100]]
+                      elif p.suffix.lower() in ('.csv','.tsv','.txt','.r','.md'): r['first_lines']=b.decode('utf-8-sig',errors='replace').splitlines()[:10]
+                      r['status']='VERIFIED_BYTES'
+                  except Exception as e:r.update(status='STOP',error=str(e))
+              rec['status']='GO' if rec['files'] and all(r['status']=='VERIFIED_BYTES' for r in rec['files']) else 'STOP'
+          except Exception as e:rec.update(status='STOP',error=str(e))
+          (root/'receipt.json').write_text(json.dumps(rec,indent=2,ensure_ascii=False));print(json.dumps(rec,indent=2,ensure_ascii=False))
+          if rec['status']!='GO':raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rothwald-longterm-source
+          path: build/
+          if-no-files-found: error
