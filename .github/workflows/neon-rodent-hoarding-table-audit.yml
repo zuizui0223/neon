@@ -1,0 +1,69 @@
+name: Rodent hoarding table audit
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-rodent-hoarding-table-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-source-v1
+          run-id: 46273616274
+          github-token: ${{ github.token }}
+          path: input
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import pathlib, zipfile, xml.etree.ElementTree as ET, csv, hashlib, json, re, collections
+          root=pathlib.Path('input')
+          h=next(root.glob('35866991_*')); c=next(root.glob('27703263_*'))
+          for p,digest in [(h,'a325c626c3ec44389f4a4be9c26c30d73ee2f0721464c53c96f1aa183cd07ad7'),(c,'14ace2dff03b71c20dc923a9eb293aaadc29934e21c6f11fa30d1b70e5abab92')]:
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest
+          ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
+          with zipfile.ZipFile(h) as z: doc=ET.fromstring(z.read('word/document.xml'))
+          def norm(x): return ' '.join(x.replace('_',' ').split()).casefold()
+          def cell(t): return ' '.join(''.join(n.itertext()) for n in t.findall('.//w:t',ns)).strip()
+          with c.open(encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
+          index=collections.defaultdict(set)
+          for i,r in enumerate(rows):
+              if r['order'].casefold()!='rodentia': continue
+              for k in ['iucn2020_binomial','phylacine_binomial']:
+                  if r[k]: index[norm(r[k])].add(i)
+          out={'scope':'table extraction and exact-name support only; no effect fit','tables':[], 'combine_rows':len(rows)}
+          for ti,table in enumerate(doc.findall('.//w:tbl',ns),1):
+              mat=[[cell(tc) for tc in tr.findall('w:tc',ns)] for tr in table.findall('w:tr',ns)]
+              with open(f'build/table_{ti}.csv','w',newline='',encoding='utf8') as f: csv.writer(f).writerows(mat)
+              report={'table':ti,'rows':len(mat),'first_rows':mat[:4],'row_widths':dict(collections.Counter(map(len,mat)))}
+              matched=[]; unmatch=[]; ambig=[]; candidate=[]
+              for ri,r in enumerate(mat,1):
+                  labels=[(j,v) for j,v in enumerate(r) if v in {'S','L','SL'}]
+                  names=[(j,v) for j,v in enumerate(r) if re.fullmatch(r'[A-Z][a-z]+[ _]+[a-z][a-z-]+',v)]
+                  if len(labels)!=1 or len(names)!=1: continue
+                  v=names[0][1]; label=labels[0][1]; candidate.append((v,label))
+                  ids=index.get(norm(v),set())
+                  if len(ids)==1:
+                      row=rows[next(iter(ids))]
+                      matched.append({'row':ri,'source_name':v,'label':label,'combine_name':row['iucn2020_binomial'],'family':row['family'],'hibernation_torpor':row['hibernation_torpor'],'adult_mass_g':row['adult_mass_g'],'det_seed':row['det_seed'],'trophic_level':row['trophic_level']})
+                  elif len(ids)>1: ambig.append(v)
+                  else: unmatch.append(v)
+              report.update({'candidate_rows':len(candidate),'candidate_unique_names':len({norm(x[0]) for x in candidate}),'label_counts':dict(collections.Counter(x[1] for x in candidate)),'matched_rows':len(matched),'unmatched':unmatch,'ambiguous':ambig,'hibernation_value_inventory':dict(collections.Counter(x['hibernation_torpor'] for x in matched))})
+              if matched:
+                  with open(f'build/table_{ti}_exact_join.csv','w',newline='',encoding='utf8') as f:
+                      writer=csv.DictWriter(f,fieldnames=list(matched[0]));writer.writeheader();writer.writerows(matched)
+              out['tables'].append(report)
+          out['paragraphs']=[cell(p) for p in doc.findall('w:body/w:p',ns) if cell(p)]
+          pathlib.Path('build/audit.json').write_text(json.dumps(out,indent=2,ensure_ascii=False))
+          print(json.dumps(out,indent=2,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rodent-hoarding-table-audit
+          path: build/
+          if-no-files-found: error
