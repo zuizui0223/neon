@@ -1,0 +1,38 @@
+name: Rodent hoarding temporal reference roster
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-rodent-hoarding-temporal-roster.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-physiology-bridge
+          run-id: 46273987290
+          github-token: ${{ github.token }}
+          path: input
+      - run: cat input/candidate_reference_titles.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-table-audit
+          run-id: 46273831490
+          github-token: ${{ github.token }}
+          path: table
+      - shell: bash
+        run: |
+          python - <<'PY'
+          import csv,re,collections
+          rows=list(csv.DictReader(open('table/table_1.csv',encoding='utf8')))
+          cand={int(x) for x in re.findall(r'^\[(\d+)\]',open('input/candidate_reference_titles.txt').read(),re.M)}
+          for r in rows:
+              ids=set()
+              for a,b in re.findall(r'(\d+)(?:\s*[-–]\s*(\d+))?',r['Reference behavior']):
+                  ids.update(range(int(a),int(b or a)+1))
+              if ids&cand: print(r['Scientific name'],r['Hoarding behavior'],sorted(ids&cand))
+          PY
