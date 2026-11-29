@@ -1,0 +1,331 @@
+{
+  "status": "TEMPORAL_LABEL_DIAGNOSTIC",
+  "effect_opened": false,
+  "seed_header": [
+    "tray_id",
+    "2018-08-20 00:00:00",
+    "2018-09-04 00:00:00",
+    "2018-09-18 00:00:00",
+    "2018-10-01 00:00:00",
+    "2018-10-13 00:00:00",
+    "2018-10-29 00:00:00",
+    "2018-11-13 00:00:00",
+    "2018-11-25 00:00:00",
+    "2018-12-11 00:00:00",
+    "2018-12-25 00:00:00",
+    "2018-01-06 00:00:00",
+    "2018-01-29 00:00:00",
+    "2018-02-19 00:00:00",
+    "2018-03-08 00:00:00",
+    "2018-03-25 00:00:00"
+  ],
+  "seed_tray_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+  ],
+  "seed_nonempty_counts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "camera_year_month_rows": [
+    [
+      "Frequency of Species Visit to Seed Trays",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "2016",
+      null,
+      null,
+      null,
+      null,
+      "2017",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "Jan",
+      "Feb",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "Aug",
+      "Sept",
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "March",
+      "April",
+      "Total"
+    ]
+  ],
+  "camera_taxa": [
+    {
+      "row": 4,
+      "scientific": "Catharus guttacus",
+      "common": "Hermit thrush",
+      "nonblank_month_cells": 5
+    },
+    {
+      "row": 5,
+      "scientific": "Sitta carolinensus",
+      "common": "Nuthatch",
+      "nonblank_month_cells": 2
+    },
+    {
+      "row": 6,
+      "scientific": "Spinus psaltria",
+      "common": "Goldfinch",
+      "nonblank_month_cells": 1
+    },
+    {
+      "row": 7,
+      "scientific": "Junco hyemalus",
+      "common": "Dark Eye Junco",
+      "nonblank_month_cells": 3
+    },
+    {
+      "row": 8,
+      "scientific": "Dipodomys californicus",
+      "common": "Kangaroo rat",
+      "nonblank_month_cells": 2
+    },
+    {
+      "row": 9,
+      "scientific": "Passer domesticus",
+      "common": "English sparrow",
+      "nonblank_month_cells": 2
+    },
+    {
+      "row": 10,
+      "scientific": "Prenolepis imparis and Veromessor sp. ",
+      "common": "Smooth Harvester Ant or False Honey Pot Ant",
+      "nonblank_month_cells": 3
+    },
+    {
+      "row": 11,
+      "scientific": "Peromyscus maniculatus",
+      "common": "Deer Mouse",
+      "nonblank_month_cells": 5
+    },
+    {
+      "row": 12,
+      "scientific": "Neotoma cinerea",
+      "common": "Bushy tailed wood rat",
+      "nonblank_month_cells": 4
+    },
+    {
+      "row": 13,
+      "scientific": "Pecile rufensens",
+      "common": "Chestnut-backed chickadee",
+      "nonblank_month_cells": 2
+    },
+    {
+      "row": 14,
+      "scientific": "Melazone crisalis",
+      "common": "California Towhee",
+      "nonblank_month_cells": 1
+    },
+    {
+      "row": 15,
+      "scientific": "Zonotrichia atricapilla",
+      "common": "Gold Crowned Sparrow",
+      "nonblank_month_cells": 2
+    }
+  ],
+  "camera_notes": [
+    {
+      "row": 19,
+      "labels": [
+        "Note: Hermit Thrush eats insects primarily except in winter when they change their diet to seeds and fruit"
+      ]
+    },
+    {
+      "row": 20,
+      "labels": [
+        "Note 2: Counts for February do not include Hermit Thrush bathing at seed station ( total 21 visits)"
+      ]
+    },
+    {
+      "row": 24,
+      "labels": [
+        "Passerines"
+      ]
+    },
+    {
+      "row": 25,
+      "labels": [
+        "Aug",
+        "Sept",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "March",
+        "April",
+        " "
+      ]
+    },
+    {
+      "row": 26,
+      "labels": [
+        "Catharus guttacus",
+        "Hermit thrush"
+      ]
+    },
+    {
+      "row": 27,
+      "labels": [
+        "Sitta carolinensus",
+        "Nuthatch"
+      ]
+    },
+    {
+      "row": 28,
+      "labels": [
+        "Spinus psaltria",
+        "Goldfinch"
+      ]
+    },
+    {
+      "row": 29,
+      "labels": [
+        "Junco hyemalus",
+        "Dark Eye Junco"
+      ]
+    },
+    {
+      "row": 30,
+      "labels": [
+        "Passer domesticus",
+        "English sparrow"
+      ]
+    },
+    {
+      "row": 31,
+      "labels": [
+        "Pecile rufensens",
+        "Chestnut-backed chickadee"
+      ]
+    },
+    {
+      "row": 32,
+      "labels": [
+        "Melazone crisalis",
+        "California Towhee"
+      ]
+    },
+    {
+      "row": 33,
+      "labels": [
+        "Zonotrichia atricapilla",
+        "Gold Crowned Sparrow"
+      ]
+    },
+    {
+      "row": 36,
+      "labels": [
+        "Rodents"
+      ]
+    },
+    {
+      "row": 37,
+      "labels": [
+        "Aug",
+        "Sept",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "March",
+        "April"
+      ]
+    },
+    {
+      "row": 38,
+      "labels": [
+        "Dipodomys californicus",
+        "Kangaroo rat"
+      ]
+    },
+    {
+      "row": 39,
+      "labels": [
+        "Peromyscus maniculatus",
+        "Deer Mouse"
+      ]
+    },
+    {
+      "row": 40,
+      "labels": [
+        "Neotoma cinerea",
+        "Bushy tailed wood rat"
+      ]
+    }
+  ],
+  "other_effort_sheet_labels": [],
+  "provenance": {
+    "run_id": 46272010431,
+    "job_id": 141374800329,
+    "artifact_id": 15314502148,
+    "artifact_zip_sha256_reported": "2df2377ebb01858aee8d08219d433a91fe2356597a08b68074af9e34c4d7ff53"
+  }
+}

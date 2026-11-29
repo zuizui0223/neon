@@ -1,0 +1,257 @@
+{
+  "status": "STOP_SOURCE_OR_SUPPORT",
+  "source_sha256": "99145a4a05e4c3df82081a22c042f711734b53d3aa8a16c3e5e8e5f48dd52234",
+  "effect_opened": false,
+  "equal_cells": 69,
+  "direct_uncached_references": [],
+  "unresolved_cells": [
+    {
+      "upper": "L4",
+      "lower": "E26",
+      "upper_record": 2,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N4",
+      "lower": "G26",
+      "upper_record": 33,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "O4",
+      "lower": "H26",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P4",
+      "lower": "I26",
+      "upper_record": 37,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "R4",
+      "lower": "K26",
+      "upper_record": 4,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "L5",
+      "lower": "E27",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N5",
+      "lower": "G27",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N6",
+      "lower": "G28",
+      "upper_record": 3,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N7",
+      "lower": "G29",
+      "upper_record": 27,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "O7",
+      "lower": "H29",
+      "upper_record": 34,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P7",
+      "lower": "I29",
+      "upper_record": 29,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "K9",
+      "lower": "D30",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "L9",
+      "lower": "E30",
+      "upper_record": 2,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "R9",
+      "lower": "K30",
+      "upper_record": null,
+      "lower_cached": 1,
+      "lower_formula_or_literal": 1,
+      "direct_formula": false
+    },
+    {
+      "upper": "N13",
+      "lower": "G31",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P13",
+      "lower": "I31",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "R14",
+      "lower": "K32",
+      "upper_record": 3,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "O15",
+      "lower": "H33",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P15",
+      "lower": "I33",
+      "upper_record": 2,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "L8",
+      "lower": "E38",
+      "upper_record": 10,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N8",
+      "lower": "G38",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "L11",
+      "lower": "E39",
+      "upper_record": 17,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "M11",
+      "lower": "F39",
+      "upper_record": 3,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N11",
+      "lower": "G39",
+      "upper_record": 30,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P11",
+      "lower": "I39",
+      "upper_record": 8,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "R11",
+      "lower": "K39",
+      "upper_record": 1,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "L12",
+      "lower": "E40",
+      "upper_record": 8,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "N12",
+      "lower": "G40",
+      "upper_record": 9,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "P12",
+      "lower": "I40",
+      "upper_record": 9,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    },
+    {
+      "upper": "R12",
+      "lower": "K40",
+      "upper_record": 4,
+      "lower_cached": null,
+      "lower_formula_or_literal": null,
+      "direct_formula": false
+    }
+  ],
+  "reason": "ValueError: duplicate table mismatch not explained by exact direct cell references",
+  "provenance": {
+    "analysis_commit": "e0d0b9b9a87b8e7cc69ca19fb870518692ca08bb",
+    "run_id": 46272461617,
+    "job_id": 141376191219,
+    "artifact_id": 15315011112,
+    "artifact_zip_sha256_reported": "6b17743a5ec5fae266f8d5466d080d57cbac7c11f4556c92fea9bd3337759b91"
+  }
+}

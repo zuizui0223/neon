@@ -1,0 +1,627 @@
+{
+  "status": "PUBLISHER_XLSX_SCHEMA_GO",
+  "source_doi": "10.1371/journal.pone.0250290.s001",
+  "publisher_url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0250290.s001&type=supplementary",
+  "effect_opened": false,
+  "bytes": 45576,
+  "sha256": "99145a4a05e4c3df82081a22c042f711734b53d3aa8a16c3e5e8e5f48dd52234",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "provider_checksum_available": false,
+  "sheets": [
+    {
+      "sheet": "Cover Sheet",
+      "rows": 3,
+      "columns": 9,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Supporting information:  PONE-D-20-35371 \"Extended seed rain period of Adenostoma fasciculatum impac"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Insects total_percent_consumed",
+      "rows": 16,
+      "columns": 2,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "date"
+            },
+            {
+              "col": 2,
+              "text": "percent_consumed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Insects percent_consumed",
+      "rows": 158,
+      "columns": 2,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "date"
+            },
+            {
+              "col": 2,
+              "text": "percent_consumed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Differential predation_test",
+      "rows": 7,
+      "columns": 4,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "tray_id"
+            },
+            {
+              "col": 2,
+              "text": "open_tray"
+            },
+            {
+              "col": 3,
+              "text": "elevated_cover"
+            },
+            {
+              "col": 4,
+              "text": "closed_tray"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Open vs Closed quadrats",
+      "rows": 13,
+      "columns": 5,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "tray_id"
+            },
+            {
+              "col": 2,
+              "text": "total_open_tray"
+            },
+            {
+              "col": 3,
+              "text": "total_closed_tray"
+            },
+            {
+              "col": 4,
+              "text": "delta"
+            },
+            {
+              "col": 5,
+              "text": "percent_consumed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Seedbank upper_2cm_germ",
+      "rows": 13,
+      "columns": 5,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "mt_george"
+            },
+            {
+              "col": 2,
+              "text": "del_valle"
+            },
+            {
+              "col": 3,
+              "text": "mmwd_1"
+            },
+            {
+              "col": 4,
+              "text": "mmwd_2"
+            },
+            {
+              "col": 5,
+              "text": "mt_diablo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Seedbank lower_3cm_germ",
+      "rows": 15,
+      "columns": 5,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "mt_george"
+            },
+            {
+              "col": 2,
+              "text": "del_valle"
+            },
+            {
+              "col": 3,
+              "text": "mmwd_1"
+            },
+            {
+              "col": 4,
+              "text": "mmwd_2"
+            },
+            {
+              "col": 5,
+              "text": "mt_diablo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Seedling rate stand age",
+      "rows": 3,
+      "columns": 6,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 2,
+              "text": "mt_george"
+            },
+            {
+              "col": 3,
+              "text": "del_valle"
+            },
+            {
+              "col": 4,
+              "text": "mmwd_1"
+            },
+            {
+              "col": 5,
+              "text": "mmwd_2"
+            },
+            {
+              "col": 6,
+              "text": "mt_diablo"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Rate"
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Age"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Seed Counts Final",
+      "rows": 13,
+      "columns": 16,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "tray_id"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Precip Temp",
+      "rows": 33,
+      "columns": 9,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Temperature and Precip Data "
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "labels": [
+            {
+              "col": 1,
+              "text": " "
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "labels": [
+            {
+              "col": 1,
+              "text": "https://wrcc.dri.edu/wwdt/time/"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "labels": [
+            {
+              "col": 3,
+              "text": "Year"
+            },
+            {
+              "col": 4,
+              "text": "Precip"
+            },
+            {
+              "col": 5,
+              "text": "% of Normal"
+            },
+            {
+              "col": 6,
+              "text": "Average Temp"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Mount Diablo"
+            },
+            {
+              "col": 9,
+              "text": "Average Annual Temperature"
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Marin Municipal"
+            },
+            {
+              "col": 9,
+              "text": "Average Annual Temperature"
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "labels": [
+            {
+              "col": 8,
+              "text": " "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Animal Frequency Visits",
+      "rows": 41,
+      "columns": 19,
+      "header_candidates": [
+        {
+          "row": 1,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Frequency of Species Visit to Seed Trays"
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "labels": [
+            {
+              "col": 3,
+              "text": "Jan"
+            },
+            {
+              "col": 4,
+              "text": "Feb"
+            },
+            {
+              "col": 5,
+              "text": "March"
+            },
+            {
+              "col": 6,
+              "text": "April"
+            },
+            {
+              "col": 7,
+              "text": "May"
+            },
+            {
+              "col": 8,
+              "text": "June"
+            },
+            {
+              "col": 9,
+              "text": "July"
+            },
+            {
+              "col": 10,
+              "text": "Aug"
+            },
+            {
+              "col": 11,
+              "text": "Sept"
+            },
+            {
+              "col": 12,
+              "text": "Oct"
+            },
+            {
+              "col": 13,
+              "text": "Nov"
+            },
+            {
+              "col": 14,
+              "text": "Dec"
+            },
+            {
+              "col": 15,
+              "text": "Jan"
+            },
+            {
+              "col": 16,
+              "text": "Feb"
+            },
+            {
+              "col": 17,
+              "text": "March"
+            },
+            {
+              "col": 18,
+              "text": "April"
+            },
+            {
+              "col": 19,
+              "text": "Total"
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Catharus guttacus"
+            },
+            {
+              "col": 2,
+              "text": "Hermit thrush"
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Sitta carolinensus"
+            },
+            {
+              "col": 2,
+              "text": "Nuthatch"
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Spinus psaltria"
+            },
+            {
+              "col": 2,
+              "text": "Goldfinch"
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Junco hyemalus"
+            },
+            {
+              "col": 2,
+              "text": "Dark Eye Junco"
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Dipodomys californicus"
+            },
+            {
+              "col": 2,
+              "text": "Kangaroo rat"
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Passer domesticus"
+            },
+            {
+              "col": 2,
+              "text": "English sparrow"
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Prenolepis imparis and Veromessor sp. "
+            },
+            {
+              "col": 2,
+              "text": "Smooth Harvester Ant or False Honey Pot Ant"
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Peromyscus maniculatus"
+            },
+            {
+              "col": 2,
+              "text": "Deer Mouse"
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Neotoma cinerea"
+            },
+            {
+              "col": 2,
+              "text": "Bushy tailed wood rat"
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Pecile rufensens"
+            },
+            {
+              "col": 2,
+              "text": "Chestnut-backed chickadee"
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Melazone crisalis"
+            },
+            {
+              "col": 2,
+              "text": "California Towhee"
+            }
+          ]
+        },
+        {
+          "row": 15,
+          "labels": [
+            {
+              "col": 1,
+              "text": "Zonotrichia atricapilla"
+            },
+            {
+              "col": 2,
+              "text": "Gold Crowned Sparrow"
+            }
+          ]
+        },
+        {
+          "row": 16,
+          "labels": [
+            {
+              "col": 2,
+              "text": "Total"
+            }
+          ]
+        },
+        {
+          "row": 19,
+          "labels": [
+            {
+              "col": 2,
+              "text": "Note: Hermit Thrush eats insects primarily except in winter when they change their diet to seeds and"
+            }
+          ]
+        },
+        {
+          "row": 20,
+          "labels": [
+            {
+              "col": 2,
+              "text": "Note 2: Counts for February do not include Hermit Thrush bathing at seed station ( total 21 visits)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "run_id": 46271893633,
+    "job_id": 141374434959,
+    "artifact_id": 15314402440,
+    "artifact_zip_sha256_reported": "a17eea306d1444924322b608df9ef9f44671d50d363e5e0855019c0c6c8d3801",
+    "temporary_download_url_omitted": true
+  }
+}
