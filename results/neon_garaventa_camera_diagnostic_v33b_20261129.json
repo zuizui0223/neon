@@ -1,0 +1,74 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "source_sha256": "99145a4a05e4c3df82081a22c042f711734b53d3aa8a16c3e5e8e5f48dd52234",
+  "months": [
+    "Aug",
+    "Sept",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "March",
+    "April"
+  ],
+  "guilds": {
+    "birds": {
+      "upper_table_monthly_recorded_visits": [
+        0,
+        1,
+        5,
+        0,
+        65,
+        36,
+        69,
+        0,
+        7
+      ],
+      "separate_table_monthly_recorded_visits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "different_cells": 19
+    },
+    "rodents": {
+      "upper_table_monthly_recorded_visits": [
+        0,
+        0,
+        35,
+        3,
+        40,
+        0,
+        17,
+        0,
+        5
+      ],
+      "separate_table_monthly_recorded_visits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "different_cells": 11
+    }
+  },
+  "provenance": {
+    "run_id": 46272344010,
+    "job_id": 141375831243,
+    "artifact_id": 15313859483,
+    "artifact_zip_sha256_reported": "11dce6b5046c59e3aa6745982b2a68cec78c99422578147c73b75ea1181d7f61"
+  },
+  "boundary": "Separate table almost entirely empty in data_only read. Blank interpreted as no recorded count for diagnostic only. Need original formula inspection, no actual zero inferred."
+}

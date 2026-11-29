@@ -1,0 +1,21 @@
+name: NEON Garaventa literal formula diagnosis V33c
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-garaventa-formula-v33c.yml'
+permissions:
+  contents: read
+jobs:
+  diagnosis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl==3.1.5
+      - run: python3 -m analysis.diagnose_neon_garaventa_formula_v33c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garaventa-formula-v33c
+          path: build/neon_garaventa_formula_v33c.json
+          if-no-files-found: error
