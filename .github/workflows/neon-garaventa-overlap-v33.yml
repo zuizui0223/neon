@@ -1,0 +1,21 @@
+name: NEON Garaventa month-label overlap V33
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-garaventa-overlap-v33.yml'
+permissions:
+  contents: read
+jobs:
+  overlap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl==3.1.5
+      - run: python3 -m analysis.run_neon_garaventa_timing_v33
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garaventa-overlap-v33
+          path: build/neon_garaventa_timing_v33.json
+          if-no-files-found: error
