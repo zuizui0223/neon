@@ -34,11 +34,12 @@ jobs:
               with (root/('holt_'+name)).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
           a=next(pathlib.Path('austria').glob('26426186_*'))
           assert hashlib.sha256(a.read_bytes()).hexdigest()=='fd23922462b6eb73ac7ca83c156a8f8cafa5b02e1b57eef9d0164b70ca10139e'
-          book=openpyxl.load_workbook(a,read_only=False,data_only=True)
+          book=openpyxl.load_workbook(a,read_only=True,data_only=True)
           matrix=[]
           for sh in book:
+              sh.reset_dimensions()
               mat=list(sh.values)
-              matrix.append({'sheet':sh.title,'dimensions':[sh.max_row,sh.max_column],'first_rows':mat[:6],'last_rows':mat[-2:]})
+              matrix.append({'sheet':sh.title,'dimensions':[len(mat),max(map(len,mat),default=0)],'first_rows':mat[:6],'last_rows':mat[-2:]})
               with (out/('austria_sheet_'+str(len(matrix))+'.csv')).open('w',newline='',encoding='utf8') as f:csv.writer(f).writerows(mat)
           book.close()
           s=rows('seeds83_20_year_sp_wide2.csv');m=rows('mice83_21_tr_bm_aug.csv')
