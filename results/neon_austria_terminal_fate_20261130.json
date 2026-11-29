@@ -1,0 +1,260 @@
+{
+  "status": "EXPLORATORY_MATCHED_METHOD_NATURAL_SEED_AGGREGATE",
+  "trials": {
+    "2012/13": {
+      "N": 99,
+      "seed_rain_beech": 7.15,
+      "seed_rain_three_species": 9.726,
+      "capture_records": 115,
+      "trap_nights": 300,
+      "catch_fraction": 0.38333333333333336,
+      "beech_per_unit_catch_index": 18.652173913043477,
+      "three_species_per_unit_catch_index": 25.37217391304348,
+      "fates": {
+        "germinated_ex": 0,
+        "germinated_in": 0,
+        "intact_ex": 0,
+        "intact_in": 0,
+        "missing_ex": 11,
+        "missing_in": 35,
+        "predated_ex": 21,
+        "predated_in": 32
+      },
+      "recorded_ex": 32,
+      "germinated": 0,
+      "predated": 53,
+      "missing": 46,
+      "intact_or_germinated": 0,
+      "confirmed_ex_germinated": 0,
+      "germination_lab_pct": null,
+      "bounds": {
+        "movement": [
+          0.32323232323232326,
+          0.6767676767676768
+        ],
+        "germination": [
+          0,
+          0.46464646464646464
+        ],
+        "predation": [
+          0.5353535353535354,
+          1
+        ],
+        "intact_or_germinated": [
+          0,
+          0.46464646464646464
+        ],
+        "moved_and_germinated": [
+          0,
+          0.46464646464646464
+        ]
+      }
+    },
+    "2018/19": {
+      "N": 180,
+      "seed_rain_beech": 59.2,
+      "seed_rain_three_species": 155.2,
+      "capture_records": 44,
+      "trap_nights": 500,
+      "catch_fraction": 0.088,
+      "beech_per_unit_catch_index": 672.7272727272727,
+      "three_species_per_unit_catch_index": 1763.6363636363635,
+      "fates": {
+        "germinated_ex": 0,
+        "germinated_in": 40,
+        "intact_ex": 0,
+        "intact_in": 29,
+        "missing_ex": 0,
+        "missing_in": 13,
+        "predated_ex": 36,
+        "predated_in": 62
+      },
+      "recorded_ex": 36,
+      "germinated": 40,
+      "predated": 98,
+      "missing": 13,
+      "intact_or_germinated": 69,
+      "confirmed_ex_germinated": 0,
+      "germination_lab_pct": 16,
+      "bounds": {
+        "movement": [
+          0.2,
+          0.2722222222222222
+        ],
+        "germination": [
+          0.2222222222222222,
+          0.29444444444444445
+        ],
+        "predation": [
+          0.5444444444444444,
+          0.6166666666666667
+        ],
+        "intact_or_germinated": [
+          0.38333333333333336,
+          0.45555555555555555
+        ],
+        "moved_and_germinated": [
+          0,
+          0.07222222222222222
+        ]
+      }
+    },
+    "2019/20": {
+      "N": 180,
+      "seed_rain_beech": 0,
+      "seed_rain_three_species": 0,
+      "capture_records": 183,
+      "trap_nights": 500,
+      "catch_fraction": 0.366,
+      "beech_per_unit_catch_index": 0,
+      "three_species_per_unit_catch_index": 0,
+      "fates": {
+        "germinated_ex": 0,
+        "germinated_in": 0,
+        "intact_ex": 0,
+        "intact_in": 0,
+        "missing_ex": 12,
+        "missing_in": 15,
+        "predated_ex": 115,
+        "predated_in": 38
+      },
+      "recorded_ex": 127,
+      "germinated": 0,
+      "predated": 153,
+      "missing": 27,
+      "intact_or_germinated": 0,
+      "confirmed_ex_germinated": 0,
+      "germination_lab_pct": null,
+      "bounds": {
+        "movement": [
+          0.7055555555555556,
+          0.7888888888888889
+        ],
+        "germination": [
+          0,
+          0.15
+        ],
+        "predation": [
+          0.85,
+          1
+        ],
+        "intact_or_germinated": [
+          0,
+          0.15
+        ],
+        "moved_and_germinated": [
+          0,
+          0.15
+        ]
+      }
+    },
+    "2020/21": {
+      "N": 180,
+      "seed_rain_beech": 543,
+      "seed_rain_three_species": 547.4472,
+      "capture_records": 59,
+      "trap_nights": 500,
+      "catch_fraction": 0.118,
+      "beech_per_unit_catch_index": 4601.6949152542375,
+      "three_species_per_unit_catch_index": 4639.3830508474575,
+      "fates": {
+        "germinated_ex": 0,
+        "germinated_in": 2,
+        "intact_ex": 14,
+        "intact_in": 43,
+        "missing_ex": 3,
+        "missing_in": 14,
+        "predated_ex": 51,
+        "predated_in": 53
+      },
+      "recorded_ex": 68,
+      "germinated": 2,
+      "predated": 104,
+      "missing": 17,
+      "intact_or_germinated": 59,
+      "confirmed_ex_germinated": 0,
+      "germination_lab_pct": 25.75,
+      "bounds": {
+        "movement": [
+          0.37777777777777777,
+          0.45555555555555555
+        ],
+        "germination": [
+          0.011111111111111112,
+          0.10555555555555556
+        ],
+        "predation": [
+          0.5777777777777777,
+          0.6722222222222223
+        ],
+        "intact_or_germinated": [
+          0.3277777777777778,
+          0.4222222222222222
+        ],
+        "moved_and_germinated": [
+          0,
+          0.09444444444444444
+        ]
+      }
+    }
+  },
+  "contrast": "2020/21 minus 2018/19; exclude 2012 pilot (different tagging and final ascertainment) and 2019 sterilized commercial seeds; no p-value; single landscape, two years; ex status does not prove rodent agency",
+  "seed_rain_beech_ratio": 9.172297297297296,
+  "beech_per_catch_index_ratio": 6.840357306459001,
+  "three_species_per_catch_index_ratio": 2.6305780185217547,
+  "changes_pp": {
+    "movement": {
+      "observed": 17.777777777777775,
+      "worst_case_bounds": [
+        10.555555555555557,
+        25.555555555555554
+      ]
+    },
+    "germination": {
+      "observed": -21.11111111111111,
+      "worst_case_bounds": [
+        -28.333333333333332,
+        -11.666666666666666
+      ]
+    },
+    "predation": {
+      "observed": 3.3333333333333326,
+      "worst_case_bounds": [
+        -3.8888888888888973,
+        12.777777777777787
+      ]
+    },
+    "intact_or_germinated": {
+      "observed": -5.555555555555558,
+      "worst_case_bounds": [
+        -12.777777777777777,
+        3.888888888888886
+      ]
+    },
+    "moved_and_germinated": {
+      "observed": 0,
+      "worst_case_bounds": [
+        -7.222222222222221,
+        9.444444444444445
+      ]
+    }
+  },
+  "lab_germination_change_pp": 9.75,
+  "conditional_germination_in_recorded_in_situ": [
+    0.2777777777777778,
+    0.017857142857142856
+  ],
+  "warning": "S2 means 59.2/543 differ from manuscript rounded 65/530; use S2 literal means only. Capture records per scheduled trap-night, not distinct individuals/density. Movement bounds require recorded in-situ known outcomes to be truly in-situ under source classification; no inference of unobserved transient movement or causal benefit. Missing bounds are not sampling intervals.",
+  "provenance": {
+    "run_id": 46313930050,
+    "run_status": "completed",
+    "run_conclusion": "success",
+    "job_id": 141506348406,
+    "artifact_id": 15331385664,
+    "reported_artifact_sha256": "b10ed54c7908811597de9efbd9912f0656b7377743b47e253ce91336bf6dc75a",
+    "source_run": 46313705210,
+    "table_run": 46313802679,
+    "source_collection": "10.6084/m9.figshare.c.7590246",
+    "receipt_origin": "parsed job stdout; artifact ZIP not independently downloaded"
+  }
+}
