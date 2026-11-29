@@ -1,0 +1,428 @@
+{
+  "status": "RECORDED_LATER_DAMAGE_OBSERVED_COMPARATIVE_DIRECTION_UNRESOLVED_CROSS_SITE_GATE_NOT_MET",
+  "source_doi": "10.5061/dryad.05qfttfb9",
+  "paper_doi": "10.1111/btp.13381",
+  "lock_commit": "e6f043d362535ba2c34cfd0e3b9445eed170cdfb",
+  "archive_sha256": "334a72b18767888ae339504777837f8c04ed53301ae9fa9703c5747ae9702b03",
+  "tagging_sha256": "b475eb7c30f1701f05906cb4bd318eeb3cbf47ea6ae06972d4cdd784ffd812e9",
+  "readme_sha256": "c5eec604c20449c697da6674acd5dd674ea32a9922faf2d4d5bdbf756bb1a7c5",
+  "python_blob": "37a4d8baf5a8e6691fce608cc7b62194f2b6ee33",
+  "python_sha256": "9416eff2c226b67f518d7fcb5a6eef5ff9304c4947f86b3efe1887846f46755c",
+  "local_full_output_sha256": "0a8065532a3e0d651871c32c680940c2bdaea01a57387b1f471c2bd20ba0dd8e",
+  "support": {
+    "source_rows": 1440,
+    "literal_keys": 281,
+    "excluded_literal_keys": 2,
+    "excluded_rows": 6,
+    "complete_histories": 279,
+    "complete_rows": 1434,
+    "retained_PSE_MOL": 199,
+    "retained_QUE_BEN": 80,
+    "present_positive_distance_rows": 4,
+    "absent_intact_distance_zero_rows": 39,
+    "histories_code0_then_code1": 4,
+    "primary_displaced_code0_then_code1": 1
+  },
+  "local_first_displacement_summary": {
+    "primary": {
+      "n": 16,
+      "LL": 16,
+      "JG": 0,
+      "later_damage": 9,
+      "terminal_damage": 8,
+      "terminal_intact": 8,
+      "reference_unique": 11,
+      "cross_site_support": false
+    },
+    "inclusive": {
+      "n": 18,
+      "LL": 17,
+      "JG": 1,
+      "later_damage": 11,
+      "terminal_damage": 10,
+      "terminal_intact": 8,
+      "reference_unique": 27,
+      "cross_site_support": false
+    },
+    "notes_NA": {
+      "n": 15,
+      "LL": 15,
+      "JG": 0,
+      "later_damage": 8,
+      "terminal_damage": 7,
+      "terminal_intact": 8,
+      "reference_unique": 11,
+      "cross_site_support": false
+    }
+  },
+  "primary_first_distance_m": [
+    0.3,
+    4.8
+  ],
+  "group_count_order": [
+    "damage",
+    "intact",
+    "unknown"
+  ],
+  "species": "PSE_MOL",
+  "forest": "Remnant",
+  "derived_groups": [
+    {
+      "mode": "primary",
+      "site": "LL",
+      "index": 7,
+      "next": 14,
+      "end": 43,
+      "cases": 13,
+      "next_case": [
+        6,
+        7,
+        0
+      ],
+      "next_ref": [
+        4,
+        4,
+        3
+      ],
+      "end_case": [
+        7,
+        6,
+        0
+      ],
+      "end_ref": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "primary",
+      "site": "LL",
+      "index": 14,
+      "next": 21,
+      "end": 43,
+      "cases": 3,
+      "next_case": [
+        0,
+        3,
+        0
+      ],
+      "next_ref": [
+        0,
+        1,
+        0
+      ],
+      "end_case": [
+        1,
+        2,
+        0
+      ],
+      "end_ref": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "inclusive",
+      "site": "JG",
+      "index": 7,
+      "next": 14,
+      "end": 42,
+      "cases": 1,
+      "next_case": [
+        0,
+        1,
+        0
+      ],
+      "next_ref": [
+        10,
+        0,
+        6
+      ],
+      "end_case": [
+        1,
+        0,
+        0
+      ],
+      "end_ref": [
+        10,
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "inclusive",
+      "site": "LL",
+      "index": 7,
+      "next": 14,
+      "end": 43,
+      "cases": 14,
+      "next_case": [
+        7,
+        7,
+        0
+      ],
+      "next_ref": [
+        4,
+        4,
+        3
+      ],
+      "end_case": [
+        8,
+        6,
+        0
+      ],
+      "end_ref": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "inclusive",
+      "site": "LL",
+      "index": 14,
+      "next": 21,
+      "end": 43,
+      "cases": 3,
+      "next_case": [
+        0,
+        3,
+        0
+      ],
+      "next_ref": [
+        0,
+        1,
+        0
+      ],
+      "end_case": [
+        1,
+        2,
+        0
+      ],
+      "end_ref": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "notes_NA",
+      "site": "LL",
+      "index": 7,
+      "next": 14,
+      "end": 43,
+      "cases": 12,
+      "next_case": [
+        5,
+        7,
+        0
+      ],
+      "next_ref": [
+        4,
+        4,
+        3
+      ],
+      "end_case": [
+        6,
+        6,
+        0
+      ],
+      "end_ref": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "notes_NA",
+      "site": "LL",
+      "index": 14,
+      "next": 21,
+      "end": 43,
+      "cases": 3,
+      "next_case": [
+        0,
+        3,
+        0
+      ],
+      "next_ref": [
+        0,
+        1,
+        0
+      ],
+      "end_case": [
+        1,
+        2,
+        0
+      ],
+      "end_ref": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "results": {
+    "primary": {
+      "matched_cases": 16,
+      "sites": [
+        {
+          "site": "LL",
+          "cases": 16
+        }
+      ],
+      "next": {
+        "case_counts": {
+          "damage": 6,
+          "intact": 10,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.375,
+          0.375
+        ],
+        "reference_damage_bounds": [
+          0.29545454545454547,
+          0.5170454545454546
+        ],
+        "difference_bounds": [
+          -0.14204545454545459,
+          0.07954545454545453
+        ],
+        "confirmed_damage_difference": 0.07954545454545453,
+        "mean_references_per_case": 9.125
+      },
+      "terminal": {
+        "case_counts": {
+          "damage": 8,
+          "intact": 8,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.5,
+          0.5
+        ],
+        "reference_damage_bounds": [
+          0.3693181818181818,
+          0.5909090909090909
+        ],
+        "difference_bounds": [
+          -0.09090909090909094,
+          0.13068181818181818
+        ],
+        "confirmed_damage_difference": 0.13068181818181818,
+        "mean_references_per_case": 9.125
+      }
+    },
+    "inclusive": {
+      "matched_cases": 18,
+      "sites": [
+        {
+          "site": "JG",
+          "cases": 1
+        },
+        {
+          "site": "LL",
+          "cases": 17
+        }
+      ],
+      "next": {
+        "case_counts": {
+          "damage": 7,
+          "intact": 11,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.3888888888888889,
+          0.3888888888888889
+        ],
+        "reference_damage_bounds": [
+          0.317550505050505,
+          0.5505050505050505
+        ],
+        "difference_bounds": [
+          -0.1616161616161616,
+          0.07133838383838387
+        ],
+        "confirmed_damage_difference": 0.07133838383838387,
+        "mean_references_per_case": 9.61111111111111
+      },
+      "terminal": {
+        "case_counts": {
+          "damage": 10,
+          "intact": 8,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.5555555555555556,
+          0.5555555555555556
+        ],
+        "reference_damage_bounds": [
+          0.38825757575757575,
+          0.6212121212121212
+        ],
+        "difference_bounds": [
+          -0.06565656565656564,
+          0.16729797979797983
+        ],
+        "confirmed_damage_difference": 0.16729797979797983,
+        "mean_references_per_case": 9.61111111111111
+      }
+    },
+    "notes_NA": {
+      "matched_cases": 15,
+      "sites": [
+        {
+          "site": "LL",
+          "cases": 15
+        }
+      ],
+      "next": {
+        "case_counts": {
+          "damage": 5,
+          "intact": 10,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "reference_damage_bounds": [
+          0.2909090909090909,
+          0.5090909090909091
+        ],
+        "difference_bounds": [
+          -0.17575757575757583,
+          0.04242424242424242
+        ],
+        "confirmed_damage_difference": 0.04242424242424242,
+        "mean_references_per_case": 9
+      },
+      "terminal": {
+        "case_counts": {
+          "damage": 7,
+          "intact": 8,
+          "unknown": 0
+        },
+        "case_damage_bounds": [
+          0.4666666666666667,
+          0.4666666666666667
+        ],
+        "reference_damage_bounds": [
+          0.3636363636363636,
+          0.5818181818181818
+        ],
+        "difference_bounds": [
+          -0.11515151515151512,
+          0.10303030303030308
+        ],
+        "confirmed_damage_difference": 0.10303030303030308,
+        "mean_references_per_case": 9
+      }
+    }
+  },
+  "verification": "Python directly executed on uploaded archive after design lock; exact Git blob verified (initial code copy differed by one terminal semicolon, corrected before commit). Independent JS arithmetic from grouped counts reproduced all 12 difference bounds within 1e-12. Raw archive and full individual records not committed.",
+  "boundary": "Recorded code0 is damage, not necessarily predation/death. Code reversals and narrative contradictions prevent irreversible-mortality interpretation. Reference seed reuse and post-index movements allowed; observational risk set, not causal. All cases PSE_MOL Remnant. Two selected sites, no season or germination test; source methods and results already report 18 scatter-hoarded, 10 consumed; inclusive counts not an independent confirmation of those semantic classifications. V25–V27 stops unchanged."
+}
