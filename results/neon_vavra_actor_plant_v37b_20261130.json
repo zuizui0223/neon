@@ -1,0 +1,883 @@
+{
+  "boundary": "Observed taxon-by-plant handling counts, including in-situ eating. Interaction weights not population abundance; within-taxon allocation not individual plasticity, selection coefficient or natural diet. Finite seed offer, site/individual turnover, depletion and detection may affect proportions. Single forest/annual cycle, no downstream recruitment. Bounds only absent-actor allocation, not sampling intervals.",
+  "contrasts": [
+    {
+      "active_actors": [
+        "Peromyscus spp.",
+        "Tamias striatus",
+        "Tamiasciurus hudsonicus"
+      ],
+      "actor_plant_shares0": {
+        "Peromyscus spp.": [
+          0.2878787878787879,
+          0.6363636363636364,
+          0.07575757575757576
+        ],
+        "Tamias striatus": null,
+        "Tamiasciurus hudsonicus": [
+          0.9473684210526315,
+          0,
+          0.05263157894736842
+        ]
+      },
+      "actor_plant_shares1": {
+        "Peromyscus spp.": [
+          0.36363636363636365,
+          0.5227272727272727,
+          0.11363636363636363
+        ],
+        "Tamias striatus": [
+          1,
+          0,
+          0
+        ],
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_weights0": {
+        "Peromyscus spp.": 0.7764705882352941,
+        "Tamias striatus": 0,
+        "Tamiasciurus hudsonicus": 0.2235294117647059
+      },
+      "actor_weights1": {
+        "Peromyscus spp.": 0.967032967032967,
+        "Tamias striatus": 0.01098901098901099,
+        "Tamiasciurus hudsonicus": 0.02197802197802198
+      },
+      "month0": 10,
+      "month1": 12,
+      "n_vertices": 3,
+      "plants": [
+        {
+          "absolute_share_component_dominance": "actor_weight",
+          "actor_weight_count_component": [
+            -11.323467038637316,
+            -10.839950555120835
+          ],
+          "actor_weight_share_component": [
+            -0.1286757618026968,
+            -0.1231812563081913
+          ],
+          "count0": 37,
+          "count1": 35,
+          "delta_share": -0.05067873303167421,
+          "intensity_count_component": 2.4597285067873305,
+          "plant": "ACSA",
+          "share0": 0.43529411764705883,
+          "share1": 0.38461538461538464,
+          "within_actor_count_component": [
+            6.380222048333503,
+            6.863738531849987
+          ],
+          "within_actor_share_component": [
+            0.07250252327651709,
+            0.07799702877102258
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "actor_weight",
+          "actor_weight_count_component": [
+            9.718681318681318,
+            10.202197802197801
+          ],
+          "actor_weight_share_component": [
+            0.11043956043956044,
+            0.11593406593406594
+          ],
+          "count0": 42,
+          "count1": 46,
+          "delta_share": 0.011376858435681965,
+          "intensity_count_component": 2.998836457659987,
+          "plant": "LON",
+          "share0": 0.49411764705882355,
+          "share1": 0.5054945054945055,
+          "within_actor_count_component": [
+            -9.201034259857789,
+            -8.717517776341305
+          ],
+          "within_actor_share_component": [
+            -0.10455720749838397,
+            -0.09906270200387847
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            1.1212692364395151,
+            1.6047857199559985
+          ],
+          "actor_weight_share_component": [
+            0.012741695868630854,
+            0.018236201363136348
+          ],
+          "count0": 6,
+          "count1": 10,
+          "delta_share": 0.03930187459599224,
+          "intensity_count_component": 0.5414350355526826,
+          "plant": "TSCA",
+          "share0": 0.07058823529411765,
+          "share1": 0.10989010989010989,
+          "within_actor_count_component": [
+            1.8537792444913188,
+            2.337295728007802
+          ],
+          "within_actor_share_component": [
+            0.021065673232855894,
+            0.02656017872736139
+          ]
+        }
+      ],
+      "same_actor_same_plot_support": [
+        {
+          "active_plots0": 4,
+          "active_plots1": 4,
+          "actor": "Peromyscus spp.",
+          "common_active_plots": 3,
+          "counts_on_common_plots0": [
+            19,
+            37,
+            5
+          ],
+          "counts_on_common_plots1": [
+            32,
+            43,
+            10
+          ],
+          "maple_share_change_common_plots": 0.06499517839922854,
+          "meets_minimum_three_common_plots": true
+        },
+        {
+          "active_plots0": 0,
+          "active_plots1": 1,
+          "actor": "Tamias striatus",
+          "common_active_plots": 0,
+          "counts_on_common_plots0": [
+            0,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            0,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": null,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 1,
+          "actor": "Tamiasciurus hudsonicus",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            18,
+            0,
+            1
+          ],
+          "counts_on_common_plots1": [
+            2,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": 0.05263157894736842,
+          "meets_minimum_three_common_plots": false
+        }
+      ],
+      "total0": 85,
+      "total1": 91,
+      "unknown_actor_session_simplexes": [
+        [
+          0,
+          "Tamias striatus"
+        ]
+      ]
+    },
+    {
+      "active_actors": [
+        "Peromyscus spp.",
+        "Tamias striatus",
+        "Tamiasciurus hudsonicus"
+      ],
+      "actor_plant_shares0": {
+        "Peromyscus spp.": [
+          0.36363636363636365,
+          0.5227272727272727,
+          0.11363636363636363
+        ],
+        "Tamias striatus": [
+          1,
+          0,
+          0
+        ],
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_plant_shares1": {
+        "Peromyscus spp.": [
+          0.07692307692307693,
+          0.6923076923076923,
+          0.23076923076923078
+        ],
+        "Tamias striatus": null,
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_weights0": {
+        "Peromyscus spp.": 0.967032967032967,
+        "Tamias striatus": 0.01098901098901099,
+        "Tamiasciurus hudsonicus": 0.02197802197802198
+      },
+      "actor_weights1": {
+        "Peromyscus spp.": 0.7222222222222222,
+        "Tamias striatus": 0,
+        "Tamiasciurus hudsonicus": 0.2777777777777778
+      },
+      "month0": 12,
+      "month1": 1,
+      "n_vertices": 3,
+      "plants": [
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            10.403172682018836,
+            10.702623231469385
+          ],
+          "actor_weight_share_component": [
+            0.19088390242236397,
+            0.19637840791686945
+          ],
+          "count0": 35,
+          "count1": 6,
+          "delta_share": -0.05128205128205128,
+          "intensity_count_component": -26.205128205128204,
+          "plant": "ACSA",
+          "share0": 0.38461538461538464,
+          "share1": 0.3333333333333333,
+          "within_actor_count_component": [
+            -13.49749502634118,
+            -13.198044476890631
+          ],
+          "within_actor_share_component": [
+            -0.24766045919892074,
+            -0.24216595370441524
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "actor_weight",
+          "actor_weight_count_component": [
+            -8.405061551696168,
+            -8.105611002245618
+          ],
+          "actor_weight_share_component": [
+            -0.15422131287515903,
+            -0.14872680738065353
+          ],
+          "count0": 46,
+          "count1": 9,
+          "delta_share": -0.005494505494505495,
+          "intensity_count_component": -36.70054945054945,
+          "plant": "LON",
+          "share0": 0.5054945054945055,
+          "share1": 0.5,
+          "within_actor_count_component": [
+            7.806160452795068,
+            8.105611002245618
+          ],
+          "within_actor_share_component": [
+            0.14323230188614805,
+            0.14872680738065353
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            -2.597012229223768,
+            -2.297561679773218
+          ],
+          "actor_weight_share_component": [
+            -0.04765160053621592,
+            -0.042157095041710425
+          ],
+          "count0": 10,
+          "count1": 3,
+          "delta_share": 0.056776556776556776,
+          "intensity_count_component": -10.094322344322345,
+          "plant": "TSCA",
+          "share0": 0.10989010989010989,
+          "share1": 0.16666666666666666,
+          "within_actor_count_component": [
+            5.391884024095563,
+            5.691334573546112
+          ],
+          "within_actor_share_component": [
+            0.0989336518182672,
+            0.1044281573127727
+          ]
+        }
+      ],
+      "same_actor_same_plot_support": [
+        {
+          "active_plots0": 4,
+          "active_plots1": 1,
+          "actor": "Peromyscus spp.",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            13,
+            7,
+            2
+          ],
+          "counts_on_common_plots1": [
+            1,
+            9,
+            3
+          ],
+          "maple_share_change_common_plots": -0.513986013986014,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 0,
+          "actor": "Tamias striatus",
+          "common_active_plots": 0,
+          "counts_on_common_plots0": [
+            0,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            0,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": null,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 1,
+          "actor": "Tamiasciurus hudsonicus",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            2,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            5,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": 0,
+          "meets_minimum_three_common_plots": false
+        }
+      ],
+      "total0": 91,
+      "total1": 18,
+      "unknown_actor_session_simplexes": [
+        [
+          1,
+          "Tamias striatus"
+        ]
+      ]
+    },
+    {
+      "active_actors": [
+        "Peromyscus spp.",
+        "Tamiasciurus hudsonicus"
+      ],
+      "actor_plant_shares0": {
+        "Peromyscus spp.": [
+          0.07692307692307693,
+          0.6923076923076923,
+          0.23076923076923078
+        ],
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_plant_shares1": {
+        "Peromyscus spp.": [
+          0.6206896551724138,
+          0.3793103448275862,
+          0
+        ],
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_weights0": {
+        "Peromyscus spp.": 0.7222222222222222,
+        "Tamiasciurus hudsonicus": 0.2777777777777778
+      },
+      "actor_weights1": {
+        "Peromyscus spp.": 0.4461538461538462,
+        "Tamiasciurus hudsonicus": 0.5538461538461539
+      },
+      "month0": 1,
+      "month1": 4,
+      "n_vertices": 1,
+      "plants": [
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            7.460619714797434,
+            7.460619714797434
+          ],
+          "actor_weight_share_component": [
+            0.17977396903126347,
+            0.17977396903126347
+          ],
+          "count0": 6,
+          "count1": 54,
+          "delta_share": 0.49743589743589745,
+          "intensity_count_component": 27.356410256410257,
+          "plant": "ACSA",
+          "share0": 0.3333333333333333,
+          "share1": 0.8307692307692308,
+          "within_actor_count_component": [
+            13.18297002879231,
+            13.18297002879231
+          ],
+          "within_actor_share_component": [
+            0.317661928404634,
+            0.317661928404634
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            -6.138676914008479,
+            -6.138676914008479
+          ],
+          "actor_weight_share_component": [
+            -0.14791992563875853,
+            -0.14791992563875853
+          ],
+          "count0": 9,
+          "count1": 11,
+          "delta_share": -0.33076923076923076,
+          "intensity_count_component": 15.726923076923077,
+          "plant": "LON",
+          "share0": 0.5,
+          "share1": 0.16923076923076924,
+          "within_actor_count_component": [
+            -7.588246162914598,
+            -7.588246162914598
+          ],
+          "within_actor_share_component": [
+            -0.18284930513047223,
+            -0.18284930513047223
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            -1.3219428007889547,
+            -1.3219428007889547
+          ],
+          "actor_weight_share_component": [
+            -0.03185404339250493,
+            -0.03185404339250493
+          ],
+          "count0": 3,
+          "count1": 0,
+          "delta_share": -0.16666666666666666,
+          "intensity_count_component": 3.9166666666666665,
+          "plant": "TSCA",
+          "share0": 0.16666666666666666,
+          "share1": 0,
+          "within_actor_count_component": [
+            -5.594723865877712,
+            -5.594723865877712
+          ],
+          "within_actor_share_component": [
+            -0.13481262327416174,
+            -0.13481262327416174
+          ]
+        }
+      ],
+      "same_actor_same_plot_support": [
+        {
+          "active_plots0": 1,
+          "active_plots1": 4,
+          "actor": "Peromyscus spp.",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            1,
+            9,
+            3
+          ],
+          "counts_on_common_plots1": [
+            7,
+            1,
+            0
+          ],
+          "maple_share_change_common_plots": 0.7980769230769231,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 0,
+          "active_plots1": 0,
+          "actor": "Tamias striatus",
+          "common_active_plots": 0,
+          "counts_on_common_plots0": [
+            0,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            0,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": null,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 3,
+          "actor": "Tamiasciurus hudsonicus",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            5,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            17,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": 0,
+          "meets_minimum_three_common_plots": false
+        }
+      ],
+      "total0": 18,
+      "total1": 65,
+      "unknown_actor_session_simplexes": []
+    },
+    {
+      "active_actors": [
+        "Peromyscus spp.",
+        "Tamias striatus",
+        "Tamiasciurus hudsonicus"
+      ],
+      "actor_plant_shares0": {
+        "Peromyscus spp.": [
+          0.36363636363636365,
+          0.5227272727272727,
+          0.11363636363636363
+        ],
+        "Tamias striatus": [
+          1,
+          0,
+          0
+        ],
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_plant_shares1": {
+        "Peromyscus spp.": [
+          0.6206896551724138,
+          0.3793103448275862,
+          0
+        ],
+        "Tamias striatus": null,
+        "Tamiasciurus hudsonicus": [
+          1,
+          0,
+          0
+        ]
+      },
+      "actor_weights0": {
+        "Peromyscus spp.": 0.967032967032967,
+        "Tamias striatus": 0.01098901098901099,
+        "Tamiasciurus hudsonicus": 0.02197802197802198
+      },
+      "actor_weights1": {
+        "Peromyscus spp.": 0.4461538461538462,
+        "Tamias striatus": 0,
+        "Tamiasciurus hudsonicus": 0.5538461538461539
+      },
+      "month0": 12,
+      "month1": 4,
+      "n_vertices": 3,
+      "plants": [
+        {
+          "absolute_share_component_dominance": "actor_weight",
+          "actor_weight_count_component": [
+            20.63269144648455,
+            21.061262875055977
+          ],
+          "actor_weight_share_component": [
+            0.2645216852113404,
+            0.27001619070584587
+          ],
+          "count0": 35,
+          "count1": 54,
+          "delta_share": 0.4461538461538462,
+          "intensity_count_component": -15.8,
+          "plant": "ACSA",
+          "share0": 0.38461538461538464,
+          "share1": 0.8307692307692308,
+          "within_actor_count_component": [
+            13.738737124944022,
+            14.16730855351545
+          ],
+          "within_actor_share_component": [
+            0.17613765544800028,
+            0.18163216094250578
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "actor_weight",
+          "actor_weight_count_component": [
+            -18.75282131661442,
+            -18.324249888042992
+          ],
+          "actor_weight_share_component": [
+            -0.2404207861104413,
+            -0.2349262806159358
+          ],
+          "count0": 46,
+          "count1": 11,
+          "delta_share": -0.3362637362637363,
+          "intensity_count_component": -8.771428571428572,
+          "plant": "LON",
+          "share0": 0.5054945054945055,
+          "share1": 0.16923076923076924,
+          "within_actor_count_component": [
+            -7.9043215405284375,
+            -7.475750111957009
+          ],
+          "within_actor_share_component": [
+            -0.10133745564780047,
+            -0.09584295015329498
+          ]
+        },
+        {
+          "absolute_share_component_dominance": "within_actor",
+          "actor_weight_count_component": [
+            -2.737012987012987,
+            -2.3084415584415585
+          ],
+          "actor_weight_share_component": [
+            -0.03508991008991009,
+            -0.029595404595404596
+          ],
+          "count0": 10,
+          "count1": 0,
+          "delta_share": -0.10989010989010989,
+          "intensity_count_component": -1.4285714285714286,
+          "plant": "TSCA",
+          "share0": 0.10989010989010989,
+          "share1": 0,
+          "within_actor_count_component": [
+            -6.262987012987013,
+            -5.834415584415584
+          ],
+          "within_actor_share_component": [
+            -0.0802947052947053,
+            -0.07480019980019981
+          ]
+        }
+      ],
+      "same_actor_same_plot_support": [
+        {
+          "active_plots0": 4,
+          "active_plots1": 4,
+          "actor": "Peromyscus spp.",
+          "common_active_plots": 2,
+          "counts_on_common_plots0": [
+            31,
+            25,
+            8
+          ],
+          "counts_on_common_plots1": [
+            17,
+            10,
+            0
+          ],
+          "maple_share_change_common_plots": 0.14525462962962962,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 0,
+          "actor": "Tamias striatus",
+          "common_active_plots": 0,
+          "counts_on_common_plots0": [
+            0,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            0,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": null,
+          "meets_minimum_three_common_plots": false
+        },
+        {
+          "active_plots0": 1,
+          "active_plots1": 3,
+          "actor": "Tamiasciurus hudsonicus",
+          "common_active_plots": 1,
+          "counts_on_common_plots0": [
+            2,
+            0,
+            0
+          ],
+          "counts_on_common_plots1": [
+            17,
+            0,
+            0
+          ],
+          "maple_share_change_common_plots": 0,
+          "meets_minimum_three_common_plots": false
+        }
+      ],
+      "total0": 91,
+      "total1": 65,
+      "unknown_actor_session_simplexes": [
+        [
+          1,
+          "Tamias striatus"
+        ]
+      ]
+    }
+  ],
+  "season_actor_plant_counts": {
+    "1": {
+      "Peromyscus spp.": [
+        1,
+        9,
+        3
+      ],
+      "Tamias striatus": [
+        0,
+        0,
+        0
+      ],
+      "Tamiasciurus hudsonicus": [
+        5,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "Peromyscus spp.": [
+        18,
+        11,
+        0
+      ],
+      "Tamias striatus": [
+        0,
+        0,
+        0
+      ],
+      "Tamiasciurus hudsonicus": [
+        36,
+        0,
+        0
+      ]
+    },
+    "10": {
+      "Peromyscus spp.": [
+        19,
+        42,
+        5
+      ],
+      "Tamias striatus": [
+        0,
+        0,
+        0
+      ],
+      "Tamiasciurus hudsonicus": [
+        18,
+        0,
+        1
+      ]
+    },
+    "12": {
+      "Peromyscus spp.": [
+        32,
+        46,
+        10
+      ],
+      "Tamias striatus": [
+        1,
+        0,
+        0
+      ],
+      "Tamiasciurus hudsonicus": [
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "source_doi": "10.6084/m9.figshare.25620519.v2",
+  "source_support": {
+    "actor_rows": 504,
+    "actor_tray_mismatches": 0,
+    "date_support": {
+      "0": {
+        "first": "2022-10-23",
+        "last": "2022-10-30",
+        "n_dates": 8
+      },
+      "2": {
+        "first": "2022-11-27",
+        "last": "2022-12-05",
+        "n_dates": 9
+      },
+      "3": {
+        "first": "2023-01-22",
+        "last": "2023-01-30",
+        "n_dates": 4
+      },
+      "6": {
+        "first": "2023-04-15",
+        "last": "2023-04-23",
+        "n_dates": 9
+      }
+    },
+    "sites": 14,
+    "total_handled": 259,
+    "tray_rows": 168
+  },
+  "status": "DESCRIPTIVE_ACTOR_PLANT_ALLOCATION",
+  "provenance": {
+    "analysis_commit": "b8e9711ff68020d25efb2330ffc3c4a29465924a",
+    "design_commit": "a5ad2a225c73f8f87dfb886284cc8c76303ddbdd",
+    "run_id": 46280281143,
+    "job_id": 141400653154,
+    "artifact_id": 15317527106,
+    "artifact_zip_sha256_reported": "c2208dc616a8b7dc97bf9edb2ff7f5ea3549f4dd5e3ea70c8b1d44851e68781e",
+    "initial_computation_stop_run": 46280168224,
+    "receipt_from_stdout": true,
+    "zip_bytes_independently_verified": false
+  },
+  "dec_apr_maple_actor_weight_fraction_of_share_shift": [
+    0.5928934323702457,
+    0.6052087033062062
+  ]
+}
