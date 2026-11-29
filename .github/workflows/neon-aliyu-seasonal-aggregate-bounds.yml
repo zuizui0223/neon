@@ -1,0 +1,19 @@
+name: Nigeria seasonal aggregate bounds
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-aliyu-seasonal-aggregate-bounds.yml']
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/neon_aliyu2014_seasonal_aggregate_bounds_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nigeria-seasonal-aggregate-bounds
+          path: build/aliyu/
+          if-no-files-found: error
