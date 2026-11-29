@@ -1,0 +1,32 @@
+{
+  "status": "PUBLIC_METADATA_DIAGNOSTIC",
+  "data_outcomes_opened": false,
+  "page_sha256": "ab9a5c5fb14b1ff6867b6fdf148733a9818c3aab28799a6cb28810023d95b884",
+  "page_bytes": 797738,
+  "public_ui_elements": [],
+  "file_metadata_candidates": [
+    "\"md5\":\"cr:md5\""
+  ],
+  "script_state_markers": [
+    {
+      "prefix": "window.__NUXT__=(function(a,b,c,d,e,f,g,h,i,j,k,l,",
+      "length": 100660
+    }
+  ],
+  "structured_metadata": {
+    "title": "Diversity and stability of a rodent community",
+    "version": "2.0.0",
+    "size_bytes": 111964
+  },
+  "api_documentation": {
+    "http": 200,
+    "mime": "text/html",
+    "advertised_spec_urls": []
+  },
+  "provenance": {
+    "run_id": 46273272994,
+    "job_id": 141378736214,
+    "artifact_id": 15314588889,
+    "artifact_zip_sha256_reported": "3867c300b5dd1677000bea6f500ccbf1cdae1c37efddc26e3dd5a4c0af0e4e0b"
+  }
+}

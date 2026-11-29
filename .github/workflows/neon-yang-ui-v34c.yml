@@ -1,0 +1,22 @@
+name: NEON ScienceDB ordinary public UI V34c
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-yang-ui-v34c.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright==1.51.0 openpyxl==3.1.5
+      - run: python3 -m playwright install chromium
+      - run: python3 analysis/diagnose_neon_yang_ui_v34c.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yang-ui-v34c
+          path: build/neon_yang_public_ui_v34c.json
+          if-no-files-found: error
