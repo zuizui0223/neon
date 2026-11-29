@@ -1,0 +1,20 @@
+name: NEON Fuka author-defined unrecovered seed transfer V31
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-fuka-author-transfer-v31.yml'
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m analysis.run_neon_fuka_author_transfer_v31
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fuka-author-transfer-v31
+          path: build/neon_fuka_author_transfer_v31.json
+          if-no-files-found: error
