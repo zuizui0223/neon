@@ -1,0 +1,3696 @@
+{
+  "scope": "Exploratory potential demand proxy; no direct intake, fate, predictive validation or causal inference. Two target taxa only in Austria, not entire community. Holt fixed species diet multiplier cancels ranks; genus uncertainty and taxon-specific detection remain. Same Holt literal year labels and Austria source crop-year convention as prior runs.",
+  "traits": {
+    "Myodes glareolus": {
+      "status": "MATCHED",
+      "iucn_name": "Myodes glareolus",
+      "phylacine_name": "Myodes glareolus",
+      "mass_g": 20.8,
+      "seed_diet_pct": 30
+    },
+    "Apodemus flavicollis": {
+      "status": "MATCHED",
+      "iucn_name": "Apodemus flavicollis",
+      "phylacine_name": "Apodemus flavicollis",
+      "mass_g": 29.375,
+      "seed_diet_pct": 20
+    },
+    "Apodemus sylvaticus": {
+      "status": "MATCHED",
+      "iucn_name": "Apodemus sylvaticus",
+      "phylacine_name": "Apodemus sylvaticus",
+      "mass_g": 23.4,
+      "seed_diet_pct": 20
+    },
+    "Apodemus alpicola": {
+      "status": "MATCHED",
+      "iucn_name": "Apodemus alpicola",
+      "phylacine_name": "Apodemus alpicola",
+      "mass_g": 29.375,
+      "seed_diet_pct": 20
+    },
+    "Peromyscus leucopus": {
+      "status": "MATCHED",
+      "iucn_name": "Peromyscus leucopus",
+      "phylacine_name": "Peromyscus leucopus",
+      "mass_g": 22.3,
+      "seed_diet_pct": 20
+    }
+  },
+  "holt": [
+    {
+      "n": 37,
+      "offset": 0,
+      "unweighted": {
+        "rho": 0.1895560432468619,
+        "mean_abs_gap": 0.2777777777777778,
+        "high_resource_low_demand": 3,
+        "low_resource_high_demand": 2
+      },
+      "weighted": [
+        {
+          "alpha": 0.67,
+          "resource": {
+            "rho": 0.19880267950280636,
+            "mean_abs_gap": 0.2747747747747748,
+            "high_resource_low_demand": 3,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9976292081555238,
+            "mean_abs_rank_change": 0.009009009009009,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 9
+          }
+        },
+        {
+          "alpha": 0.75,
+          "resource": {
+            "rho": 0.20401873072410837,
+            "mean_abs_gap": 0.2732732732732733,
+            "high_resource_low_demand": 3,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9969179706021811,
+            "mean_abs_rank_change": 0.012012012012012003,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 12
+          }
+        },
+        {
+          "alpha": 1,
+          "resource": {
+            "rho": 0.20401873072410837,
+            "mean_abs_gap": 0.2732732732732733,
+            "high_resource_low_demand": 3,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9969179706021811,
+            "mean_abs_rank_change": 0.012012012012012003,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 12
+          }
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "offset": 1,
+      "unweighted": {
+        "rho": 0.8028452874925904,
+        "mean_abs_gap": 0.15165165165165165,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "alpha": 0.67,
+          "resource": {
+            "rho": 0.7998340361391977,
+            "mean_abs_gap": 0.1539039039039039,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9975697960740105,
+            "mean_abs_rank_change": 0.009759759759759758,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 11
+          }
+        },
+        {
+          "alpha": 0.75,
+          "resource": {
+            "rho": 0.7984114767152064,
+            "mean_abs_gap": 0.1554054054054054,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9973327028366787,
+            "mean_abs_rank_change": 0.01126126126126126,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 13
+          }
+        },
+        {
+          "alpha": 1,
+          "resource": {
+            "rho": 0.7984114767152064,
+            "mean_abs_gap": 0.1554054054054054,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9973327028366787,
+            "mean_abs_rank_change": 0.01126126126126126,
+            "max_abs_rank_change": 0.08333333333333337,
+            "n_rank_change": 13
+          }
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "offset": 0,
+      "unweighted": {
+        "rho": 0.0613376036183534,
+        "mean_abs_gap": 0.29802955665024633,
+        "high_resource_low_demand": 2,
+        "low_resource_high_demand": 2
+      },
+      "weighted": [
+        {
+          "alpha": 0.67,
+          "resource": {
+            "rho": 0.06971301937346992,
+            "mean_abs_gap": 0.2955665024630542,
+            "high_resource_low_demand": 2,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9960591133004927,
+            "mean_abs_rank_change": 0.009852216748768468,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 5
+          }
+        },
+        {
+          "alpha": 0.75,
+          "resource": {
+            "rho": 0.06971301937346992,
+            "mean_abs_gap": 0.2955665024630542,
+            "high_resource_low_demand": 2,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9960591133004927,
+            "mean_abs_rank_change": 0.009852216748768468,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 5
+          }
+        },
+        {
+          "alpha": 1,
+          "resource": {
+            "rho": 0.06971301937346992,
+            "mean_abs_gap": 0.2955665024630542,
+            "high_resource_low_demand": 2,
+            "low_resource_high_demand": 2
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9960591133004927,
+            "mean_abs_rank_change": 0.009852216748768468,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 5
+          }
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "offset": 1,
+      "unweighted": {
+        "rho": 0.7890134312834777,
+        "mean_abs_gap": 0.15763546798029557,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "alpha": 0.67,
+          "resource": {
+            "rho": 0.7909841173435052,
+            "mean_abs_gap": 0.15763546798029557,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9965517241379309,
+            "mean_abs_rank_change": 0.007389162561576352,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 3
+          }
+        },
+        {
+          "alpha": 0.75,
+          "resource": {
+            "rho": 0.7909841173435052,
+            "mean_abs_gap": 0.15763546798029557,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9965517241379309,
+            "mean_abs_rank_change": 0.007389162561576352,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 3
+          }
+        },
+        {
+          "alpha": 1,
+          "resource": {
+            "rho": 0.7909841173435052,
+            "mean_abs_gap": 0.15763546798029557,
+            "high_resource_low_demand": 0,
+            "low_resource_high_demand": 0
+          },
+          "count_to_demand_rank": {
+            "rho": 0.9965517241379309,
+            "mean_abs_rank_change": 0.007389162561576352,
+            "max_abs_rank_change": 0.1071428571428571,
+            "n_rank_change": 3
+          }
+        }
+      ]
+    }
+  ],
+  "holt_growth": {
+    "n": 38,
+    "same_direction_count_and_mass": 24,
+    "opposite_direction": 14,
+    "zero_component": 0,
+    "demand_vs_count_sign_reversal": 1,
+    "mean_abs_log_count_change": 1.4171008232266278,
+    "mean_abs_log_mass_contribution": 0.048047927375573334,
+    "mean_mass_g_range": [
+      16,
+      23.21666667
+    ]
+  },
+  "austria": [
+    {
+      "site": "PFs",
+      "resource": "beech",
+      "offset": "same",
+      "n": 12,
+      "unweighted": {
+        "rho": -0.3006993006993007,
+        "mean_abs_gap": 0.4393939393939394,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 1
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.28671328671328666,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.28671328671328666,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.2942211167021054,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.9982502173821433,
+                "mean_abs_rank_change": 0.007575757575757579,
+                "max_abs_rank_change": 0.045454545454545525,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.3006993006993007,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFs",
+      "resource": "beech",
+      "offset": "next",
+      "n": 12,
+      "unweighted": {
+        "rho": 0.7902097902097902,
+        "mean_abs_gap": 0.16666666666666666,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7902097902097902,
+                "mean_abs_gap": 0.16666666666666666,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.04545454545454544
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFs",
+      "resource": "beech_plus_conifers",
+      "offset": "same",
+      "n": 12,
+      "unweighted": {
+        "rho": -0.36363636363636365,
+        "mean_abs_gap": 0.4393939393939394,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 1
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.015151515151515138
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.3426573426573426,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.3426573426573426,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.35376586651086483,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 0.9982502173821433,
+                "mean_abs_rank_change": 0.007575757575757579,
+                "max_abs_rank_change": 0.045454545454545525,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.36363636363636365,
+                "mean_abs_gap": 0.4393939393939394,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 1
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 1,
+            "possible_low_resource_high_demand": 1,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFs",
+      "resource": "beech_plus_conifers",
+      "offset": "next",
+      "n": 12,
+      "unweighted": {
+        "rho": 0.867132867132867,
+        "mean_abs_gap": 0.13636363636363635,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.867132867132867,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.04545454545454544
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFb",
+      "resource": "beech",
+      "offset": "same",
+      "n": 12,
+      "unweighted": {
+        "rho": -0.44755244755244755,
+        "mean_abs_gap": 0.4545454545454546,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 2
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.44755244755244755,
+                "mean_abs_gap": 0.4545454545454546,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFb",
+      "resource": "beech",
+      "offset": "next",
+      "n": 12,
+      "unweighted": {
+        "rho": 0.8041958041958042,
+        "mean_abs_gap": 0.1212121212121212,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7622377622377622,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7622377622377622,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.8041958041958042,
+                "mean_abs_gap": 0.1212121212121212,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFb",
+      "resource": "beech_plus_conifers",
+      "offset": "same",
+      "n": 12,
+      "unweighted": {
+        "rho": -0.5734265734265733,
+        "mean_abs_gap": 0.45454545454545453,
+        "high_resource_low_demand": 1,
+        "low_resource_high_demand": 2
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": -0.5734265734265733,
+                "mean_abs_gap": 0.45454545454545453,
+                "high_resource_low_demand": 1,
+                "low_resource_high_demand": 2
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 1,
+            "possible_high_resource_low_demand": 1,
+            "certain_low_resource_high_demand": 2,
+            "possible_low_resource_high_demand": 2,
+            "mean_rank_interval_width": 0
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    },
+    {
+      "site": "PFb",
+      "resource": "beech_plus_conifers",
+      "offset": "next",
+      "n": 12,
+      "unweighted": {
+        "rho": 0.7762237762237761,
+        "mean_abs_gap": 0.15151515151515152,
+        "high_resource_low_demand": 0,
+        "low_resource_high_demand": 0
+      },
+      "weighted": [
+        {
+          "mode": "mass",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 7.640159661742281,
+            "apodemus": {
+              "Apodemus flavicollis": 9.628201628127453,
+              "Apodemus sylvaticus": 8.267508012119473,
+              "Apodemus alpicola": 9.628201628127453
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 9.739743085330757,
+            "apodemus": {
+              "Apodemus flavicollis": 12.61779323557055,
+              "Apodemus sylvaticus": 10.639271534560608,
+              "Apodemus alpicola": 12.61779323557055
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass",
+          "alpha": 1,
+          "weights": {
+            "vole": 20.8,
+            "apodemus": {
+              "Apodemus flavicollis": 29.375,
+              "Apodemus sylvaticus": 23.4,
+              "Apodemus alpicola": 29.375
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7972027972027972,
+                "mean_abs_gap": 0.13636363636363635,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.030303030303030293
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.67,
+          "weights": {
+            "vole": 2.2920478985226844,
+            "apodemus": {
+              "Apodemus flavicollis": 1.9256403256254906,
+              "Apodemus sylvaticus": 1.6535016024238947,
+              "Apodemus alpicola": 1.9256403256254906
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7692307692307692,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 0.75,
+          "weights": {
+            "vole": 2.921922925599227,
+            "apodemus": {
+              "Apodemus flavicollis": 2.5235586471141103,
+              "Apodemus sylvaticus": 2.1278543069121216,
+              "Apodemus alpicola": 2.5235586471141103
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7692307692307692,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 0.993006993006993,
+                "mean_abs_rank_change": 0.015151515151515157,
+                "max_abs_rank_change": 0.09090909090909094,
+                "n_rank_change": 2
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        },
+        {
+          "mode": "mass_and_seed_diet",
+          "alpha": 1,
+          "weights": {
+            "vole": 6.24,
+            "apodemus": {
+              "Apodemus flavicollis": 5.875,
+              "Apodemus sylvaticus": 4.68,
+              "Apodemus alpicola": 5.875
+            }
+          },
+          "fixed_species_scenarios": [
+            {
+              "all_apodemus_as": "Apodemus flavicollis",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus sylvaticus",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            },
+            {
+              "all_apodemus_as": "Apodemus alpicola",
+              "resource": {
+                "rho": 0.7762237762237761,
+                "mean_abs_gap": 0.15151515151515152,
+                "high_resource_low_demand": 0,
+                "low_resource_high_demand": 0
+              },
+              "count_to_demand_rank": {
+                "rho": 1,
+                "mean_abs_rank_change": 0,
+                "max_abs_rank_change": 0,
+                "n_rank_change": 0
+              }
+            }
+          ],
+          "variable_mixture_bounds": {
+            "certain_high_resource_low_demand": 0,
+            "possible_high_resource_low_demand": 0,
+            "certain_low_resource_high_demand": 0,
+            "possible_low_resource_high_demand": 0,
+            "mean_rank_interval_width": 0.015151515151515157
+          },
+          "status": "ALL_CANDIDATES_AVAILABLE"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "fixed_n": 144,
+    "fixed_same_sign": 144,
+    "fixed_same_extreme_counts": 144,
+    "max_fixed_mean_rank_change": 0.015151515151515157,
+    "min_fixed_rank_corr": 0.993006993006993,
+    "fixed_rho_by_offset": {
+      "same": [
+        -0.5734265734265733,
+        -0.28671328671328666
+      ],
+      "next": [
+        0.7622377622377622,
+        0.867132867132867
+      ]
+    },
+    "mixture_n": 48,
+    "mixture_unchanged_extreme_counts": 48,
+    "mixture_max_mean_rank_interval_width": 0.04545454545454544,
+    "mixture_exceptions": [],
+    "main_alpha_seed_diet": [
+      {
+        "site": "PFs",
+        "offset": "same",
+        "unweighted": -0.3006993006993007,
+        "range": [
+          -0.3006993006993007,
+          -0.28671328671328666
+        ]
+      },
+      {
+        "site": "PFs",
+        "offset": "next",
+        "unweighted": 0.7902097902097902,
+        "range": [
+          0.7902097902097902,
+          0.7902097902097902
+        ]
+      },
+      {
+        "site": "PFb",
+        "offset": "same",
+        "unweighted": -0.44755244755244755,
+        "range": [
+          -0.44755244755244755,
+          -0.44755244755244755
+        ]
+      },
+      {
+        "site": "PFb",
+        "offset": "next",
+        "unweighted": 0.8041958041958042,
+        "range": [
+          0.7622377622377622,
+          0.8041958041958042
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "run": 46315612342,
+    "job": 141511693122,
+    "status": "completed",
+    "conclusion": "success",
+    "artifact": [
+      {
+        "id": 15331982054,
+        "name": "trait-weighted-demand-v1",
+        "digest": "sha256:4261e9f1cf64731d6c6b23735ca954c92e46dc0c20305474b158f78a85b3b91a"
+      }
+    ],
+    "source_runs": [
+      46314224453,
+      46314570133,
+      46273616274
+    ],
+    "source_dois": [
+      "10.6084/m9.figshare.27152484.v2",
+      "10.6084/m9.figshare.13860167.v2",
+      "10.6084/m9.figshare.13028255.v4"
+    ],
+    "receipt_origin": "parsed complete job stdout; provider digest, ZIP not independently downloaded"
+  }
+}
