@@ -1,0 +1,410 @@
+{
+  "scope": "Two convenience landscapes; exploratory annual rank-gap analysis, not seasonal data or direct seed fates. Previous resource-response lag is established prior art (Yan et al 2022 DOI 10.1111/1749-4877.12665). Holt seed production-year vs collection-year coding not independently verified; only literal labels. Rothwald seed columns assigned to preceding production year per paper Fig.3 (10.1002/ece3.7955); same forest as Sachser 2025 terminal fate.",
+  "source_DOIs": [
+    "10.6084/m9.figshare.27152484.v2",
+    "10.6084/m9.figshare.13860167.v2"
+  ],
+  "source_runs": [
+    46314191992,
+    46314224453
+  ],
+  "initial_reader_failure": 46314397227,
+  "correction": "Streaming reader reset_dimensions; malformed XLSX drawing ignored; original workbook bytes unchanged. Source checksums and support unchanged.",
+  "holt": {
+    "run_id": 46314436552,
+    "status": "completed",
+    "conclusion": "success",
+    "artifact": [
+      {
+        "id": 15331271239,
+        "name": "paired-resource-window-v1",
+        "digest": "sha256:ca7ea76b934c38fea9801ac22f0bb52179021003b780b28afee4fd4eecbc4b27"
+      }
+    ],
+    "result": {
+      "scope": "exploratory label-offset descriptive analysis; not true per-capita food or observed fate; no p-value; no post hoc lag selection",
+      "holt": {
+        "0": {
+          "spearman": 0.1895560432468619,
+          "mean_abs_rank_gap": 0.2777777777777778,
+          "resource_high_consumer_low_years": [
+            2000,
+            2016,
+            2019
+          ],
+          "resource_low_consumer_high_years": [
+            2011,
+            2018
+          ],
+          "ratio_zero_years": 1
+        },
+        "1": {
+          "spearman": 0.8028452874925904,
+          "mean_abs_rank_gap": 0.15165165165165165,
+          "resource_high_consumer_low_years": [],
+          "resource_low_consumer_high_years": [],
+          "ratio_zero_years": 1
+        },
+        "n": 37,
+        "years": [
+          1983,
+          1984,
+          1985,
+          1986,
+          1987,
+          1988,
+          1989,
+          1990,
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "zero_seed_years": [
+          1983
+        ]
+      },
+      "holt_after_protocol_change": {
+        "0": {
+          "spearman": 0.0613376036183534,
+          "mean_abs_rank_gap": 0.29802955665024633,
+          "resource_high_consumer_low_years": [
+            2016,
+            2019
+          ],
+          "resource_low_consumer_high_years": [
+            2011,
+            2018
+          ],
+          "ratio_zero_years": 0
+        },
+        "1": {
+          "spearman": 0.7890134312834777,
+          "mean_abs_rank_gap": 0.15763546798029557,
+          "resource_high_consumer_low_years": [],
+          "resource_low_consumer_high_years": [],
+          "ratio_zero_years": 0
+        },
+        "n": 29,
+        "years": [
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "zero_seed_years": []
+      },
+      "absent_seed_years": [
+        2014
+      ]
+    }
+  },
+  "rothwald": {
+    "run_id": 46314570133,
+    "status": "completed",
+    "conclusion": "success",
+    "artifact": [
+      {
+        "id": 15331775904,
+        "name": "rothwald-matched-annual-window-v1",
+        "digest": "sha256:70c1cfa187c21b46f0a0774c0c1ba46582b7ff14a79e580e16837527018e85f3"
+      }
+    ],
+    "result": {
+      "scope": "exploratory descriptive, single landscape, no p value, no density estimate; same support across offsets; plot-year means of summer recorded captures per grid-night, no gap imputation",
+      "night_records": 455,
+      "total_captures": [
+        2195,
+        2385
+      ],
+      "sites": [
+        {
+          "site": "PFs",
+          "n": 12,
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "status": "GO",
+          "contrasts": [
+            {
+              "resource": "beech",
+              "consumer": "combined",
+              "same_production_year": {
+                "spearman": -0.3006993006993007,
+                "mean_abs_rank_gap": 0.4393939393939394,
+                "high_low": 0,
+                "low_high": 1
+              },
+              "next_year": {
+                "spearman": 0.7902097902097902,
+                "mean_abs_rank_gap": 0.16666666666666666,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech",
+              "consumer": "Myodes",
+              "same_production_year": {
+                "spearman": -0.27972027972027974,
+                "mean_abs_rank_gap": 0.45454545454545453,
+                "high_low": 0,
+                "low_high": 1
+              },
+              "next_year": {
+                "spearman": 0.7272727272727273,
+                "mean_abs_rank_gap": 0.18181818181818182,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech",
+              "consumer": "Apodemus",
+              "same_production_year": {
+                "spearman": -0.4133148567728612,
+                "mean_abs_rank_gap": 0.42424242424242425,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.8411319892219633,
+                "mean_abs_rank_gap": 0.13636363636363635,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "combined",
+              "same_production_year": {
+                "spearman": -0.36363636363636365,
+                "mean_abs_rank_gap": 0.4393939393939394,
+                "high_low": 0,
+                "low_high": 1
+              },
+              "next_year": {
+                "spearman": 0.867132867132867,
+                "mean_abs_rank_gap": 0.13636363636363635,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "Myodes",
+              "same_production_year": {
+                "spearman": -0.32167832167832167,
+                "mean_abs_rank_gap": 0.45454545454545453,
+                "high_low": 0,
+                "low_high": 1
+              },
+              "next_year": {
+                "spearman": 0.7692307692307692,
+                "mean_abs_rank_gap": 0.15151515151515152,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "Apodemus",
+              "same_production_year": {
+                "spearman": -0.4568216838015835,
+                "mean_abs_rank_gap": 0.42424242424242425,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.9208945054412874,
+                "mean_abs_rank_gap": 0.10606060606060605,
+                "high_low": 0,
+                "low_high": 0
+              }
+            }
+          ]
+        },
+        {
+          "site": "PFb",
+          "n": 12,
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "status": "GO",
+          "contrasts": [
+            {
+              "resource": "beech",
+              "consumer": "combined",
+              "same_production_year": {
+                "spearman": -0.44755244755244755,
+                "mean_abs_rank_gap": 0.4545454545454546,
+                "high_low": 0,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.8041958041958042,
+                "mean_abs_rank_gap": 0.1212121212121212,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech",
+              "consumer": "Myodes",
+              "same_production_year": {
+                "spearman": -0.5034965034965034,
+                "mean_abs_rank_gap": 0.48484848484848486,
+                "high_low": 0,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.7972027972027972,
+                "mean_abs_rank_gap": 0.13636363636363635,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech",
+              "consumer": "Apodemus",
+              "same_production_year": {
+                "spearman": -0.23847191822497518,
+                "mean_abs_rank_gap": 0.3939393939393939,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.537451636596586,
+                "mean_abs_rank_gap": 0.25,
+                "high_low": 0,
+                "low_high": 1
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "combined",
+              "same_production_year": {
+                "spearman": -0.5734265734265733,
+                "mean_abs_rank_gap": 0.45454545454545453,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.7762237762237761,
+                "mean_abs_rank_gap": 0.15151515151515152,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "Myodes",
+              "same_production_year": {
+                "spearman": -0.5944055944055944,
+                "mean_abs_rank_gap": 0.4696969696969697,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.7552447552447552,
+                "mean_abs_rank_gap": 0.16666666666666666,
+                "high_low": 0,
+                "low_high": 0
+              }
+            },
+            {
+              "resource": "beech_plus_conifers",
+              "consumer": "Apodemus",
+              "same_production_year": {
+                "spearman": -0.40575818921861456,
+                "mean_abs_rank_gap": 0.42424242424242425,
+                "high_low": 1,
+                "low_high": 2
+              },
+              "next_year": {
+                "spearman": 0.8186349431603628,
+                "mean_abs_rank_gap": 0.14393939393939395,
+                "high_low": 0,
+                "low_high": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "receipt_origin": "Parsed Actions stdout; artifact ZIP digests reported by provider, not independently downloaded.",
+  "interpretation": "Rank gap is a relative mismatch proxy not a seed-per-rodent ratio, density, or causal effect. No inference of future food stock, hoarding allocation or seed fate from these series alone. Same-year to next-year comparison uses the same seed years. Two Austrian sites/taxa and resource definitions are correlated descriptive contrasts. No merge or submission."
+}
