@@ -1,0 +1,50 @@
+{
+  "status": "STOP_SOURCE_OR_SUPPORT",
+  "reason": "ValueError: total count discrepancy",
+  "source_doi": "10.6084/m9.figshare.23802342.v1",
+  "source_sha256": "336aed38a94bdd5fcbb78407650454259d91bf176d0f2ccea277a72d202ef3f0",
+  "source_design": {
+    "excluded_tipped_by_access": {
+      "Arthropod": 5,
+      "Rodent": 5
+    },
+    "missing_end_count_by_access": {
+      "Arthropod": 0,
+      "Rodent": 0
+    },
+    "session_season_pairs": [
+      [
+        "1",
+        "Late Summer"
+      ],
+      [
+        "2",
+        "Autumn"
+      ],
+      [
+        "3",
+        "Winter"
+      ],
+      [
+        "4",
+        "Spring"
+      ],
+      [
+        "5",
+        "Early Summer"
+      ]
+    ],
+    "tipped_labels": {
+      "0": 130,
+      "1": 10
+    }
+  },
+  "provenance": {
+    "analysis_commit": "5f9bf06fba6e07a925310cf32060e2e7f5ab6e0f",
+    "run_id": 46269700217,
+    "job_id": 141367600823,
+    "artifact_id": 15313377085,
+    "artifact_zip_sha256_reported": "8286fb8eb00cf3b1f5c968dd8d5edafb5b5fc7154749306a9a9c320a3dd218fb"
+  },
+  "no_prediction_scored": true
+}

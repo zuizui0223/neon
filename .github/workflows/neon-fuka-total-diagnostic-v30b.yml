@@ -1,0 +1,20 @@
+name: NEON Fuka total field diagnostic V30b
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-fuka-total-diagnostic-v30b.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m analysis.diagnose_neon_fuka_totals_v30b
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fuka-total-diagnostic-v30b
+          path: build/neon_fuka_total_diagnostic_v30b.json
+          if-no-files-found: error
