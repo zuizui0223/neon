@@ -1,0 +1,24 @@
+name: NEON finite seed offer conditional allocation V36
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-finite-offer-v36.yml'
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - run: python3 -m analysis.run_neon_finite_offer_v36
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neon-finite-offer-v36
+          path: build/neon_finite_offer_v36.json
+          if-no-files-found: error
