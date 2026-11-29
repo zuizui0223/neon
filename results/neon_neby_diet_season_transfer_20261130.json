@@ -1,0 +1,494 @@
+{
+  "scope": "exploratory temporal transfer of filtered plant DNA proportions, no natural resource or density series",
+  "all_rows": 10923,
+  "primer_rows": {
+    "bryo": 427,
+    "EUKA": 6176,
+    "FUNGI_adj": 8,
+    "G-H.plant": 4150,
+    "ZEALE": 162
+  },
+  "gh_rows": 4150,
+  "unmapped_gh_rows": {
+    "absent": 2007
+  },
+  "duplicate_sample_MOTU": 0,
+  "host_habitat_method_counts": [
+    {
+      "host": "bank_vole",
+      "method": "Direct",
+      "habitat": "Forest",
+      "n": 70
+    },
+    {
+      "host": "bank_vole",
+      "method": "Indirect",
+      "habitat": "Forest",
+      "n": 57
+    },
+    {
+      "host": "tundra_vole",
+      "method": "Direct",
+      "habitat": "Ditch",
+      "n": 26
+    },
+    {
+      "host": "tundra_vole",
+      "method": "Indirect",
+      "habitat": "Ditch",
+      "n": 40
+    }
+  ],
+  "support": [
+    {
+      "host": "bank_vole",
+      "mode": "Direct",
+      "month_counts": {
+        "2018-01": 4,
+        "2018-02": 0,
+        "2018-03": 0,
+        "2018-04": 0,
+        "2018-06": 6,
+        "2018-07": 6,
+        "2018-08": 6,
+        "2019-01": 0,
+        "2019-02": 0,
+        "2019-03": 0,
+        "2019-04": 0,
+        "2019-06": 3,
+        "2019-07": 6,
+        "2019-08": 6
+      },
+      "matched_months": [
+        6,
+        7,
+        8
+      ],
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "host": "bank_vole",
+      "mode": "all_habitat",
+      "month_counts": {
+        "2018-01": 14,
+        "2018-02": 6,
+        "2018-03": 6,
+        "2018-04": 0,
+        "2018-06": 7,
+        "2018-07": 6,
+        "2018-08": 6,
+        "2019-01": 6,
+        "2019-02": 0,
+        "2019-03": 5,
+        "2019-04": 2,
+        "2019-06": 3,
+        "2019-07": 6,
+        "2019-08": 6
+      },
+      "matched_months": [
+        1,
+        3,
+        6,
+        7,
+        8
+      ],
+      "status": "GO"
+    },
+    {
+      "host": "tundra_vole",
+      "mode": "Direct",
+      "month_counts": {
+        "2018-01": 0,
+        "2018-02": 0,
+        "2018-03": 0,
+        "2018-04": 0,
+        "2018-06": 6,
+        "2018-07": 5,
+        "2018-08": 4,
+        "2019-01": 0,
+        "2019-02": 0,
+        "2019-03": 0,
+        "2019-04": 0,
+        "2019-06": 0,
+        "2019-07": 0,
+        "2019-08": 0
+      },
+      "matched_months": [],
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "host": "tundra_vole",
+      "mode": "all_habitat",
+      "month_counts": {
+        "2018-01": 7,
+        "2018-02": 0,
+        "2018-03": 7,
+        "2018-04": 0,
+        "2018-06": 10,
+        "2018-07": 12,
+        "2018-08": 12,
+        "2019-01": 0,
+        "2019-02": 0,
+        "2019-03": 0,
+        "2019-04": 1,
+        "2019-06": 1,
+        "2019-07": 0,
+        "2019-08": 0
+      },
+      "matched_months": [],
+      "status": "INSUFFICIENT_SUPPORT"
+    }
+  ],
+  "results": [
+    {
+      "host": "bank_vole",
+      "mode": "all_habitat",
+      "representation": "literal_taxon",
+      "n_matched_months": 5,
+      "n_samples": 65,
+      "mean_constant_TV": 0.5193794962031246,
+      "mean_season_TV": 0.5407700446320071,
+      "mean_gain": -0.021390548428882467,
+      "wins": 5,
+      "n_month_predictions": 10,
+      "year_gains": {
+        "2018": -0.002099287659727278,
+        "2019": -0.040681809198037655
+      },
+      "scores": [
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 1,
+          "n": 6,
+          "constant_TV": 0.42780472343026993,
+          "season_TV": 0.611149836850957,
+          "gain": -0.1833451134206871
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 3,
+          "n": 5,
+          "constant_TV": 0.519923864121709,
+          "season_TV": 0.5829329805443416,
+          "gain": -0.06300911642263263
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 6,
+          "n": 3,
+          "constant_TV": 0.6403010613642693,
+          "season_TV": 0.6932918263025252,
+          "gain": -0.05299076493825583
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.3797895378023852,
+          "season_TV": 0.3898707222762505,
+          "gain": -0.010081184473865301
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.5841778188871937,
+          "season_TV": 0.4781606856219411,
+          "gain": 0.10601713326525258
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 1,
+          "n": 14,
+          "constant_TV": 0.5247033725978647,
+          "season_TV": 0.6033858231684711,
+          "gain": -0.07868245057060641
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 3,
+          "n": 6,
+          "constant_TV": 0.6823554538901525,
+          "season_TV": 0.6716533692084925,
+          "gain": 0.010702084681660007
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 6,
+          "n": 7,
+          "constant_TV": 0.45095157896759974,
+          "season_TV": 0.4277790150649067,
+          "gain": 0.023172563902693066
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.528754282842356,
+          "season_TV": 0.5111225888222402,
+          "gain": 0.017631694020115884
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.45503326812744627,
+          "season_TV": 0.4383535984599452,
+          "gain": 0.016679669667501063
+        }
+      ]
+    },
+    {
+      "host": "bank_vole",
+      "mode": "all_habitat",
+      "representation": "genus_with_unresolved",
+      "n_matched_months": 5,
+      "n_samples": 65,
+      "mean_constant_TV": 0.47439196704347564,
+      "mean_season_TV": 0.4984391663340503,
+      "mean_gain": -0.024047199290574632,
+      "wins": 5,
+      "n_month_predictions": 10,
+      "year_gains": {
+        "2018": -0.011781178774299083,
+        "2019": -0.036313219806850185
+      },
+      "scores": [
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 1,
+          "n": 6,
+          "constant_TV": 0.34169305649791004,
+          "season_TV": 0.5585792712869777,
+          "gain": -0.21688621478906767
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 3,
+          "n": 5,
+          "constant_TV": 0.4535584258699014,
+          "season_TV": 0.575172527880896,
+          "gain": -0.1216141020109946
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 6,
+          "n": 3,
+          "constant_TV": 0.6402324026083566,
+          "season_TV": 0.6872939192931756,
+          "gain": -0.04706151668481906
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.32986254496670697,
+          "season_TV": 0.22738676728385382,
+          "gain": 0.10247577768285315
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.5754377299456312,
+          "season_TV": 0.473917773177854,
+          "gain": 0.10151995676777725
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 1,
+          "n": 14,
+          "constant_TV": 0.5226712461480871,
+          "season_TV": 0.5818778694820763,
+          "gain": -0.05920662333398918
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 3,
+          "n": 6,
+          "constant_TV": 0.6748560993938212,
+          "season_TV": 0.6674325194533317,
+          "gain": 0.0074235799404894776
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 6,
+          "n": 7,
+          "constant_TV": 0.3734864843687674,
+          "season_TV": 0.41795065410053395,
+          "gain": -0.044464169731766534
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.4189469281053912,
+          "season_TV": 0.3966500311651433,
+          "gain": 0.02229689694024789
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.4131747525301835,
+          "season_TV": 0.39813033021666056,
+          "gain": 0.015044422313522932
+        }
+      ]
+    },
+    {
+      "host": "bank_vole",
+      "mode": "all_habitat",
+      "representation": "motu",
+      "n_matched_months": 5,
+      "n_samples": 65,
+      "mean_constant_TV": 0.5194740629184027,
+      "mean_season_TV": 0.5408962612353717,
+      "mean_gain": -0.021422198316969017,
+      "wins": 5,
+      "n_month_predictions": 10,
+      "year_gains": {
+        "2018": -0.002174610917707065,
+        "2019": -0.04066978571623096
+      },
+      "scores": [
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 1,
+          "n": 6,
+          "constant_TV": 0.42806563432100136,
+          "season_TV": 0.6115624319898466,
+          "gain": -0.18349679766884525
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 3,
+          "n": 5,
+          "constant_TV": 0.519923864121709,
+          "season_TV": 0.5829329805443416,
+          "gain": -0.06300911642263263
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 6,
+          "n": 3,
+          "constant_TV": 0.6406553459232373,
+          "season_TV": 0.6934943701447825,
+          "gain": -0.052839024221545294
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.38007153500243435,
+          "season_TV": 0.38994097428766045,
+          "gain": -0.0098694392852261
+        },
+        {
+          "train_year": 2018,
+          "test_year": 2019,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.5841917357068529,
+          "season_TV": 0.47832628668975846,
+          "gain": 0.10586544901709444
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 1,
+          "n": 14,
+          "constant_TV": 0.5247263472920891,
+          "season_TV": 0.6033858231684711,
+          "gain": -0.078659475876382
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 3,
+          "n": 6,
+          "constant_TV": 0.6823662626002539,
+          "season_TV": 0.6716533692084925,
+          "gain": 0.010712893391761402
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 6,
+          "n": 7,
+          "constant_TV": 0.4509517966933498,
+          "season_TV": 0.4277794505164067,
+          "gain": 0.02317234617694308
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 7,
+          "n": 6,
+          "constant_TV": 0.5287548393956533,
+          "season_TV": 0.5115333273440121,
+          "gain": 0.01722151205164113
+        },
+        {
+          "train_year": 2019,
+          "test_year": 2018,
+          "month": 8,
+          "n": 6,
+          "constant_TV": 0.45503326812744627,
+          "season_TV": 0.4383535984599452,
+          "gain": 0.016679669667501063
+        }
+      ]
+    }
+  ],
+  "direct_unmapped_rows": 0,
+  "host_habitat_conflicting_rows": 0,
+  "host_assignment": "Direct: explicit demultiplex host labels; all_habitat: source habitat strata corroborated by all explicit labels and published 127/66 plant sample counts, not independently verified host for 95 indirect samples.",
+  "gh_sample_totals_range": [
+    0.9999999999999987,
+    1.000000000000001
+  ],
+  "status": "ANALYSIS_COMPLETE",
+  "provenance": {
+    "source_run": 46320942671,
+    "source_commit": "63645c91241bf0c1ef2426c95fba7bb57b8a0641",
+    "source_archive_sha256": "42a3659367cddb88f2176f7763c35b010bf7f5a1a70fd3f1482623545658694a",
+    "initial_marker_failure": 46321131259,
+    "diagnostic_run": 46321227636,
+    "run_id": 46321313627,
+    "job_id": 141529838368,
+    "conclusion": "success",
+    "artifact": [
+      {
+        "id": 15334520314,
+        "name": "neby-diet-season-transfer-v1",
+        "digest": "sha256:09941c2da1623a969d254325d61991a10cc8bbee3c3e702865722897c4635db8"
+      }
+    ],
+    "receipt_origin": "parsed complete stdout; ZIP not independently downloaded"
+  }
+}
