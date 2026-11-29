@@ -1,0 +1,128 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "effect_fit": false,
+  "kept": 130,
+  "reconciliation": {
+    "start_matches": 130,
+    "end_matches": 129,
+    "outside_matches": 127,
+    "end_matches_plus_outside": 120,
+    "end_matches_minus_outside": 120,
+    "all_species_valid_count": 130
+  },
+  "discrepancies": [
+    {
+      "key": [
+        "14",
+        "1",
+        "Rodent"
+      ],
+      "start_total_minus_components": 0,
+      "end_total_minus_components": 0,
+      "outside_total_minus_components": -1,
+      "outside_count": 11
+    },
+    {
+      "key": [
+        "15",
+        "1",
+        "Rodent"
+      ],
+      "start_total_minus_components": 0,
+      "end_total_minus_components": 0,
+      "outside_total_minus_components": 1,
+      "outside_count": 0
+    },
+    {
+      "key": [
+        "16",
+        "1",
+        "Arthropod"
+      ],
+      "start_total_minus_components": 0,
+      "end_total_minus_components": 0,
+      "outside_total_minus_components": -1,
+      "outside_count": 1
+    },
+    {
+      "key": [
+        "3",
+        "4",
+        "Arthropod"
+      ],
+      "start_total_minus_components": 0,
+      "end_total_minus_components": -30,
+      "outside_total_minus_components": 0,
+      "outside_count": 0
+    }
+  ],
+  "complete_pairs": 62,
+  "metadata_roster": [
+    {
+      "id": 41748726,
+      "name": "Removal2.csv",
+      "size": 17566,
+      "computed_md5": "e3c7be6ac2336a370e46eb766b3a91be",
+      "supplied_md5": "e3c7be6ac2336a370e46eb766b3a91be"
+    },
+    {
+      "id": 41748732,
+      "name": "DWDPlot.csv",
+      "size": 310,
+      "computed_md5": "",
+      "supplied_md5": "4dca00834eed237fb2c55a110ff1fdf9"
+    },
+    {
+      "id": 41748735,
+      "name": "HeightPAR.csv",
+      "size": 2445,
+      "computed_md5": "4bd3f9d7681d96e305d81ef0d60ff62e",
+      "supplied_md5": "4bd3f9d7681d96e305d81ef0d60ff62e"
+    },
+    {
+      "id": 42025362,
+      "name": "Fuka_and_Orrock.R",
+      "size": 9987,
+      "computed_md5": "0c819187993b058e16e46c210381b057",
+      "supplied_md5": "0c819187993b058e16e46c210381b057"
+    }
+  ],
+  "author_code_relevant_lines": [
+    {
+      "file": "Fuka_and_Orrock.R",
+      "sha256": "72c87ad999e672791f47bd4621f80f617735aa986dfeeaea36290b45f01eaded",
+      "lines": [
+        [
+          24,
+          "    data$Basswood = (1-(data$BasswoodEnd + data$BasswoodOutside)/(data$BasswoodStart))"
+        ],
+        [
+          25,
+          "    data$BlackCherry = (1-(data$BlackCherryEnd + data$BlackCherryOutside)/(data$BlackCherryStart))"
+        ],
+        [
+          26,
+          "    data$SugarMaple = (1-(data$SugarMapleEnd + data$SugarMapleOutside)/(data$SugarMapleStart))"
+        ],
+        [
+          27,
+          "    data$Buckthorn = (1-(data$BuckthornEnd + data$BuckthornOutside)/(data$BuckthornStart))"
+        ],
+        [
+          28,
+          "    data$TotalSeed = (1-(data$TotalSeedEnd + data$SeedsOutsideTotal)/(data$TotalSeedStart))"
+        ],
+        [
+          41,
+          "    dat <- filter(data, as.numeric(data$TippedOver) < 1)"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "run_id": 46269816214,
+    "job_id": 141367967261,
+    "artifact_id": 15312944733,
+    "artifact_zip_sha256_reported": "5c4a1517d7a965f491c8dc67b1b48c0964483224dd2074b09358f335925a0bc9"
+  }
+}

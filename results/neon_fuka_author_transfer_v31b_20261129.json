@@ -1,0 +1,749 @@
+{
+  "aggregate_discrepancy_exclusion_sensitivity": {
+    "score": {
+      "cross_species_improvement_fraction": -0.06404239449877092,
+      "equal_plot_RMSE": {
+        "baseline": 0.38476625815252874,
+        "cross_species": 0.4094076106469489,
+        "species_specific": 0.4078997384087361
+      },
+      "meets_fixed_gate": false,
+      "plot_scores": [
+        {
+          "n": 16,
+          "rmse": {
+            "baseline": 0.256646157189232,
+            "cross_species": 0.24839859476799792,
+            "species_specific": 0.20959658672475243
+          },
+          "site": "10"
+        },
+        {
+          "n": 12,
+          "rmse": {
+            "baseline": 0.44752963899364,
+            "cross_species": 0.5575153469994505,
+            "species_specific": 0.5599479142444114
+          },
+          "site": "11"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.4117096806137926,
+            "cross_species": 0.4245570494899419,
+            "species_specific": 0.4432009514129379
+          },
+          "site": "12"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.5358219542596838,
+            "cross_species": 0.5381755588084296,
+            "species_specific": 0.538232446686993
+          },
+          "site": "13"
+        },
+        {
+          "n": 16,
+          "rmse": {
+            "baseline": 0.21260944893813583,
+            "cross_species": 0.262338874712051,
+            "species_specific": 0.2811607883202935
+          },
+          "site": "14"
+        },
+        {
+          "n": 16,
+          "rmse": {
+            "baseline": 0.3007642118190113,
+            "cross_species": 0.24423512502565287,
+            "species_specific": 0.2075685964259098
+          },
+          "site": "15"
+        },
+        {
+          "n": 16,
+          "rmse": {
+            "baseline": 0.35261818349786406,
+            "cross_species": 0.35712074115827,
+            "species_specific": 0.3654691619457562
+          },
+          "site": "16"
+        },
+        {
+          "n": 16,
+          "rmse": {
+            "baseline": 0.3836000521376398,
+            "cross_species": 0.3163760996342061,
+            "species_specific": 0.28160132378161074
+          },
+          "site": "2"
+        },
+        {
+          "n": 12,
+          "rmse": {
+            "baseline": 0.4626927526267656,
+            "cross_species": 0.44600798817330983,
+            "species_specific": 0.4387614090528862
+          },
+          "site": "3"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.43773089145425104,
+            "cross_species": 0.461071952821913,
+            "species_specific": 0.47385827698444466
+          },
+          "site": "5"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.46925028858098033,
+            "cross_species": 0.5349123038774731,
+            "species_specific": 0.5352180241110471
+          },
+          "site": "6"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.2433488008782638,
+            "cross_species": 0.2789865643474964,
+            "species_specific": 0.25020963432911836
+          },
+          "site": "7"
+        },
+        {
+          "n": 20,
+          "rmse": {
+            "baseline": 0.2864855047719595,
+            "cross_species": 0.3409288057898363,
+            "species_specific": 0.34854499151631935
+          },
+          "site": "8"
+        },
+        {
+          "n": 12,
+          "rmse": {
+            "baseline": 0.4189739450928502,
+            "cross_species": 0.5063480022501481,
+            "species_specific": 0.5129853167344902
+          },
+          "site": "9"
+        }
+      ],
+      "plots_improved": 4,
+      "required_plots_improved": 11,
+      "species_scores": {
+        "Basswood": {
+          "baseline": 0.38719308377989414,
+          "cross_species": 0.4012038950492683,
+          "species_specific": 0.3997735428739758
+        },
+        "BlackCherry": {
+          "baseline": 0.3892285817985222,
+          "cross_species": 0.4127736817680801,
+          "species_specific": 0.42119795613697875
+        },
+        "Buckthorn": {
+          "baseline": 0.34168471497045994,
+          "cross_species": 0.3924180185822945,
+          "species_specific": 0.37799940686104466
+        },
+        "SugarMaple": {
+          "baseline": 0.4171504239365893,
+          "cross_species": 0.4302554910183487,
+          "species_specific": 0.4306026369547462
+        }
+      },
+      "treatment_scores": {
+        "Invaded": {
+          "baseline": 0.43020844430991306,
+          "cross_species": 0.47398571672159556,
+          "species_specific": 0.4796132322124021
+        },
+        "Removal": {
+          "baseline": 0.3331828946237205,
+          "cross_species": 0.33251574948444595,
+          "species_specific": 0.32052385351889673
+        }
+      }
+    },
+    "status": "COMPLETE"
+  },
+  "author_script_sha256": "72c87ad999e672791f47bd4621f80f617735aa986dfeeaea36290b45f01eaded",
+  "boundary": "Author-defined unrecovered seeds = start - inside residual - found outside, not known predation, survival, dispersal or germination. Rodent access contrast vs arthropod-only. Same annual five sessions; held-plot and other-species seasonal signal only, focal species intercept trained on other plots. Exploratory one woodland, no independent calendar year, region or causality.",
+  "paper_doi": "10.1002/ecs2.70134",
+  "primary": {
+    "cross_species_improvement_fraction": -0.05360204826166548,
+    "equal_plot_RMSE": {
+      "baseline": 0.3876132809328849,
+      "cross_species": 0.4083901467243119,
+      "species_specific": 0.4043638796382346
+    },
+    "meets_fixed_gate": false,
+    "plot_scores": [
+      {
+        "n": 16,
+        "rmse": {
+          "baseline": 0.2583602136552762,
+          "cross_species": 0.242470527673207,
+          "species_specific": 0.20403226868970178
+        },
+        "site": "10"
+      },
+      {
+        "n": 12,
+        "rmse": {
+          "baseline": 0.44257783370712195,
+          "cross_species": 0.5101454817514709,
+          "species_specific": 0.5130078784320309
+        },
+        "site": "11"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.3820756542303573,
+          "cross_species": 0.39322678641663716,
+          "species_specific": 0.4063651546194492
+        },
+        "site": "12"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.5312005271081722,
+          "cross_species": 0.538347838355211,
+          "species_specific": 0.5371374746437514
+        },
+        "site": "13"
+      },
+      {
+        "n": 16,
+        "rmse": {
+          "baseline": 0.21095602490671947,
+          "cross_species": 0.2619320546144895,
+          "species_specific": 0.2811607883202935
+        },
+        "site": "14"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.3281093991000224,
+          "cross_species": 0.2633264415413211,
+          "species_specific": 0.21337239225770932
+        },
+        "site": "15"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.359719566699765,
+          "cross_species": 0.39893384147818695,
+          "species_specific": 0.38953390952093847
+        },
+        "site": "16"
+      },
+      {
+        "n": 16,
+        "rmse": {
+          "baseline": 0.3770676331906519,
+          "cross_species": 0.2968501357358958,
+          "species_specific": 0.25872148259384176
+        },
+        "site": "2"
+      },
+      {
+        "n": 16,
+        "rmse": {
+          "baseline": 0.46267825393751394,
+          "cross_species": 0.47516826292001,
+          "species_specific": 0.46905082939437975
+        },
+        "site": "3"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.4551590991681431,
+          "cross_species": 0.4858873040348165,
+          "species_specific": 0.4959800903262146
+        },
+        "site": "5"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.4896782673915145,
+          "cross_species": 0.55200327371994,
+          "species_specific": 0.5527837381029864
+        },
+        "site": "6"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.24701326999891232,
+          "cross_species": 0.2832400717970622,
+          "species_specific": 0.2502221235444842
+        },
+        "site": "7"
+      },
+      {
+        "n": 20,
+        "rmse": {
+          "baseline": 0.2913888200402418,
+          "cross_species": 0.3483160371392553,
+          "species_specific": 0.35622480417723734
+        },
+        "site": "8"
+      },
+      {
+        "n": 12,
+        "rmse": {
+          "baseline": 0.4265567566768421,
+          "cross_species": 0.4670371545216758,
+          "species_specific": 0.4757644920040291
+        },
+        "site": "9"
+      }
+    ],
+    "plots_improved": 3,
+    "required_plots_improved": 11,
+    "species_scores": {
+      "Basswood": {
+        "baseline": 0.3935961793271784,
+        "cross_species": 0.4009600221641775,
+        "species_specific": 0.39656420828952316
+      },
+      "BlackCherry": {
+        "baseline": 0.3894711514063368,
+        "cross_species": 0.41028499651543104,
+        "species_specific": 0.4200948651997496
+      },
+      "Buckthorn": {
+        "baseline": 0.34480205961893606,
+        "cross_species": 0.3975099526778596,
+        "species_specific": 0.37536311784470144
+      },
+      "SugarMaple": {
+        "baseline": 0.41890575520757856,
+        "cross_species": 0.42427958653286735,
+        "species_specific": 0.42355666837242845
+      }
+    },
+    "treatment_scores": {
+      "Invaded": {
+        "baseline": 0.433298240337259,
+        "cross_species": 0.47188476138526747,
+        "species_specific": 0.47478913099958797
+      },
+      "Removal": {
+        "baseline": 0.33576888782575737,
+        "cross_species": 0.33300119497590275,
+        "species_specific": 0.31874060832725
+      }
+    }
+  },
+  "prior_V30": "STOP_TOTAL_COUNT_DISCREPANCY",
+  "source_doi": "10.6084/m9.figshare.23802342.v1",
+  "source_sha256": "336aed38a94bdd5fcbb78407650454259d91bf176d0f2ccea277a72d202ef3f0",
+  "source_support": {
+    "aggregate_discrepancy_keys": [
+      [
+        "14",
+        "1",
+        "Rodent"
+      ],
+      [
+        "15",
+        "1",
+        "Rodent"
+      ],
+      [
+        "16",
+        "1",
+        "Arthropod"
+      ],
+      [
+        "3",
+        "4",
+        "Arthropod"
+      ]
+    ],
+    "clean_plot_sessions": 59,
+    "clean_species_rows": 236,
+    "matched_plot_sessions": 62,
+    "matched_species_rows": 248,
+    "overturned": {
+      "Arthropod": 5,
+      "Rodent": 5
+    },
+    "paired_plots_by_treatment_season": [
+      {
+        "plots": 5,
+        "season": "Late Summer",
+        "treatment": "Invaded"
+      },
+      {
+        "plots": 5,
+        "season": "Autumn",
+        "treatment": "Invaded"
+      },
+      {
+        "plots": 7,
+        "season": "Winter",
+        "treatment": "Invaded"
+      },
+      {
+        "plots": 6,
+        "season": "Spring",
+        "treatment": "Invaded"
+      },
+      {
+        "plots": 7,
+        "season": "Early Summer",
+        "treatment": "Invaded"
+      },
+      {
+        "plots": 6,
+        "season": "Late Summer",
+        "treatment": "Removal"
+      },
+      {
+        "plots": 7,
+        "season": "Autumn",
+        "treatment": "Removal"
+      },
+      {
+        "plots": 7,
+        "season": "Winter",
+        "treatment": "Removal"
+      },
+      {
+        "plots": 6,
+        "season": "Spring",
+        "treatment": "Removal"
+      },
+      {
+        "plots": 6,
+        "season": "Early Summer",
+        "treatment": "Removal"
+      }
+    ],
+    "retained_depots": 130,
+    "species_residual_invalid_keys": []
+  },
+  "status": "DESCRIPTIVE_TRANSFER_NOT_SUPPORTED",
+  "treatment_season_species_means": [
+    {
+      "mean_y": 0.52,
+      "season": "Late Summer",
+      "species": "Basswood",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.62,
+      "season": "Late Summer",
+      "species": "BlackCherry",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.6,
+      "season": "Late Summer",
+      "species": "SugarMaple",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.24000000000000005,
+      "season": "Late Summer",
+      "species": "Buckthorn",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.5,
+      "season": "Autumn",
+      "species": "Basswood",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.56,
+      "season": "Autumn",
+      "species": "BlackCherry",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.8,
+      "season": "Autumn",
+      "species": "SugarMaple",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.52,
+      "season": "Autumn",
+      "species": "Buckthorn",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.2857142857142857,
+      "season": "Winter",
+      "species": "Basswood",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.6571428571428571,
+      "season": "Winter",
+      "species": "BlackCherry",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.5571428571428572,
+      "season": "Winter",
+      "species": "SugarMaple",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.35714285714285715,
+      "season": "Winter",
+      "species": "Buckthorn",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.39999999999999997,
+      "season": "Spring",
+      "species": "Basswood",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.4166666666666667,
+      "season": "Spring",
+      "species": "BlackCherry",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.6,
+      "season": "Spring",
+      "species": "SugarMaple",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.5,
+      "season": "Spring",
+      "species": "Buckthorn",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.2714285714285714,
+      "season": "Early Summer",
+      "species": "Basswood",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.6,
+      "season": "Early Summer",
+      "species": "BlackCherry",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.5285714285714286,
+      "season": "Early Summer",
+      "species": "SugarMaple",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.5428571428571428,
+      "season": "Early Summer",
+      "species": "Buckthorn",
+      "treatment": "Invaded"
+    },
+    {
+      "mean_y": 0.6,
+      "season": "Late Summer",
+      "species": "Basswood",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.39999999999999997,
+      "season": "Late Summer",
+      "species": "BlackCherry",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.6,
+      "season": "Late Summer",
+      "species": "SugarMaple",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.08333333333333333,
+      "season": "Late Summer",
+      "species": "Buckthorn",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.5857142857142856,
+      "season": "Autumn",
+      "species": "Basswood",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.34285714285714286,
+      "season": "Autumn",
+      "species": "BlackCherry",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.4571428571428572,
+      "season": "Autumn",
+      "species": "SugarMaple",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.19999999999999998,
+      "season": "Autumn",
+      "species": "Buckthorn",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.12857142857142856,
+      "season": "Winter",
+      "species": "Basswood",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.04285714285714286,
+      "season": "Winter",
+      "species": "BlackCherry",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.014285714285714287,
+      "season": "Winter",
+      "species": "SugarMaple",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.09999999999999999,
+      "season": "Winter",
+      "species": "Buckthorn",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.21666666666666667,
+      "season": "Spring",
+      "species": "Basswood",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.06666666666666667,
+      "season": "Spring",
+      "species": "BlackCherry",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.08333333333333333,
+      "season": "Spring",
+      "species": "SugarMaple",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.03333333333333333,
+      "season": "Spring",
+      "species": "Buckthorn",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.18333333333333335,
+      "season": "Early Summer",
+      "species": "Basswood",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.16666666666666666,
+      "season": "Early Summer",
+      "species": "BlackCherry",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.13333333333333333,
+      "season": "Early Summer",
+      "species": "SugarMaple",
+      "treatment": "Removal"
+    },
+    {
+      "mean_y": 0.25,
+      "season": "Early Summer",
+      "species": "Buckthorn",
+      "treatment": "Removal"
+    }
+  ],
+  "provenance": {
+    "analysis_commit": "af58cb3217f5e775b0c4ebb061a8cb11a34b258e",
+    "run_id": 46270029419,
+    "job_id": 141368632273,
+    "artifact_id": 15313787703,
+    "artifact_zip_sha256_reported": "19caa419ef6642fca1de2c7b1884d6c77d913243838c1f9d1b49b03bc77fdc45",
+    "extracted_from_stdout": true,
+    "zip_bytes_independently_verified": false,
+    "initial_encoding_stop_run": 46269969426,
+    "initial_v30_stop_run": 46269700217
+  },
+  "descriptive_four_species_season_means": [
+    {
+      "treatment": "Invaded",
+      "season": "Late Summer",
+      "mean_access_associated_unrecovered_difference": 0.49500000000000005
+    },
+    {
+      "treatment": "Invaded",
+      "season": "Autumn",
+      "mean_access_associated_unrecovered_difference": 0.595
+    },
+    {
+      "treatment": "Invaded",
+      "season": "Winter",
+      "mean_access_associated_unrecovered_difference": 0.4642857142857143
+    },
+    {
+      "treatment": "Invaded",
+      "season": "Spring",
+      "mean_access_associated_unrecovered_difference": 0.47916666666666663
+    },
+    {
+      "treatment": "Invaded",
+      "season": "Early Summer",
+      "mean_access_associated_unrecovered_difference": 0.48571428571428565
+    },
+    {
+      "treatment": "Removal",
+      "season": "Late Summer",
+      "mean_access_associated_unrecovered_difference": 0.42083333333333334
+    },
+    {
+      "treatment": "Removal",
+      "season": "Autumn",
+      "mean_access_associated_unrecovered_difference": 0.3964285714285714
+    },
+    {
+      "treatment": "Removal",
+      "season": "Winter",
+      "mean_access_associated_unrecovered_difference": 0.07142857142857142
+    },
+    {
+      "treatment": "Removal",
+      "season": "Spring",
+      "mean_access_associated_unrecovered_difference": 0.09999999999999999
+    },
+    {
+      "treatment": "Removal",
+      "season": "Early Summer",
+      "mean_access_associated_unrecovered_difference": 0.18333333333333332
+    }
+  ]
+}

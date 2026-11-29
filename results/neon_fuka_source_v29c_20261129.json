@@ -1,0 +1,118 @@
+{
+  "status": "STOP_SOURCE",
+  "article": 23802342,
+  "effect_opened": false,
+  "title": "Fuka and Orrock Ecosphere",
+  "doi": "10.6084/m9.figshare.23802342.v1",
+  "version": 1,
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "description": "<p dir=\"ltr\">Invasive shrubs dramatically reduce the biodiversity of native plants, making invaded areas important targets of conservation and restoration. Adding se­­eds of native plant species, in addition to the removal of invasive plants, is a potentially promising means for restoration of native plant communities. However, because seed survival may vary among seasons, it is essential to understand temporal patterns of seed survival. For example, dense habitats created by invasive shrubs exhibit seasonal changes in structure and food resources that could create seasonal variation in seed survival by altering the activity and abundance of native seed-eating rodents. Despite the potential for invasive shrubs to generate seasonal changes in granivory, we lack experimental studies to evaluate changes in granivory caused by invasive plants over a full year. We mechanically removed the widespread invasive species common buckthorn (<i>Rhamnus cathartica</i>) from half of 14 sites (20 x 20m) in a deciduous oak-maple forest to track rodent and arthropod granivory of three native tree species, basswood (<i>Tilia americana</i>), black cherry (<i>Prunus serotina</i>), and sugar maple (<i>Acer saccharum</i>) and the invasive shrub <i>R. cathartica</i> over a year. Our results reveal that the effect of invasive shrubs on granivory changed across seasons. Seeds in invaded habitats experienced, on average, 25.9% higher seed removal than seeds in areas with <i>R. cathartica</i> removed, with the largest difference in removal occurring in winter. Seed removal was almost entirely due to rodent granivores that removed seeds at similar rates among species. These results indicate that, following removal of invasive shrubs, sowing seeds in winter may optimize seedling establishment by minimizing granivory. Our findings further reinforce the importance of removing invasive shrubs as an important restoration tool because invasions may amplify granivory throughout the year. Understanding the mechanisms that could be affecting seasonal granivory within invaded systems, the important role of rodent granivores, and the similarities in seed consumption between native and nonnative seeds are critical for continual conservation and restoration efforts aimed at promoting forest regeneration.</p>",
+  "files": [
+    {
+      "id": 41748726,
+      "name": "Removal2.csv",
+      "size": 17566,
+      "computed_md5": "e3c7be6ac2336a370e46eb766b3a91be",
+      "supplied_md5": "e3c7be6ac2336a370e46eb766b3a91be",
+      "sha256": "336aed38a94bdd5fcbb78407650454259d91bf176d0f2ccea277a72d202ef3f0",
+      "schema": {
+        "header": [
+          "Site",
+          "Session",
+          "Season",
+          "Treatment",
+          "Access",
+          "BasswoodStart",
+          "BlackCherryStart",
+          "SugarMapleStart",
+          "BuckthornStart",
+          "TotalSeedStart",
+          "BasswoodEnd",
+          "BlackCherryEnd",
+          "SugarMapleEnd",
+          "BuckthornEnd",
+          "TotalSeedEnd",
+          "gPAR",
+          "cPAR",
+          "hPAR",
+          "BasswoodOutside",
+          "BlackCherryOutside",
+          "SugarMapleOutside",
+          "BuckthornOutside",
+          "SeedsOutsideTotal",
+          "TippedOver",
+          "FragmentsFound",
+          "LeafLitter",
+          "DWD",
+          "HerbaceousVeg",
+          "BareGround",
+          "BuckthornStem",
+          "OtherStem",
+          "TotalStem",
+          "SeedFall",
+          "PlotDWDM",
+          "PlotDWDL"
+        ],
+        "rows": 140,
+        "design_fields": {
+          "Site": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "2",
+            "3",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "Session": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "Season": [
+            "Autumn",
+            "Early Summer",
+            "Late Summer",
+            "Spring",
+            "Winter"
+          ],
+          "Treatment": [
+            "Invaded",
+            "Removal"
+          ],
+          "Access": [
+            "Arthropod",
+            "Rodent"
+          ]
+        }
+      }
+    },
+    {
+      "id": 41748732,
+      "name": "DWDPlot.csv",
+      "size": 310,
+      "computed_md5": "",
+      "supplied_md5": "4dca00834eed237fb2c55a110ff1fdf9"
+    }
+  ],
+  "reason": "ValueError: provider checksum",
+  "provenance": {
+    "run_id": 46269512544,
+    "job_id": 141367026685,
+    "artifact_id": 15314015416,
+    "artifact_zip_sha256_reported": "817adec8fe23d60c17410d8e76c9fbb07514fb8a50ac53ee0b238067183fd455"
+  }
+}

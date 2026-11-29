@@ -1,0 +1,22 @@
+# V31b — author-defined seasonal transfer: no held-plot predictive support
+29 November 2026. V28 archived e8450cffb54db659ca1cc52515e83058dd6c2351; no further same-cohort subgroup rescue. Fuka & Orrock 2024, Ecosphere DOI 10.1002/ecs2.70134, data 10.6084/m9.figshare.23802342.v1. The original paper already describes seasonal seed removal and differences associated with invasion. This is a new descriptive held-plot test of whether shared seasonal anomalies transfer across species in the same woodland and annual cycle, not discovery of seasonal granivory, cross-year replication or new generality. 
+
+## Source and corrections
+Original Removal2.csv 17566 bytes SHA256 336aed38a94bdd5fcbb78407650454259d91bf176d0f2ccea277a72d202ef3f0, author R file SHA256 72c87ad999e672791f47bd4621f80f617735aa986dfeeaea36290b45f01eaded. V29 failed title substring then wrong download key, corrected with exact DOI/title and documented download_url convention. V29c verified main table, ancillary DWD checksum missing, not used or retried. V30 count gate stopped because one total End differs by -30 and three Outside totals differ by ±1. Diagnostic confirmed the authors explicitly compute each species-specific unrecovered fraction with inside residual + outside recoveries, and calculate the aggregate endpoint separately; no total column repaired. V31 pre-effect lock 12eda2d34615ae60d12cfddc02ad0948038839cc; V31 initial codec typo corrected without changing estimand in af58cb3217f5e775b0c4ebb061a8cb11a34b258e. All 130 non-overturned depots have valid author-defined species fractions. Of 140 depots ten overturned, five each access. 62 complete paired plot-sessions, four species each, 248 records, 14 sites. Sensitivity excludes any pair with a discrepancy in either arm, retains 59 pairs/236 records and all sites. V30 STOP preserved. 
+
+| Model | Primary equal-plot RMSE | Discrepancy-exclusion sensitivity |
+|---|---:|---:|
+| baseline | 0.387613 | 0.384766 |
+| cross_species | 0.408390 | 0.409408 |
+| species_specific | 0.404364 | 0.407900 |
+
+Primary shared seasonal signal worsens RMSE by 5.36%, 3/14 plots improve (required 11). Sensitivity worsens 6.40%, 4/14 improve. All four species' primary equal-plot RMSEs increase with shared anomaly. Species-specific seasonal model also has larger overall RMSE. Primary NOT SUPPORTED and sensitivity NOT SUPPORTED. No selecting the shrub-removal subgroup or changing seasons to rescue. Descriptive treatment-specific primary baseline→shared RMSE: invaded 0.433298→0.471885, removal 0.335769→0.333001. These subgroup differences are not a prespecified causal treatment interaction test. Original paper's treatment×season interaction p=0.466 for total removal; no claim of significant interaction.
+
+## Observed paired mean seasonal pattern (percentage points)
+| Treatment | Late Summer | Autumn | Winter | Spring | Early Summer |
+|---|---:|---:|---:|---:|---:|
+| Invaded | 49.50 | 59.50 | 46.43 | 47.92 | 48.57 |
+| Removal | 42.08 | 39.64 | 7.14 | 10.00 | 18.33 |
+Equal-species mean of per-cell mean all-access minus arthropod-only unrecovered fraction. Each matched season may have different sets of plots; no imputation. The mean winter decrease in shrub-removed plots appears in all four species relative to autumn, consistent with the original published descriptive patterns; it does NOT establish a transferable seasonal rule or survival. This is a difference in the fraction not recovered in or outside depots, not confirmed consumption or recruitment. Two access arms adjacent, no direct actor identity or natural seed rain. Plant species share depots. One annual cycle; held-plot not held-season or independent landscapes. Source correction and all failed gates reported, no causal ecological mechanism. 
+
+Completed [run 46270029419](https://github.com/zuizui0223/neon/actions/runs/46270029419), job 141368632273, artifact 15313787703, GitHub-reported ZIP SHA256 19caa419ef6642fca1de2c7b1884d6c77d913243838c1f9d1b49b03bc77fdc45. Compact result extracted from stdout; full individual predictions are in artifact, artifact ZIP not independently verified. Reproduce using module analysis.run_neon_fuka_author_transfer_v31. No new positive transferable pattern; preserve V28, V30, V31 stops/non-support. Close this specification rather than search alternate subsets. Future test needs repeated independent seasonal deployments and actual resource/consumer measurements linked to fate, not another post-hoc fit to the same experiment. No merge/submission.
