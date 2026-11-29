@@ -1,0 +1,13 @@
+{
+  "status": "STOP_SOURCE_OR_SUPPORT",
+  "reason": "ValueError: bird copy values",
+  "source_sha256": "99145a4a05e4c3df82081a22c042f711734b53d3aa8a16c3e5e8e5f48dd52234",
+  "no_overlap_fitted": true,
+  "provenance": {
+    "analysis_commit": "43ba08a31fe3af0887e50b4e000ee52b03fb08cf",
+    "run_id": 46272232650,
+    "job_id": 141375497050,
+    "artifact_id": 15314413046,
+    "artifact_zip_sha256_reported": "c7874ba287cf3602fb3393710d196a22b3bbb47c92296f9585ae6c7b45c7"
+  }
+}

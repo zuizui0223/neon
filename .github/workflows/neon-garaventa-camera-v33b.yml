@@ -1,0 +1,21 @@
+name: NEON Garaventa camera table diagnostic V33b
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-garaventa-camera-v33b.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl==3.1.5
+      - run: python3 -m analysis.diagnose_neon_garaventa_camera_v33b
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garaventa-camera-v33b
+          path: build/neon_garaventa_camera_diagnostic_v33b.json
+          if-no-files-found: error
