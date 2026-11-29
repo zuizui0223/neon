@@ -27,7 +27,7 @@ jobs:
               items=json.loads(b); assert isinstance(items,list) and 0<len(items)<100
               (root/'collection.json').write_bytes(b)
               for a in items:
-                  i=a['id']; v=a['version']; row={'id':i,'version':v,'title':a['title'],'files':[]}
+                  i=a['id']; versions=json.loads(get(f'https://api.figshare.com/v2/articles/{i}/versions',2_000_000)); v=max(x['version'] for x in versions); row={'id':i,'version':v,'title':a['title'],'files':[]}
                   out['articles'].append(row)
                   try:
                       meta=get(f'https://api.figshare.com/v2/articles/{i}/versions/{v}',2_000_000)
