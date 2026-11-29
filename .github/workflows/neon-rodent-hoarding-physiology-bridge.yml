@@ -1,0 +1,66 @@
+name: Rodent hoarding exploratory physiology bridge
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-rodent-hoarding-physiology-bridge.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-table-audit
+          run-id: 46273831490
+          github-token: ${{ github.token }}
+          path: input
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv, json, collections, pathlib, re, math
+          root=pathlib.Path('input')
+          with (root/'table_1.csv').open(encoding='utf8',newline='') as f: raw=list(csv.DictReader(f))
+          with (root/'table_1_exact_join.csv').open(encoding='utf8',newline='') as f: join=list(csv.DictReader(f))
+          assert len(raw)==183 and len(join)==166
+          assert len({r['combine_name'] for r in join})==166
+          assert all(r['label'] in {'S','L','SL'} for r in join)
+          n=collections.Counter((r['label'],r['hibernation_torpor']) for r in join)
+          tab={label:{v:n[label,v] for v in ['0','1','NA']} for label in ['S','L','SL']}
+          assert sum(sum(r.values()) for r in tab.values())==166
+          # Exploratory primary comparison: L vs S, observed 0/1 only, family-stratified exact conditional null.
+          binary=[r for r in join if r['label'] in {'L','S'} and r['hibernation_torpor'] in {'0','1'}]
+          fam=collections.defaultdict(list)
+          for r in binary: fam[r['family']].append(r)
+          distribution={0:1.0}; expected=0.0; obs=0; informative=[]; num=den=0.0
+          for name, rr in sorted(fam.items()):
+              N=len(rr); K=sum(r['label']=='L' for r in rr); H=sum(r['hibernation_torpor']=='1' for r in rr); A=sum(r['label']=='L' and r['hibernation_torpor']=='1' for r in rr)
+              if not 0<K<N or not 0<H<N: continue
+              B=H-A; C=K-A; D=N-A-B-C
+              informative.append({'family':name,'n':N,'L_torpor':A,'S_torpor':B,'L_no_torpor':C,'S_no_torpor':D})
+              expected+=K*H/N; obs+=A; num+=A*D/N; den+=B*C/N
+              pmf={a:math.comb(K,a)*math.comb(N-K,H-a)/math.comb(N,H) for a in range(max(0,H-(N-K)),min(H,K)+1)}
+              new=collections.defaultdict(float)
+              for x,p in distribution.items():
+                  for a,q in pmf.items(): new[x+a]+=p*q
+              distribution=new
+          p_two=sum(p for x,p in distribution.items() if abs(x-expected)>=abs(obs-expected)-1e-10) if informative else None
+          audit=json.loads((root/'audit.json').read_text())
+          refs=[p for p in audit['paragraphs'] if re.match(r'^\[\d+\]',p)]
+          # Title keyword inventory only. These are not confirmed seasonal contrasts.
+          temporal=re.compile(r'\b(season\w*|winter\w*|spring|autumn|summer|interannual|annual|temporal|phenolog\w*|mast\w*)\b',re.I)
+          resource=re.compile(r'\b(food|seed|resource)\s+(availability|abundance|supply|production)\b',re.I)
+          cand=[p for p in refs if temporal.search(p) or resource.search(p)]
+          (pathlib.Path('build')/'candidate_reference_titles.txt').write_text('\n'.join(cand))
+          report={'scope':'exploratory, selected known hoarders only; family conditioning is not phylogenetic or causal adjustment; no climate fit','raw_n':len(raw),'nonstandard_raw_rows':[r for r in raw if r['Hoarding behavior'] not in {'S','L','SL'}],'exact_join':len(join),'observed_torpor_by_label':tab,'binary_n':len(binary),'informative_families':informative,'informative_n':sum(r['n'] for r in informative),'observed_L_torpor':obs,'expected_L_torpor':expected,'CMH_OR':num/den if den else None,'conditional_two_sided_p':p_two,'reference_count':len(refs),'keyword_candidate_count':len(cand)}
+          pathlib.Path('build/physiology_bridge.json').write_text(json.dumps(report,indent=2,ensure_ascii=False))
+          print(json.dumps(report,indent=2,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rodent-hoarding-physiology-bridge
+          path: build/
+          if-no-files-found: error
