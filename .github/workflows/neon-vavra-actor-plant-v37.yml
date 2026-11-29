@@ -1,0 +1,20 @@
+name: NEON Vavra actor plant seasonal allocation V37
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-vavra-actor-plant-v37.yml'
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m analysis.run_neon_vavra_actor_plant_v37
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neon-vavra-actor-plant-v37
+          path: build/neon_vavra_actor_plant_v37.json
+          if-no-files-found: error
