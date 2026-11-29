@@ -1,0 +1,863 @@
+{
+  "Fuka": {
+    "offered_per_species": 10,
+    "result": {
+      "both_gate": false,
+      "by_session": {
+        "Autumn": {
+          "mean_composition_TV": {
+            "equal": 0.30913647642679903,
+            "finite": 0.23952815572880143,
+            "multinomial": 0.2786262115563426
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 7.624444635988749,
+            "finite": 6.206586823647545,
+            "multinomial": 5.818570599163406
+          },
+          "n": 10,
+          "plots": 10
+        },
+        "Early Summer": {
+          "mean_composition_TV": {
+            "equal": 0.4413417464888053,
+            "finite": 0.39685166203627453,
+            "multinomial": 0.4189826638809675
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 7.862860707091995,
+            "finite": 8.623148031985464,
+            "multinomial": 6.106304336144074
+          },
+          "n": 9,
+          "plots": 9
+        },
+        "Late Summer": {
+          "mean_composition_TV": {
+            "equal": 0.28778978066797867,
+            "finite": 0.2650971269947834,
+            "multinomial": 0.28320078835690576
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.800583494580854,
+            "finite": 5.9985611377713335,
+            "multinomial": 5.76462074512782
+          },
+          "n": 10,
+          "plots": 10
+        },
+        "Spring": {
+          "mean_composition_TV": {
+            "equal": 0.4057431771947901,
+            "finite": 0.40785197686353436,
+            "multinomial": 0.3985855386206373
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.115171091736494,
+            "finite": 6.20086499997978,
+            "multinomial": 5.115337343241187
+          },
+          "n": 11,
+          "plots": 11
+        },
+        "Winter": {
+          "mean_composition_TV": {
+            "equal": 0.3730231760473697,
+            "finite": 0.40034017981260067,
+            "multinomial": 0.39140659539905054
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 8.653716936755039,
+            "finite": 8.121085937815632,
+            "multinomial": 6.200951099273437
+          },
+          "n": 9,
+          "plots": 9
+        }
+      },
+      "descriptive_sessions": [
+        {
+          "composition": [
+            0.2851063829787234,
+            0.225531914893617,
+            0.30638297872340425,
+            0.1829787234042553
+          ],
+          "contexts": 12,
+          "counts": [
+            67,
+            53,
+            72,
+            43
+          ],
+          "per_offered_fraction": 0.4895833333333333,
+          "session": "Autumn",
+          "total_handled_or_unrecovered": 235
+        },
+        {
+          "composition": [
+            0.164021164021164,
+            0.2751322751322751,
+            0.24867724867724866,
+            0.31216931216931215
+          ],
+          "contexts": 13,
+          "counts": [
+            31,
+            52,
+            47,
+            59
+          ],
+          "per_offered_fraction": 0.36346153846153845,
+          "session": "Early Summer",
+          "total_handled_or_unrecovered": 189
+        },
+        {
+          "composition": [
+            0.2966507177033493,
+            0.2631578947368421,
+            0.3157894736842105,
+            0.12440191387559808
+          ],
+          "contexts": 11,
+          "counts": [
+            62,
+            55,
+            66,
+            26
+          ],
+          "per_offered_fraction": 0.475,
+          "session": "Late Summer",
+          "total_handled_or_unrecovered": 209
+        },
+        {
+          "composition": [
+            0.2605633802816901,
+            0.20422535211267606,
+            0.29577464788732394,
+            0.23943661971830985
+          ],
+          "contexts": 12,
+          "counts": [
+            37,
+            29,
+            42,
+            34
+          ],
+          "per_offered_fraction": 0.29583333333333334,
+          "session": "Spring",
+          "total_handled_or_unrecovered": 142
+        },
+        {
+          "composition": [
+            0.18831168831168832,
+            0.33116883116883117,
+            0.2597402597402597,
+            0.22077922077922077
+          ],
+          "contexts": 14,
+          "counts": [
+            29,
+            51,
+            40,
+            34
+          ],
+          "per_offered_fraction": 0.275,
+          "session": "Winter",
+          "total_handled_or_unrecovered": 154
+        }
+      ],
+      "full_total_contexts": 2,
+      "gate_vs_each_baseline": {
+        "equal": false,
+        "multinomial": false
+      },
+      "infeasible_multinomial_mean_contexts": 6,
+      "informative_contexts": 49,
+      "per_plot": [
+        {
+          "mean_composition_TV": {
+            "equal": 0.55,
+            "finite": 0.47979755637084087,
+            "multinomial": 0.522924227015647
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 5.076746814320438,
+            "finite": 4.22562328773763,
+            "multinomial": 3.9150970560168727
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "10"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.08653846153846154,
+            "finite": 0.09596372938317929,
+            "multinomial": 0.12675848780382787
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 4.794991385562832,
+            "finite": 6.0872815884517095,
+            "multinomial": 6.677732398620812
+          },
+          "n": 2,
+          "plots": 1,
+          "site": "11"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.20192910315490958,
+            "finite": 0.2085417909597001,
+            "multinomial": 0.2053798929149977
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 11.412867794468685,
+            "finite": 14.356560488682243,
+            "multinomial": 8.242312209521433
+          },
+          "n": 5,
+          "plots": 1,
+          "site": "12"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.31196581196581197,
+            "finite": 0.2971958802633633,
+            "multinomial": 0.3343936156436156
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 2.7928722650687257,
+            "finite": 2.299390083144449,
+            "multinomial": 4.5581008067255615
+          },
+          "n": 3,
+          "plots": 1,
+          "site": "13"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.2094017094017094,
+            "finite": 0.18095712672764308,
+            "multinomial": 0.2034774526237275
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.489459642822321,
+            "finite": 5.332165491781777,
+            "multinomial": 5.415675179330144
+          },
+          "n": 3,
+          "plots": 1,
+          "site": "14"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.5020833333333333,
+            "finite": 0.5104769119750713,
+            "multinomial": 0.47555203913383826
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 7.971192779792971,
+            "finite": 6.929218619282372,
+            "multinomial": 5.772721019102541
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "15"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.24049731182795703,
+            "finite": 0.2760899477688187,
+            "multinomial": 0.24696964230990712
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 7.744462032802593,
+            "finite": 8.219940174278705,
+            "multinomial": 6.3848776906119955
+          },
+          "n": 5,
+          "plots": 1,
+          "site": "16"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.35504310344827583,
+            "finite": 0.3531348001977165,
+            "multinomial": 0.3662623771441907
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.064814556198601,
+            "finite": 4.725299415461913,
+            "multinomial": 4.692940074475731
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "2"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.13876603876603877,
+            "finite": 0.11606797289533373,
+            "multinomial": 0.12983595513988927
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 10.3317868027232,
+            "finite": 7.949058758822642,
+            "multinomial": 7.346682721997392
+          },
+          "n": 3,
+          "plots": 1,
+          "site": "3"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.375,
+            "finite": 0.37870957994665666,
+            "multinomial": 0.36068789953771807
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 11.073198423368433,
+            "finite": 9.52316161758631,
+            "multinomial": 7.42944258520086
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "5"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.5330882352941176,
+            "finite": 0.44680022124925783,
+            "multinomial": 0.4988875915365606
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.450461560336097,
+            "finite": 5.627838537419981,
+            "multinomial": 4.954844265065809
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "6"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.5125,
+            "finite": 0.43067215932416575,
+            "multinomial": 0.4624520602601925
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 5.800752787163238,
+            "finite": 4.483973709606214,
+            "multinomial": 4.494158740552404
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "7"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.75,
+            "finite": 0.6662457288884892,
+            "multinomial": 0.7193590347395098
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 1.386294361119898,
+            "finite": 1.3542228971920123,
+            "multinomial": 1.327548640410435
+          },
+          "n": 2,
+          "plots": 1,
+          "site": "8"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.2926267281105991,
+            "finite": 0.2893728416374084,
+            "multinomial": 0.2960228437670859
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 11.713058831568533,
+            "finite": 12.195642153229883,
+            "multinomial": 8.360610236388558
+          },
+          "n": 2,
+          "plots": 1,
+          "site": "9"
+        }
+      ],
+      "required_wins": 11,
+      "scores": {
+        "mean_composition_TV": {
+          "equal": 0.36138855977437245,
+          "finite": 0.3378590176848318,
+          "multinomial": 0.353497365683622
+        },
+        "mean_conditional_negative_log_score": {
+          "equal": 7.078782859808325,
+          "finite": 6.664955487334132,
+          "multinomial": 5.683767401715754
+        },
+        "n": 49,
+        "plots": 14
+      },
+      "status": "CONDITIONAL_ALLOCATION_EVALUATED",
+      "total_contexts": 62,
+      "unsupported_folds": [],
+      "wins": {
+        "equal": 10,
+        "multinomial": 4
+      },
+      "zero_total_contexts": 11
+    },
+    "source": {
+      "aggregate_discrepancy_keys": [
+        [
+          "14",
+          "1",
+          "Rodent"
+        ],
+        [
+          "15",
+          "1",
+          "Rodent"
+        ],
+        [
+          "16",
+          "1",
+          "Arthropod"
+        ],
+        [
+          "3",
+          "4",
+          "Arthropod"
+        ]
+      ],
+      "author_sha256": "72c87ad999e672791f47bd4621f80f617735aa986dfeeaea36290b45f01eaded",
+      "clean_plot_sessions": 59,
+      "clean_species_rows": 236,
+      "endpoint": "author-defined all-access unrecovered count, not rodent-only count; retain V31 exact matched contexts",
+      "matched_plot_sessions": 62,
+      "matched_species_rows": 248,
+      "overturned": {
+        "Arthropod": 5,
+        "Rodent": 5
+      },
+      "paired_plots_by_treatment_season": [
+        {
+          "plots": 5,
+          "season": "Late Summer",
+          "treatment": "Invaded"
+        },
+        {
+          "plots": 5,
+          "season": "Autumn",
+          "treatment": "Invaded"
+        },
+        {
+          "plots": 7,
+          "season": "Winter",
+          "treatment": "Invaded"
+        },
+        {
+          "plots": 6,
+          "season": "Spring",
+          "treatment": "Invaded"
+        },
+        {
+          "plots": 7,
+          "season": "Early Summer",
+          "treatment": "Invaded"
+        },
+        {
+          "plots": 6,
+          "season": "Late Summer",
+          "treatment": "Removal"
+        },
+        {
+          "plots": 7,
+          "season": "Autumn",
+          "treatment": "Removal"
+        },
+        {
+          "plots": 7,
+          "season": "Winter",
+          "treatment": "Removal"
+        },
+        {
+          "plots": 6,
+          "season": "Spring",
+          "treatment": "Removal"
+        },
+        {
+          "plots": 6,
+          "season": "Early Summer",
+          "treatment": "Removal"
+        }
+      ],
+      "retained_depots": 130,
+      "source_sha256": "336aed38a94bdd5fcbb78407650454259d91bf176d0f2ccea277a72d202ef3f0",
+      "species_residual_invalid_keys": []
+    },
+    "species": [
+      "Basswood",
+      "BlackCherry",
+      "SugarMaple",
+      "Buckthorn"
+    ]
+  },
+  "Vavra": {
+    "offered_per_species": 18,
+    "result": {
+      "both_gate": false,
+      "by_session": {
+        "1": {
+          "mean_composition_TV": {
+            "equal": 0.5128205128205128,
+            "finite": 0.5286930550548281,
+            "multinomial": 0.4970118099702452
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 6.629123614910201,
+            "finite": 9.238570910280353,
+            "multinomial": 6.343893758095851
+          },
+          "n": 2,
+          "plots": 2
+        },
+        "4": {
+          "mean_composition_TV": {
+            "equal": 0.5925925925925926,
+            "finite": 0.5038853111166482,
+            "multinomial": 0.5025278712983546
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 13.86327230613903,
+            "finite": 13.459624498947704,
+            "multinomial": 7.907412361253942
+          },
+          "n": 6,
+          "plots": 6
+        },
+        "10": {
+          "mean_composition_TV": {
+            "equal": 0.4798331613347093,
+            "finite": 0.46865524338702375,
+            "multinomial": 0.42886675007055225
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 16.158893573503846,
+            "finite": 14.459117138082146,
+            "multinomial": 8.735784070388865
+          },
+          "n": 5,
+          "plots": 5
+        },
+        "12": {
+          "mean_composition_TV": {
+            "equal": 0.4953102453102452,
+            "finite": 0.3800740514115665,
+            "multinomial": 0.40591991372573766
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 9.880358409540722,
+            "finite": 8.363202301115239,
+            "multinomial": 5.8508521859351115
+          },
+          "n": 6,
+          "plots": 6
+        }
+      },
+      "descriptive_sessions": [
+        {
+          "composition": [
+            0.3333333333333333,
+            0.5,
+            0.16666666666666666
+          ],
+          "contexts": 14,
+          "counts": [
+            6,
+            9,
+            3
+          ],
+          "per_offered_fraction": 0.023809523809523808,
+          "session": "1",
+          "total_handled_or_unrecovered": 18
+        },
+        {
+          "composition": [
+            0.43529411764705883,
+            0.49411764705882355,
+            0.07058823529411765
+          ],
+          "contexts": 14,
+          "counts": [
+            37,
+            42,
+            6
+          ],
+          "per_offered_fraction": 0.11243386243386243,
+          "session": "10",
+          "total_handled_or_unrecovered": 85
+        },
+        {
+          "composition": [
+            0.38461538461538464,
+            0.5054945054945055,
+            0.10989010989010989
+          ],
+          "contexts": 14,
+          "counts": [
+            35,
+            46,
+            10
+          ],
+          "per_offered_fraction": 0.12037037037037036,
+          "session": "12",
+          "total_handled_or_unrecovered": 91
+        },
+        {
+          "composition": [
+            0.8307692307692308,
+            0.16923076923076924,
+            0
+          ],
+          "contexts": 14,
+          "counts": [
+            54,
+            11,
+            0
+          ],
+          "per_offered_fraction": 0.08597883597883597,
+          "session": "4",
+          "total_handled_or_unrecovered": 65
+        }
+      ],
+      "full_total_contexts": 0,
+      "gate_vs_each_baseline": {
+        "equal": false,
+        "multinomial": false
+      },
+      "infeasible_multinomial_mean_contexts": 2,
+      "informative_contexts": 19,
+      "per_plot": [
+        {
+          "mean_composition_TV": {
+            "equal": 0.3659430846930847,
+            "finite": 0.37045800352016045,
+            "multinomial": 0.31778679595496995
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 7.4469532189515935,
+            "finite": 7.6409863089058305,
+            "multinomial": 5.342148898736318
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "RG04"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.5364145658263306,
+            "finite": 0.6260108209877446,
+            "multinomial": 0.6016878500564637
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 22.85713537488128,
+            "finite": 33.93268985460325,
+            "multinomial": 18.419305250705204
+          },
+          "n": 2,
+          "plots": 1,
+          "site": "RG06"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6666666666666667,
+            "finite": 0.6780484841172056,
+            "multinomial": 0.621082621082621
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 5.911086961940708,
+            "finite": 6.229414124859979,
+            "multinomial": 4.85218547622056
+          },
+          "n": 1,
+          "plots": 1,
+          "site": "RG07"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6666666666666666,
+            "finite": 0.3451935559270757,
+            "multinomial": 0.46003981905975144
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 1.0986122886681073,
+            "finite": 0.42518201780061693,
+            "multinomial": 0.6188315784216571
+          },
+          "n": 2,
+          "plots": 1,
+          "site": "RG09"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6666666666666666,
+            "finite": 0.7026627277884097,
+            "multinomial": 0.6312684365781711
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 3.4143458545056653,
+            "finite": 3.809760886022465,
+            "multinomial": 2.9930591102344475
+          },
+          "n": 1,
+          "plots": 1,
+          "site": "RG11"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6666666666666666,
+            "finite": 0.6415813524828019,
+            "multinomial": 0.59846547314578
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 1.0986122886681073,
+            "finite": 1.0260535693319737,
+            "multinomial": 0.9124617546370577
+          },
+          "n": 1,
+          "plots": 1,
+          "site": "RG12"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6535087719298246,
+            "finite": 0.5793865157043274,
+            "multinomial": 0.5686658447968775
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 16.67362828372299,
+            "finite": 16.709760375630182,
+            "multinomial": 9.583322604629585
+          },
+          "n": 4,
+          "plots": 1,
+          "site": "RG13"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.2671957671957672,
+            "finite": 0.1147404181604313,
+            "multinomial": 0.15683205841521122
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 16.497220145162537,
+            "finite": 5.129967894915278,
+            "multinomial": 5.31870585166464
+          },
+          "n": 3,
+          "plots": 1,
+          "site": "RG16"
+        },
+        {
+          "mean_composition_TV": {
+            "equal": 0.6666666666666666,
+            "finite": 0.5961178526167594,
+            "multinomial": 0.59846547314578
+          },
+          "mean_conditional_negative_log_score": {
+            "equal": 32.204972513018944,
+            "finite": 29.135825563437088,
+            "multinomial": 16.424311583467038
+          },
+          "n": 1,
+          "plots": 1,
+          "site": "RG18"
+        }
+      ],
+      "required_wins": 7,
+      "scores": {
+        "mean_composition_TV": {
+          "equal": 0.5729328358864823,
+          "finite": 0.517133303478324,
+          "multinomial": 0.5060327080261807
+        },
+        "mean_conditional_negative_log_score": {
+          "equal": 11.911396325502215,
+          "finite": 11.559960066167406,
+          "multinomial": 7.162703567635169
+        },
+        "n": 19,
+        "plots": 9
+      },
+      "status": "CONDITIONAL_ALLOCATION_EVALUATED",
+      "total_contexts": 56,
+      "unsupported_folds": [],
+      "wins": {
+        "equal": 4,
+        "multinomial": 2
+      },
+      "zero_total_contexts": 37
+    },
+    "source": {
+      "actor_records": 504,
+      "actor_tray_difference": [],
+      "observed_tray_endpoint": "recorded seed removals includes eaten in situ; actor check diagnostic only",
+      "paper_published_total": 259,
+      "plot_sessions": 56,
+      "tray_rows": 168,
+      "tray_total": 259
+    },
+    "species": [
+      "ACSA",
+      "LON",
+      "TSCA"
+    ]
+  },
+  "boundary": "Retrospective conditional allocation given realized held-out seed loss, not future intensity, causal preference, natural diet or seed fate after movement. Two convenience forests, one annual cycle each. Fisher conditional odds are a statistical capacity-aware null, not a sequential behavioral model. Finite model log-score gain can reflect mathematical support alone. Previously analyzed sources; distinct estimand, not fresh external replication. No claim that failure to improve implies constant preferences.",
+  "status": "TWO_SOURCE_CONDITIONAL_ALLOCATION",
+  "provenance": {
+    "analysis_commit": "2145a136d2d86cf0ed60ea42ed6c6c77bac4ab33",
+    "run_id": 46275356018,
+    "job_id": 141385260760,
+    "artifact_id": 15315743102,
+    "artifact_zip_sha256_reported": "80ecc9508f5c82ee69caec1117d5f10ac346bcf3addbe0b7a473207b2388358c",
+    "compact_receipt_from_stdout": true,
+    "full_predictions_in_artifact": true,
+    "artifact_zip_independently_verified": false
+  },
+  "posthoc_descriptive_dec_apr_accounting": {
+    "scope": "Selected descriptive contrast after outcomes; exact identity only, not an independent test or causal decomposition. All source session summaries retained.",
+    "total_dec": 91,
+    "total_apr": 65,
+    "components": [
+      {
+        "species": "ACSA",
+        "dec": 35,
+        "apr": 54,
+        "count_change": 19,
+        "intensity_component": -15.8,
+        "allocation_component": 34.800000000000004
+      },
+      {
+        "species": "LON",
+        "dec": 46,
+        "apr": 11,
+        "count_change": -35,
+        "intensity_component": -8.771428571428572,
+        "allocation_component": -26.228571428571428
+      },
+      {
+        "species": "TSCA",
+        "dec": 10,
+        "apr": 0,
+        "count_change": -10,
+        "intensity_component": -1.4285714285714286,
+        "allocation_component": -8.571428571428571
+      }
+    ]
+  }
+}
