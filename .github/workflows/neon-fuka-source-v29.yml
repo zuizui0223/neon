@@ -1,4 +1,4 @@
-name: NEON Fuka seasonal granivory V29 source
+name: NEON Fuka seasonal granivory V29b source
 on:
   push:
     branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
