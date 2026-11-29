@@ -1,0 +1,39 @@
+{
+  "status": "SOURCE_DISCOVERY_ONLY",
+  "doi": "10.57760/sciencedb.j00001.00471",
+  "paper_doi": "10.3389/fpls.2022.1068795",
+  "source_outcomes_opened": false,
+  "doi_landing": {
+    "status": "REACHED_LANDING",
+    "http": 200,
+    "final_host": "www.scidb.cn",
+    "final_path": "/detail",
+    "mime": "text/html; charset=utf-8",
+    "bytes": 797738,
+    "sha256": "622640c7346ce8ff2c3a59eccfbb29c9d3fb1fd141ac52e0015e005fd452a54f",
+    "title": "Diversity and stability of a rodent community",
+    "advertised_file_links": []
+  },
+  "datacite": {
+    "status": "DATACITE_METADATA",
+    "url": "https://www.scidb.cn/detail?dataSetId=068f9d078cd748b49f098d1516c0616b",
+    "sizes": [
+      "111964 bytes",
+      "1 files"
+    ],
+    "license": "CC BY 4.0"
+  },
+  "article_supplement_roster": {
+    "status": "SUPPLEMENT_ROSTER",
+    "files": [
+      "DataSheet_1.docx"
+    ]
+  },
+  "provenance": {
+    "analysis_commit": "79840c77550babd28de4eb31b81b0786fe71d114",
+    "run_id": 46273106245,
+    "job_id": 141378241497,
+    "artifact_id": 15314379959,
+    "artifact_zip_sha256_reported": "87ca260274f97e54859bc43bf2991d9d0197b63b4abee6850a215d1a4da84b66"
+  }
+}

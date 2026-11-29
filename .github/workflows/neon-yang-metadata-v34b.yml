@@ -1,0 +1,20 @@
+name: NEON ScienceDB public metadata V34b
+on:
+  push:
+    branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
+    paths:
+      - '.github/workflows/neon-yang-metadata-v34b.yml'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m analysis.diagnose_neon_yang_metadata_v34b
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yang-metadata-v34b
+          path: build/neon_yang_public_metadata_v34b.json
+          if-no-files-found: error
