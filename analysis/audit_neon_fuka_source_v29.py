@@ -27,14 +27,14 @@ def schema(name,b):
 def main():
     o={"status":"STOP_SOURCE","article":ARTICLE,"effect_opened":False}
     try:
-        a=json.loads(read(f"https://api.figshare.com/v2/articles/{ARTICLE}",CAP))
+        a=json.loads(read(f"https://api.figshare.com/v2/articles/{ARTICLE}/versions/1",CAP))
         if a["id"]!=ARTICLE or not a.get("is_public",True):raise ValueError("article identity")
         o.update(title=a["title"],doi=a["doi"],version=a["version"],license=a.get("license"),description=a.get("description","")[:3500],files=[])
         if a["doi"]!="10.6084/m9.figshare.23802342.v1" or a["title"]!="Fuka and Orrock Ecosphere" or "granivory" not in a.get("description","").lower():raise ValueError("source metadata mismatch")
         for f in a["files"]:
             z={k:f.get(k) for k in ("id","name","size","computed_md5","supplied_md5")};o["files"].append(z)
             if not 0<f["size"]<=CAP:raise ValueError("file size")
-            b=read(f["downloadUrl"],f["size"])
+            b=read(f["download_url"],f["size"])
             if len(b)!=f["size"] or hashlib.md5(b).hexdigest()!=f["computed_md5"]:raise ValueError("provider checksum")
             z["sha256"]=hashlib.sha256(b).hexdigest()
             if zipfile.is_zipfile(io.BytesIO(b)) and not f["name"].lower().endswith(".xlsx"):
