@@ -19,7 +19,7 @@ def check_author():
         require(f"data${sp} = (1-(data${sp}End + data${sp}Outside)/(data${sp}Start))".replace("\$","$") in text,"author formula mismatch "+sp)
     return CODE_SHA
 def make(raw,out):
-    rd=csv.DictReader(io.StringIO(raw.decode("utf8-sig"),newline="")); rows=list(rd)
+    rd=csv.DictReader(io.StringIO(raw.decode("utf-8-sig"),newline="")); rows=list(rd)
     require(len(rows)==140 and set(r["Site"] for r in rows)==SITES and len(rd.fieldnames)==len(set(rd.fieldnames)) and all(None not in r and all(v is not None for v in r.values()) for r in rows),"source roster")
     require(set((r["Session"],r["Season"]) for r in rows)==set((str(i+1),s) for i,s in enumerate(SEAS)),"calendar")
     keys=set();treat={};lost=Counter();valid={};bad=set();invalid=[]

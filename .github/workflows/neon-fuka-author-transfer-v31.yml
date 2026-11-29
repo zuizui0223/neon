@@ -1,4 +1,4 @@
-name: NEON Fuka author-defined unrecovered seed transfer V31
+name: NEON Fuka author-defined unrecovered seed transfer V31b
 on:
   push:
     branches: [analysis/seasonal-seed-fate-stage-v1-20261125]
