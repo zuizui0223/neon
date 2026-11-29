@@ -1,0 +1,49 @@
+name: Neby plant marker and host identity diagnostic
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-neby-marker-diagnostic.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: seasonal-realized-diet-source-v1
+          run-id: 46320942671
+          github-token: ${{ github.token }}
+          path: input
+      - shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib,tarfile,io,csv,hashlib,collections,json,re
+          p=pathlib.Path('input/neby_filtered.tar.gz');assert hashlib.sha256(p.read_bytes()).hexdigest()=='42a3659367cddb88f2176f7763c35b010bf7f5a1a70fd3f1482623545658694a'
+          with tarfile.open(p,'r:gz') as t:
+              files=[x for x in t.getmembers() if x.isfile()]
+              d=list(csv.DictReader(io.StringIO(t.extractfile(next(x for x in files if x.name.endswith('/Table_J_overviewOnAllData_edible.csv'))).read().decode('utf-8-sig'))))
+              ids=collections.defaultdict(set)
+              for x in files:
+                  if '/1_Demultiplexing sample descriptions/' not in x.name or not x.name.endswith('.txt'):continue
+                  for l in t.extractfile(x).read().decode('utf-8-sig').splitlines():
+                      a=l.split('\t')
+                      if len(a)<2:continue
+                      m=re.fullmatch(r'([^_]+)_r\d+_(\d{4}-\d{2}-\d{2})_.*_(bank_vole|tundra_vole)',a[1])
+                      if m:ids[m[1],m[2][:7]].add(m[3])
+          report=[]
+          for marker in sorted({r['Primer'] for r in d}):
+              rows=[r for r in d if r['Primer']==marker]
+              keys={(r['Sample_ID'],r['date']) for r in rows}
+              groups=collections.Counter((tuple(sorted(ids.get(k,set()))),r['Habitat'],r['TypeOfSampling']) for k in keys for r in rows[:0])
+              meta={ (r['Sample_ID'],r['date']):(r['Habitat'],r['TypeOfSampling']) for r in rows }
+              groups=collections.Counter((tuple(sorted(ids.get(k,set()))),*meta[k]) for k in keys)
+              report.append({'marker':marker,'rows':len(rows),'samples':len(keys),'top_names':collections.Counter(r['scientific_name'] for r in rows).most_common(10),'host_groups':[[list(k[0]),k[1],k[2],v] for k,v in groups.items()],'unmapped_keys':sorted(k for k in keys if len(ids.get(k,set()))!=1),'dup_motu':len(rows)-len({(r['Sample_ID'],r['date'],r['MotusID']) for r in rows})})
+          pathlib.Path('build').mkdir(exist_ok=True);pathlib.Path('build/diagnostic.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neby-marker-diagnostic
+          path: build/diagnostic.json
