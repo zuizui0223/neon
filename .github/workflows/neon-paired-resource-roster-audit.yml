@@ -1,0 +1,62 @@
+name: Paired long term resource roster audit
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-paired-resource-roster-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rothwald-longterm-source
+          run-id: 46314191992
+          github-token: ${{ github.token }}
+          path: austria
+      - uses: actions/download-artifact@v4
+        with:
+          name: holt-longterm-source
+          run-id: 46314224453
+          github-token: ${{ github.token }}
+          path: holt
+      - run: python -m pip install openpyxl
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import pathlib,hashlib,zipfile,csv,io,json,openpyxl,re
+          a=next(pathlib.Path('austria').glob('26426186_*'));h=next(pathlib.Path('holt').glob('50529696_*'))
+          assert hashlib.sha256(a.read_bytes()).hexdigest()=='fd23922462b6eb73ac7ca83c156a8f8cafa5b02e1b57eef9d0164b70ca10139e'
+          assert hashlib.sha256(h.read_bytes()).hexdigest()=='ca47ac53e0f5b91fedaad3d7a6c3ba0be3efc918cbe280729c06818e35c768e5'
+          report={'scope':'schema and original code audit; no effect','rothwald':[],'holt':[]}
+          book=openpyxl.load_workbook(a,read_only=True,data_only=True)
+          for sh in book:
+              rows=list(sh.values)
+              report['rothwald'].append({'sheet':sh.title,'dimensions':[sh.max_row,sh.max_column],'first_rows':rows[:6],'last_rows':rows[-2:]})
+              with open('build/austria_'+re.sub(r'[^A-Za-z0-9_-]','_',sh.title)+'.csv','w',newline='',encoding='utf8') as f:csv.writer(f).writerows(rows)
+          book.close()
+          with zipfile.ZipFile(h) as z:
+              for item in z.infolist():
+                  if item.is_dir():continue
+                  name=pathlib.PurePosixPath(item.filename).name
+                  b=z.read(item);p=pathlib.Path('build')/('holt_'+name);p.write_bytes(b)
+                  s=b.decode('utf-8-sig',errors='replace')
+                  row={'name':name,'lines':len(s.splitlines()),'first_lines':s.splitlines()[:5]}
+                  if name=='README.txt':row['text']=s
+                  if name in ('1_DataOrg.R','2_DataAnalysis.R'):
+                      l=s.splitlines()
+                      inds={j for i,x in enumerate(l) if re.search(r'seeds83|mice83|redoak_year|trap.night|abundance|seed crop|acorn|trap effort|mast',x,re.I) for j in range(max(0,i-1),min(len(l),i+2))}
+                      row['relevant_code']=[f'{i+1}: {l[i]}' for i in sorted(inds)][:180]
+                  report['holt'].append(row)
+          pathlib.Path('build/audit.json').write_text(json.dumps(report,indent=2,default=str,ensure_ascii=False))
+          print(json.dumps(report,indent=2,default=str,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-resource-roster-audit
+          path: build/
+          if-no-files-found: error
