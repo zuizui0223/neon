@@ -1,0 +1,76 @@
+name: Rodent hoarding macro source gate
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-rodent-hoarding-macro-source.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: python -m pip install openpyxl
+      - name: Fetch pinned Figshare original and inventory
+        shell: bash
+        run: |
+          mkdir -p build/hoarding
+          python - <<'PY'
+          import urllib.request as u, json, pathlib, hashlib, csv, io, zipfile
+          import openpyxl
+          root=pathlib.Path('build/hoarding')
+          receipt={'scope':'source inventory only; no ecological fit','sources':[]}
+          def get(url, limit):
+              req=u.Request(url,headers={'User-Agent':'NEON source audit/1.0'})
+              with u.urlopen(req,timeout=30) as resp:
+                  b=resp.read(limit+1)
+                  if len(b)>limit: raise ValueError('size cap exceeded')
+                  return b
+          for article,version in [(19134968,3),(13028255,4)]:
+              rec={'article':article,'version':version,'files':[]}
+              receipt['sources'].append(rec)
+              try:
+                  url=f'https://api.figshare.com/v2/articles/{article}/versions/{version}'
+                  raw=get(url,2_000_000); meta=json.loads(raw)
+                  (root/f'{article}-metadata.json').write_bytes(raw)
+                  rec['title']=meta['title']; rec['doi']=meta['doi']
+                  assert str(meta['doi']).lower().endswith(f'{article}.v{version}'), 'version mismatch'
+                  files=meta['files']
+                  if not files: raise ValueError('empty files')
+                  for f in files:
+                      row={'id':f['id'],'name':f['name'],'size':f['size']}
+                      rec['files'].append(row)
+                      try:
+                          if not 0<f['size']<=25_000_000: raise ValueError('file size cap')
+                          b=get(f['downloadUrl'] if 'downloadUrl' in f else f['download_url'],25_000_000)
+                          row['sha256']=hashlib.sha256(b).hexdigest()
+                          row['actual_size']=len(b)
+                          if len(b)!=f['size']: raise ValueError('byte size mismatch')
+                          md5=f.get('computed_md5') or f.get('supplied_md5')
+                          if md5 and hashlib.md5(b).hexdigest()!=md5: raise ValueError('md5 mismatch')
+                          p=root/f"{f['id']}_{pathlib.Path(f['name']).name}"
+                          p.write_bytes(b)
+                          if p.suffix.lower()=='.xlsx':
+                              w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+                              row['sheets']=[{'name':s.title,'rows':s.max_row,'cols':s.max_column,'header':list(next(s.iter_rows(min_row=1,max_row=1,values_only=True),()))} for s in w]
+                              w.close()
+                          elif p.suffix.lower() in ('.csv','.tsv'):
+                              r=csv.reader(io.StringIO(b.decode('utf-8-sig')),delimiter='\t' if p.suffix.lower()=='.tsv' else ',')
+                              row['header']=next(r,[]); row['rows']=sum(1 for _ in r)
+                          elif p.suffix.lower()=='.zip':
+                              with zipfile.ZipFile(io.BytesIO(b)) as z:
+                                  row['members']=[{'name':i.filename,'size':i.file_size} for i in z.infolist()[:200]]
+                          row['status']='VERIFIED_BYTES'
+                      except Exception as e: row['status']='STOP'; row['error']=str(e)
+                  rec['status']='GO' if all(f['status']=='VERIFIED_BYTES' for f in rec['files']) else 'STOP'
+              except Exception as e: rec['status']='STOP'; rec['error']=str(e)
+          (root/'receipt.json').write_text(json.dumps(receipt,indent=2,default=str))
+          print(json.dumps(receipt,indent=2,default=str))
+          if receipt['sources'][0]['status']!='GO': raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rodent-hoarding-source-v1
+          path: build/hoarding/
+          if-no-files-found: error
