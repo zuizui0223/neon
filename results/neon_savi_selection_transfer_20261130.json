@@ -1,0 +1,248 @@
+{
+  "scope": "Exploratory held-month prediction of published fraction of sampled voles whose qPCR relative DNA share exceeded estimated vegetation cover. Not actual dietary composition, seed consumption, fixed selection coefficient or independent individual plasticity. Positive cover in all six months; exclude zero-cover threshold artifacts. Equal cell/held month weighting. Ridge logistic on log cover and identity, no p-values; only one orchard/year. No validation beyond source. Source n per Table 4 and Results; Table 1 caption and Table 5 January n inconsistent, not used.",
+  "all_taxa": 33,
+  "positive_all_months": [
+    "Bellis perennis",
+    "Elytrigia repens",
+    "Erigeron sp.",
+    "Geranium pusillum",
+    "Malva neglecta",
+    "Plantago lanceolata",
+    "Plantago major",
+    "Taraxacum officinale",
+    "Trifolium pratense",
+    "Trifolium repens"
+  ],
+  "n_cells": 60,
+  "n_vole_samples": 84,
+  "configs": [
+    {
+      "lambda": 0.005,
+      "mse": {
+        "pooled": 0.0354290197398057,
+        "cover": 0.03662999791481252,
+        "taxon": 0.020389558615938993,
+        "cover_taxon": 0.02088571389147414
+      },
+      "cover_plus_taxon_gain": 0.01574428402333838,
+      "months_improved": 6,
+      "folds": [
+        {
+          "month": "Nov.",
+          "scores": {
+            "pooled": 0.02166650202945395,
+            "cover": 0.02044598736634481,
+            "taxon": 0.00962855675538685,
+            "cover_taxon": 0.008102469006732555
+          },
+          "gain_identity_over_cover": 0.012343518359612256
+        },
+        {
+          "month": "Jan.",
+          "scores": {
+            "pooled": 0.023209470172394723,
+            "cover": 0.0241934727283868,
+            "taxon": 0.009080204216808375,
+            "cover_taxon": 0.012576477107275419
+          },
+          "gain_identity_over_cover": 0.01161699562111138
+        },
+        {
+          "month": "Mar.",
+          "scores": {
+            "pooled": 0.08977651601425736,
+            "cover": 0.08741525461328413,
+            "taxon": 0.056102374574827495,
+            "cover_taxon": 0.05358285725174056
+          },
+          "gain_identity_over_cover": 0.03383239736154357
+        },
+        {
+          "month": "May",
+          "scores": {
+            "pooled": 0.05153421920016291,
+            "cover": 0.049567914137027706,
+            "taxon": 0.032173504846585675,
+            "cover_taxon": 0.03141820927143745
+          },
+          "gain_identity_over_cover": 0.018149704865590255
+        },
+        {
+          "month": "Jul.",
+          "scores": {
+            "pooled": 0.015522480512509138,
+            "cover": 0.01566583523690352,
+            "taxon": 0.003461289361507347,
+            "cover_taxon": 0.0037084822302683126
+          },
+          "gain_identity_over_cover": 0.011957353006635208
+        },
+        {
+          "month": "Sep.",
+          "scores": {
+            "pooled": 0.010864930510056173,
+            "cover": 0.022491523406928157,
+            "taxon": 0.011891421940518234,
+            "cover_taxon": 0.015925788481390535
+          },
+          "gain_identity_over_cover": 0.006565734925537622
+        }
+      ]
+    },
+    {
+      "lambda": 0.02,
+      "mse": {
+        "pooled": 0.0354290197398057,
+        "cover": 0.03624353070035781,
+        "taxon": 0.025087250770580705,
+        "cover_taxon": 0.025376865070813517
+      },
+      "cover_plus_taxon_gain": 0.010866665629544293,
+      "months_improved": 6,
+      "folds": [
+        {
+          "month": "Nov.",
+          "scores": {
+            "pooled": 0.02166650202945395,
+            "cover": 0.020556310979903004,
+            "taxon": 0.012314434585512499,
+            "cover_taxon": 0.011087764530860529
+          },
+          "gain_identity_over_cover": 0.009468546449042475
+        },
+        {
+          "month": "Jan.",
+          "scores": {
+            "pooled": 0.023209470172394723,
+            "cover": 0.02400103593803322,
+            "taxon": 0.013193091729464859,
+            "cover_taxon": 0.014830803672153592
+          },
+          "gain_identity_over_cover": 0.00917023226587963
+        },
+        {
+          "month": "Mar.",
+          "scores": {
+            "pooled": 0.08977651601425736,
+            "cover": 0.08769492317465233,
+            "taxon": 0.07128838029682166,
+            "cover_taxon": 0.06851808225222933
+          },
+          "gain_identity_over_cover": 0.019176840922423
+        },
+        {
+          "month": "May",
+          "scores": {
+            "pooled": 0.05153421920016291,
+            "cover": 0.04979838044615611,
+            "taxon": 0.03946548273698475,
+            "cover_taxon": 0.038432115473096995
+          },
+          "gain_identity_over_cover": 0.011366264973059113
+        },
+        {
+          "month": "Jul.",
+          "scores": {
+            "pooled": 0.015522480512509138,
+            "cover": 0.015565563216996054,
+            "taxon": 0.0062784391255398,
+            "cover_taxon": 0.006377888576737055
+          },
+          "gain_identity_over_cover": 0.009187674640258998
+        },
+        {
+          "month": "Sep.",
+          "scores": {
+            "pooled": 0.010864930510056173,
+            "cover": 0.019844970446406127,
+            "taxon": 0.007983676149160693,
+            "cover_taxon": 0.013014535919803593
+          },
+          "gain_identity_over_cover": 0.006830434526602534
+        }
+      ]
+    },
+    {
+      "lambda": 0.1,
+      "mse": {
+        "pooled": 0.0354290197398057,
+        "cover": 0.035584754394485225,
+        "taxon": 0.0322650045213032,
+        "cover_taxon": 0.03232386503858297
+      },
+      "cover_plus_taxon_gain": 0.003260889355902255,
+      "months_improved": 6,
+      "folds": [
+        {
+          "month": "Nov.",
+          "scores": {
+            "pooled": 0.02166650202945395,
+            "cover": 0.020927433018946985,
+            "taxon": 0.018706998138043635,
+            "cover_taxon": 0.017961971706137937
+          },
+          "gain_identity_over_cover": 0.0029654613128090486
+        },
+        {
+          "month": "Jan.",
+          "scores": {
+            "pooled": 0.023209470172394723,
+            "cover": 0.023561205506582392,
+            "taxon": 0.02004419135871674,
+            "cover_taxon": 0.020468177520828315
+          },
+          "gain_identity_over_cover": 0.0030930279857540773
+        },
+        {
+          "month": "Mar.",
+          "scores": {
+            "pooled": 0.08977651601425736,
+            "cover": 0.08851249876742626,
+            "taxon": 0.0849388676370895,
+            "cover_taxon": 0.08351161386197023
+          },
+          "gain_identity_over_cover": 0.005000884905456027
+        },
+        {
+          "month": "May",
+          "scores": {
+            "pooled": 0.05153421920016291,
+            "cover": 0.050472913104262516,
+            "taxon": 0.04808849002340636,
+            "cover_taxon": 0.04714506718115945
+          },
+          "gain_identity_over_cover": 0.003327845923103069
+        },
+        {
+          "month": "Jul.",
+          "scores": {
+            "pooled": 0.015522480512509138,
+            "cover": 0.015402749649621062,
+            "taxon": 0.012488594540280156,
+            "cover_taxon": 0.012362298198510868
+          },
+          "gain_identity_over_cover": 0.003040451451110194
+        },
+        {
+          "month": "Sep.",
+          "scores": {
+            "pooled": 0.010864930510056173,
+            "cover": 0.014631726320072124,
+            "taxon": 0.009322885430282875,
+            "cover_taxon": 0.012494061762891046
+          },
+          "gain_identity_over_cover": 0.0021376645571810782
+        }
+      ]
+    }
+  ],
+  "primary_lambda": 0.02,
+  "source_xml_sha256": "2b402dea87cb77a2efc1099ac8c6dba238950f9c8e2649f08a2420208f245ffe",
+  "provenance": {
+    "source_run": 46320942671,
+    "source_job": 141528666699,
+    "source_doi": "10.1038/s41598-019-50676-1",
+    "execution": "JavaScript tool on parsed exact source receipt stdout; no new Actions run",
+    "analysis_commit": "b0422a2c05a8094e4f43b2a90755a6997dfb2c0e"
+  }
+}
