@@ -1,0 +1,73 @@
+name: Japanese wood mouse diet source gate V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-japan-woodmouse-diet-source.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: python -m pip install openpyxl beautifulsoup4
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u, pathlib, json, hashlib, io, zipfile, concurrent.futures
+          from bs4 import BeautifulSoup
+          import openpyxl
+          root=pathlib.Path('build')
+          def get(url,cap=8_000_000):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'NEON public research data audit 1.0'}),timeout=20) as r:
+                  b=r.read(cap+1)
+                  if len(b)>cap: raise ValueError('size cap')
+                  return b,r.geturl()
+          urls={
+              'fujii_s1':'https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0302189.s001&type=supplementary',
+              'fujii_s4':'https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0302189.s004&type=supplementary',
+              'fujii_s5':'https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0302189.s005&type=supplementary',
+              'sato_si8':'https://static-content.springer.com/esm/art%3A10.1007%2Fs13364-021-00601-7/MediaObjects/13364_2021_601_MOESM8_ESM.xlsx',
+              'sato_si4':'https://static-content.springer.com/esm/art%3A10.1007%2Fs13364-021-00601-7/MediaObjects/13364_2021_601_MOESM4_ESM.xlsx',
+              'sato_article':'https://link.springer.com/article/10.1007/s13364-021-00601-7',
+              'uk_metadata':'https://catalogue.ceh.ac.uk/documents/4f454849-0d30-4c27-ad5b-d285e461bedc',
+              'fujii_xml':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021226/fullTextXML',
+          }
+          def audit(item):
+              label,url=item;r={'label':label,'url':url}
+              try:
+                  b,final=get(url);r.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),final_url=final)
+                  if label.startswith(('fujii_s','sato_si')):
+                      if not zipfile.is_zipfile(io.BytesIO(b)):raise ValueError('not XLSX')
+                      book=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+                      r['sheets']=[]
+                      for sh in book:
+                          sh.reset_dimensions()
+                          rows=list(sh.values)
+                          r['sheets'].append({'name':sh.title,'rows':len(rows),'cols':max(map(len,rows),default=0),'first_rows':[list(row)[:30] for row in rows[:6]]})
+                      book.close();(root/(label+'.xlsx')).write_bytes(b)
+                  else:
+                      soup=BeautifulSoup(b,'xml' if label.endswith('_xml') else 'html.parser')
+                      if label=='uk_metadata':
+                          r['links']=[{'text':' '.join(a.stripped_strings)[:200],'href':a.get('href')} for a in soup.find_all('a',href=True) if any(w in (' '.join(a.stripped_strings)+' '+a['href']).lower() for w in ['download','supporting','4f454849','data-package'])][:100]
+                          (root/(label+'.html')).write_bytes(b)
+                      elif label=='sato_article':
+                          r['tables']=[{'caption':t.find('caption').get_text(' ',strip=True) if t.find('caption') else '', 'rows':[[c.get_text(' ',strip=True) for c in tr.find_all(['td','th'])] for tr in t.find_all('tr')]} for t in soup.find_all('table')][:4]
+                          (root/(label+'.html')).write_bytes(b)
+                      else:
+                          assert '10.1371/journal.pone.0302189' in b.decode('utf8')
+                          r['tables']=[{'label':t.find('label').get_text(' ',strip=True) if t.find('label') else '', 'rows':[[c.get_text(' ',strip=True) for c in tr.find_all(['td','th'])] for tr in t.find_all('tr')]} for t in soup.find_all('table-wrap')]
+                          (root/(label+'.xml')).write_bytes(b)
+                  r['status']='GO'
+              except Exception as e:r.update(status='STOP',error=str(e))
+              return r
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:report=list(pool.map(audit,urls.items()))
+          (root/'receipt.json').write_text(json.dumps(report,indent=2,default=str,ensure_ascii=False))
+          print(json.dumps(report,indent=2,default=str,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: japan-woodmouse-diet-source
+          path: build/
+          if-no-files-found: error
