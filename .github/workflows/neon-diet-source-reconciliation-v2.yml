@@ -1,0 +1,61 @@
+name: Diet source reconciliation V2
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-diet-source-reconciliation-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: japan-woodmouse-diet-source
+          run-id: 46438045462
+          github-token: ${{ github.token }}
+          path: input
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u, pathlib, zipfile, io, json, hashlib, xml.etree.ElementTree as ET, concurrent.futures
+          root=pathlib.Path('build')
+          urls={'fujii_xml':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12021226/fullTextXML',
+          'wytham_download':'https://catalogue.ceh.ac.uk/download/4f454849-0d30-4c27-ad5b-d285e461bedc?url=https://data-package.ceh.ac.uk/data/4f454849-0d30-4c27-ad5b-d285e461bedc',
+          'wytham_docs':'https://data-package.ceh.ac.uk/sd/4f454849-0d30-4c27-ad5b-d285e461bedc.zip'}
+          def work(item):
+              label,url=item;r={'label':label,'url':url}
+              try:
+                  cap=60_000_000 if label=='wytham_download' else 8_000_000
+                  with u.urlopen(u.Request(url,headers={'User-Agent':'NEON open data audit'}),timeout=25) as f:
+                      r['content_type']=f.headers.get('Content-Type');r['content_length']=f.headers.get('Content-Length')
+                      if r['content_length'] and int(r['content_length'])>cap:raise ValueError('declared size over cap')
+                      b=f.read(cap+1)
+                  if len(b)>cap:raise ValueError('size cap')
+                  r.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest())
+                  if label=='fujii_xml':
+                      d=ET.fromstring(b);assert any('10.1371/journal.pone.0302189' in ''.join(x.itertext()) for x in d.findall('.//article-id'))
+                      t=[x for x in d.findall('.//table-wrap') if x.findtext('label')=='Table 1']
+                      if not t:t=d.findall('.//table-wrap')
+                      r['tables']=[{'label':x.findtext('label'),'rows':[[' '.join(''.join(c.itertext()).split()) for c in tr if c.tag in ('td','th')] for tr in x.findall('.//tr')]} for x in t]
+                      (root/'fujii.xml').write_bytes(b)
+                  else:
+                      if not zipfile.is_zipfile(io.BytesIO(b)):
+                          r['public_response_preview']=b.decode('utf-8',errors='replace')[:350];raise ValueError('not a ZIP: no data acquired')
+                      with zipfile.ZipFile(io.BytesIO(b)) as z:r['files']=[{'name':v.filename,'bytes':v.file_size} for v in z.infolist()][:120]
+                      (root/(label+'.zip')).write_bytes(b)
+                  r['status']='GO'
+              except Exception as e:r.update(status='STOP',error=str(e))
+              return r
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as p:result=list(p.map(work,urls.items()))
+          (root/'receipt.json').write_text(json.dumps(result,indent=2,ensure_ascii=False))
+          print(json.dumps(result,indent=2,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diet-source-reconciliation-v2
+          path: build/
+          if-no-files-found: error
