@@ -1,0 +1,33 @@
+name: Chita published table reconciliation V2
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-chita-table1-reconciliation-v2.yml','analysis/neon_chita_table1_reconciliation_v2.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: japan-woodmouse-diet-source
+          run-id: 46438045462
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: diet-source-reconciliation-v2
+          run-id: 46438818814
+          github-token: ${{ github.token }}
+          path: reconciliation
+      - run: python -m pip install openpyxl
+      - run: python analysis/neon_chita_table1_reconciliation_v2.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chita-table1-reconciliation-v2
+          path: build/
+          if-no-files-found: error
