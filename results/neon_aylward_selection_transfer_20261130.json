@@ -1,0 +1,2425 @@
+{
+  "scope": "Exploratory published aggregate only; selection-conditioned taxa and repeated contexts, not independent confirmation or direct seasonal-resource persistence test.",
+  "source": "https://doi.org/10.1002/ece3.9121",
+  "primary": "log1p, report raw and sqrt sensitivity; equal cell weighting; no significance test",
+  "source_A": {
+    "Atriplex": [
+      1.45,
+      2.43,
+      2.36,
+      3.36
+    ],
+    "Distichlis": [
+      0.58,
+      0.06,
+      0.73,
+      0.64
+    ],
+    "Grindelia": [
+      0.88,
+      6.57,
+      1.56,
+      0.13
+    ],
+    "Juncus": [
+      0,
+      0,
+      0.07,
+      0.07
+    ],
+    "Phragmites": [
+      3.4,
+      0.17,
+      0.68,
+      0
+    ],
+    "Rumex": [
+      8.95,
+      0,
+      6.85,
+      7.7
+    ],
+    "Salicornia": [
+      1.37,
+      1.32,
+      1.29,
+      0.82
+    ]
+  },
+  "source_B": {
+    "Atriplex": [
+      1.45,
+      2.96,
+      4.45,
+      3.53,
+      1.26
+    ],
+    "Distichlis": [
+      0.58,
+      0.82,
+      0.72,
+      null,
+      null
+    ],
+    "Frankenia": [
+      null,
+      1.83,
+      4.45,
+      null,
+      1.13
+    ],
+    "Phragmites": [
+      3.4,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Rumex": [
+      8.95,
+      0,
+      null,
+      12.35,
+      null
+    ],
+    "Salicornia": [
+      1.37,
+      2.56,
+      1.73,
+      0.79,
+      1.33
+    ]
+  },
+  "results": [
+    {
+      "scale": "log1p",
+      "temporal": {
+        "n": 28,
+        "contexts": [
+          "summer",
+          "fall",
+          "winter",
+          "spring"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Grindelia",
+          "Juncus",
+          "Phragmites",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.5706295163120115,
+            "MSE": 0.5077594600806893
+          },
+          "pooled": {
+            "MAE": 0.5855733760669516,
+            "MSE": 0.5127291938568389
+          },
+          "identity": {
+            "MAE": 0.4350744300666646,
+            "MSE": 0.4574913745760515
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.2375535831399711,
+        "identity_MAE_gain_over_pooled": 0.2570112511110473,
+        "context_scores": [
+          {
+            "context": "summer",
+            "n": 7,
+            "neutral_MAE": 0.5366158953368163,
+            "pooled_MAE": 0.5308179775215082,
+            "identity_MAE": 0.4564489840138333
+          },
+          {
+            "context": "fall",
+            "n": 7,
+            "neutral_MAE": 0.6537421482759613,
+            "pooled_MAE": 0.6759395436154414,
+            "identity_MAE": 0.6782016576981063
+          },
+          {
+            "context": "winter",
+            "n": 7,
+            "neutral_MAE": 0.4590417929812048,
+            "pooled_MAE": 0.450174050244445,
+            "identity_MAE": 0.13483653055196973
+          },
+          {
+            "context": "spring",
+            "n": 7,
+            "neutral_MAE": 0.6331182286540631,
+            "pooled_MAE": 0.6853619328864112,
+            "identity_MAE": 0.47081054800274863
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 3,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 21,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "summer",
+            "w": 1.45,
+            "y": 0.8960880245566356,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.3056577641713014
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "fall",
+            "w": 2.43,
+            "y": 1.2325602611778486,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 1.1935003519642304
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "winter",
+            "w": 2.36,
+            "y": 1.2119409739751128,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 1.2003734476984758
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "spring",
+            "w": 3.36,
+            "y": 1.4724720573609429,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 1.1135297532365322
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "summer",
+            "w": 0.58,
+            "y": 0.4574248470388754,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.3670288528232568
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "fall",
+            "w": 0.06,
+            "y": 0.058268908123975775,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 0.5000808324615567
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "winter",
+            "w": 0.73,
+            "y": 0.5481214085096876,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 0.33679666566631944
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "spring",
+            "w": 0.64,
+            "y": 0.49469624183610705,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 0.35460505455751296
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "summer",
+            "w": 0.88,
+            "y": 0.6312717768418579,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.0288059862216927
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "fall",
+            "w": 6.57,
+            "y": 2.0241930674493576,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 0.5644988893525261
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "winter",
+            "w": 1.56,
+            "y": 0.9400072584914712,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 0.9258941590051548
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "spring",
+            "w": 0.13,
+            "y": 0.12221763272424921,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 1.198490700927562
+          },
+          {
+            "taxon": "Juncus",
+            "context": "summer",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.04510576564920987
+          },
+          {
+            "taxon": "Juncus",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 0.04510576564920987
+          },
+          {
+            "taxon": "Juncus",
+            "context": "winter",
+            "w": 0.07,
+            "y": 0.06765864847381481,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 0.022552882824604936
+          },
+          {
+            "taxon": "Juncus",
+            "context": "spring",
+            "w": 0.07,
+            "y": 0.06765864847381481,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 0.022552882824604936
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "summer",
+            "w": 3.4,
+            "y": 1.4816045409242156,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.22526584740827746
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "fall",
+            "w": 0.17,
+            "y": 0.15700374880966475,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 0.6667994447797945
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "winter",
+            "w": 0.68,
+            "y": 0.5187937934151676,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 0.5462027632446268
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "spring",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 0.7191340277163493
+          },
+          {
+            "taxon": "Rumex",
+            "context": "summer",
+            "w": 8.95,
+            "y": 2.2975725511705014,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.4079455191516184
+          },
+          {
+            "taxon": "Rumex",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 2.173803036208452
+          },
+          {
+            "taxon": "Rumex",
+            "context": "winter",
+            "w": 6.85,
+            "y": 2.060513531794317,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 1.4869651922770133
+          },
+          {
+            "taxon": "Rumex",
+            "context": "spring",
+            "w": 7.7,
+            "y": 2.1633230256605382,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 1.4526953609882727
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "summer",
+            "w": 1.37,
+            "y": 0.8628899551470399,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.756318501444357
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "fall",
+            "w": 1.32,
+            "y": 0.8415671856782186,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8438877730975811,
+            "identity": 0.7634260912672973
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "winter",
+            "w": 1.29,
+            "y": 0.8285518175661483,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7552213797172642,
+            "identity": 0.7677645473046543
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "spring",
+            "w": 0.82,
+            "y": 0.598836501088704,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.8150491571020908,
+            "identity": 0.8443363194638023
+          }
+        ]
+      },
+      "spatial_mixed_time": {
+        "n": 19,
+        "contexts": [
+          "GYS",
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Frankenia",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.5388859021203185,
+            "MSE": 0.5560479602578869
+          },
+          "pooled": {
+            "MAE": 0.5204847807218357,
+            "MSE": 0.4270702714222869
+          },
+          "identity": {
+            "MAE": 0.5181975928955809,
+            "MSE": 0.6028331550794302
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.03839088969174498,
+        "identity_MAE_gain_over_pooled": 0.0043943414120252156,
+        "context_scores": [
+          {
+            "context": "GYS",
+            "n": 4,
+            "neutral_MAE": 0.5532078306788527,
+            "pooled_MAE": 0.5644518946077781,
+            "identity_MAE": 0.40775375875369846
+          },
+          {
+            "context": "HS12",
+            "n": 5,
+            "neutral_MAE": 0.4788595200273651,
+            "pooled_MAE": 0.441848218690453,
+            "identity_MAE": 0.6643673186784229
+          },
+          {
+            "context": "HS9",
+            "n": 4,
+            "neutral_MAE": 0.6167285436504805,
+            "pooled_MAE": 0.4611513293320189,
+            "identity_MAE": 0.36793470002741313
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 0.9422918413095308,
+            "pooled_MAE": 0.8275387469929023,
+            "identity_MAE": 0.7237044683846859
+          },
+          {
+            "context": "EDEN",
+            "n": 3,
+            "neutral_MAE": 0.11263783963443386,
+            "pooled_MAE": 0.364980201174906,
+            "identity_MAE": 0.41668347711514
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 3,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 17,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "GYS",
+            "w": 1.45,
+            "y": 0.8960880245566356,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.088318927001581,
+            "identity": 1.3494865966801697
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 1.3762440252663892,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.202349736065787,
+            "identity": 1.2294475965027314
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 1.6956156086751528,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.086406669155528,
+            "identity": 1.1496047006505405
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 1.5107219394949427,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.0374064635098303,
+            "identity": 1.195828117945593
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 0.8153648132841945,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.1707652213692852,
+            "identity": 1.36966739949828
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "GYS",
+            "w": 0.58,
+            "y": 0.4574248470388754,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.088318927001581,
+            "identity": 0.5705803959570328
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.598836501088704,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.202349736065787,
+            "identity": 0.4998745689321185
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.5423242908253616,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.086406669155528,
+            "identity": 0.5281306740637897
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS12",
+            "w": 1.83,
+            "y": 1.0402767116551463,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.202349736065787,
+            "identity": 1.2258687941982434
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 1.6956156086751528,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.086406669155528,
+            "identity": 0.89819934568824
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "EDEN",
+            "w": 1.13,
+            "y": 0.7561219797213337,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.1707652213692852,
+            "identity": 1.3679461601651495
+          },
+          {
+            "taxon": "Rumex",
+            "context": "GYS",
+            "w": 8.95,
+            "y": 2.2975725511705014,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.088318927001581,
+            "identity": 1.2957581924231292
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.202349736065787,
+            "identity": 2.44454446800838
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 2.5915163848462583,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.0374064635098303,
+            "identity": 1.1487862755852507
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "GYS",
+            "w": 1.37,
+            "y": 0.8628899551470399,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.088318927001581,
+            "identity": 0.9255365103727701
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 1.269760544863939,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.202349736065787,
+            "identity": 0.8238188629435453
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.0043016091968684,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.086406669155528,
+            "identity": 0.890183596860313
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.5822156198526637,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.0374064635098303,
+            "identity": 0.9957050941963642
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 0.8458682675776092,
+            "neutral": 0.6931471805599453,
+            "pooled": 1.1707652213692852,
+            "identity": 0.9297919322651278
+          }
+        ]
+      },
+      "non_summer_to_other_sites": {
+        "n": 12,
+        "contexts": [
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.551119004933237,
+            "MSE": 0.5613133478981861
+          },
+          "pooled": {
+            "MAE": 0.5375905300308514,
+            "MSE": 0.5324199692475529
+          },
+          "identity": {
+            "MAE": 0.4316332084850448,
+            "MSE": 0.3558792681258111
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.21680579943467349,
+        "identity_MAE_gain_over_pooled": 0.19709670395370604,
+        "context_scores": [
+          {
+            "context": "HS12",
+            "n": 4,
+            "neutral_MAE": 0.511792017260406,
+            "pooled_MAE": 0.511792017260406,
+            "identity_MAE": 0.5559453679829338
+          },
+          {
+            "context": "HS9",
+            "n": 3,
+            "neutral_MAE": 0.48814858216223805,
+            "pooled_MAE": 0.47462010725985254,
+            "identity_MAE": 0.27107879675282254
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 0.9422918413095308,
+            "pooled_MAE": 0.9287633664071452,
+            "identity_MAE": 0.5209126408699915
+          },
+          {
+            "context": "EDEN",
+            "n": 2,
+            "neutral_MAE": 0.1374693598709566,
+            "pooled_MAE": 0.09688393516379995,
+            "identity_MAE": 0.2899213585101796
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 2,
+        "identity_wins_vs_neutral_contexts": 2,
+        "direction_agreement": 10,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 1.3762440252663892,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.3056577641713014
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 1.6956156086751528,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.3056577641713014
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 1.5107219394949427,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.3056577641713014
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 0.8153648132841945,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.3056577641713014
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.598836501088704,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.3670288528232568
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.5423242908253616,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.3670288528232568
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.4079455191516184
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 2.5915163848462583,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 1.4079455191516184
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 1.269760544863939,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.756318501444357
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.0043016091968684,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.756318501444357
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.5822156198526637,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.756318501444357
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 0.8458682675776092,
+            "neutral": 0.6931471805599453,
+            "pooled": 0.7337326052671019,
+            "identity": 0.756318501444357
+          }
+        ]
+      }
+    },
+    {
+      "scale": "sqrt",
+      "temporal": {
+        "n": 28,
+        "contexts": [
+          "summer",
+          "fall",
+          "winter",
+          "spring"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Grindelia",
+          "Juncus",
+          "Phragmites",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.6784337830355011,
+            "MSE": 0.7472488049833543
+          },
+          "pooled": {
+            "MAE": 0.6947110551644483,
+            "MSE": 0.7634437694096325
+          },
+          "identity": {
+            "MAE": 0.5436143815777762,
+            "MSE": 0.6964894350645388
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.19872153307947815,
+        "identity_MAE_gain_over_pooled": 0.21749570913464922,
+        "context_scores": [
+          {
+            "context": "summer",
+            "n": 7,
+            "neutral_MAE": 0.6443618483127158,
+            "pooled_MAE": 0.6419899920750162,
+            "identity_MAE": 0.5613078856510824
+          },
+          {
+            "context": "fall",
+            "n": 7,
+            "neutral_MAE": 0.8019571204106816,
+            "pooled_MAE": 0.827375944969286,
+            "identity_MAE": 0.8336049269027999
+          },
+          {
+            "context": "winter",
+            "n": 7,
+            "neutral_MAE": 0.5135234647588846,
+            "pooled_MAE": 0.5082400687357733,
+            "identity_MAE": 0.18564735891639486
+          },
+          {
+            "context": "spring",
+            "n": 7,
+            "neutral_MAE": 0.7538926986597225,
+            "pooled_MAE": 0.801238214877718,
+            "identity_MAE": 0.5938973548408281
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 3,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 21,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "summer",
+            "w": 1.45,
+            "y": 1.2041594578792296,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.6427017181226822
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "fall",
+            "w": 2.43,
+            "y": 1.5588457268119895,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 1.5244729618117623
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "winter",
+            "w": 2.36,
+            "y": 1.5362291495737217,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 1.532011820891185
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "spring",
+            "w": 3.36,
+            "y": 1.833030277982336,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 1.433078111421647
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "summer",
+            "w": 0.58,
+            "y": 0.7615773105863908,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 0.633116449603357
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "fall",
+            "w": 0.06,
+            "y": 0.2449489742783178,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 0.8053258950393815
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "winter",
+            "w": 0.73,
+            "y": 0.8544003745317531,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 0.6021754282882362
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "spring",
+            "w": 0.64,
+            "y": 0.8,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 0.6203088864654872
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "summer",
+            "w": 0.88,
+            "y": 0.938083151964686,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.3909186169404457
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "fall",
+            "w": 6.57,
+            "y": 2.563201123595259,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 0.8492126263969215
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "winter",
+            "w": 1.56,
+            "y": 1.2489995996796797,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 1.287279801035448
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "spring",
+            "w": 0.13,
+            "y": 0.36055512754639896,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 1.583427958413208
+          },
+          {
+            "taxon": "Juncus",
+            "context": "summer",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 0.17638342073763938
+          },
+          {
+            "taxon": "Juncus",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 0.17638342073763938
+          },
+          {
+            "taxon": "Juncus",
+            "context": "winter",
+            "w": 0.07,
+            "y": 0.2645751311064591,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 0.08819171036881969
+          },
+          {
+            "taxon": "Juncus",
+            "context": "spring",
+            "w": 0.07,
+            "y": 0.2645751311064591,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 0.08819171036881969
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "summer",
+            "w": 3.4,
+            "y": 1.8439088914585775,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 0.41231056256176607
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "fall",
+            "w": 0.17,
+            "y": 0.41231056256176607,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 0.8895100055273698
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "winter",
+            "w": 0.68,
+            "y": 0.8246211251235321,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 0.7520731513401145
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "spring",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 1.0269468597146252
+          },
+          {
+            "taxon": "Rumex",
+            "context": "summer",
+            "w": 8.95,
+            "y": 2.9916550603303182,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.7973792835876008
+          },
+          {
+            "taxon": "Rumex",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 2.7945976370310404
+          },
+          {
+            "taxon": "Rumex",
+            "context": "winter",
+            "w": 6.85,
+            "y": 2.6172504656604803,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 1.9221808151442132
+          },
+          {
+            "taxon": "Rumex",
+            "context": "spring",
+            "w": 7.7,
+            "y": 2.7748873851023217,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 1.8696351753302662
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "summer",
+            "w": 1.37,
+            "y": 1.1704699910719625,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.0634109040938007
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "fall",
+            "w": 1.32,
+            "y": 1.1489125293076057,
+            "neutral": 1,
+            "pooled": 1.1585856101751475,
+            "identity": 1.0705967246819197
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "winter",
+            "w": 1.29,
+            "y": 1.1357816691600546,
+            "neutral": 1,
+            "pooled": 1.036983772161779,
+            "identity": 1.0749736780644366
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "spring",
+            "w": 0.82,
+            "y": 0.9055385138137416,
+            "neutral": 1,
+            "pooled": 1.110472871175323,
+            "identity": 1.1517213965132076
+          }
+        ]
+      },
+      "spatial_mixed_time": {
+        "n": 19,
+        "contexts": [
+          "GYS",
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Frankenia",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.6263797109717464,
+            "MSE": 0.8336693352027077
+          },
+          "pooled": {
+            "MAE": 0.6248181919522878,
+            "MSE": 0.6846553717538084
+          },
+          "identity": {
+            "MAE": 0.6273287859539947,
+            "MSE": 1.004710147643756
+          }
+        },
+        "identity_MAE_gain_over_neutral": -0.0015151751655173573,
+        "identity_MAE_gain_over_pooled": -0.0040181192449955105,
+        "context_scores": [
+          {
+            "context": "GYS",
+            "n": 4,
+            "neutral_MAE": 0.65117679967378,
+            "pooled_MAE": 0.6832713917217296,
+            "identity_MAE": 0.48062984359614597
+          },
+          {
+            "context": "HS12",
+            "n": 5,
+            "neutral_MAE": 0.5535402930883304,
+            "pooled_MAE": 0.5321006122690992,
+            "identity_MAE": 0.8393366093599799
+          },
+          {
+            "context": "HS9",
+            "n": 4,
+            "neutral_MAE": 0.6714427820796326,
+            "pooled_MAE": 0.5137954601813374,
+            "identity_MAE": 0.4141876317017446
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 1.1680888864117167,
+            "pooled_MAE": 1.0451056576992739,
+            "identity_MAE": 0.9263461143602303
+          },
+          {
+            "context": "EDEN",
+            "n": 3,
+            "neutral_MAE": 0.11292268559090897,
+            "pooled_MAE": 0.4291527350126276,
+            "identity_MAE": 0.45475188068458205
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 3,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 17,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "GYS",
+            "w": 1.45,
+            "y": 1.2041594578792296,
+            "neutral": 1,
+            "pooled": 1.4388186330470916,
+            "identity": 1.7078235008048
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 1.7204650534085253,
+            "neutral": 1,
+            "pooled": 1.5983514475975809,
+            "identity": 1.5787471019224761
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 2.1095023109728985,
+            "neutral": 1,
+            "pooled": 1.4482014252416628,
+            "identity": 1.4814877875313828
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 1.8788294228055935,
+            "neutral": 1,
+            "pooled": 1.3689496861373285,
+            "identity": 1.5391560095732089
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 1.1224972160321824,
+            "neutral": 1,
+            "pooled": 1.5420754206035365,
+            "identity": 1.7282390612665617
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "GYS",
+            "w": 0.58,
+            "y": 0.7615773105863908,
+            "neutral": 1,
+            "pooled": 1.4388186330470916,
+            "identity": 0.8770333256187993
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.9055385138137416,
+            "neutral": 1,
+            "pooled": 1.5983514475975809,
+            "identity": 0.805052724005124
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.848528137423857,
+            "neutral": 1,
+            "pooled": 1.4482014252416628,
+            "identity": 0.8335579122000663
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS12",
+            "w": 1.83,
+            "y": 1.3527749258468684,
+            "neutral": 1,
+            "pooled": 1.5983514475975809,
+            "identity": 1.5862584461231817
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 2.1095023109728985,
+            "neutral": 1,
+            "pooled": 1.4482014252416628,
+            "identity": 1.2078947535601667
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "EDEN",
+            "w": 1.13,
+            "y": 1.0630145812734648,
+            "neutral": 1,
+            "pooled": 1.5420754206035365,
+            "identity": 1.7311386184098834
+          },
+          {
+            "taxon": "Rumex",
+            "context": "GYS",
+            "w": 8.95,
+            "y": 2.9916550603303182,
+            "neutral": 1,
+            "pooled": 1.4388186330470916,
+            "identity": 1.7571283390805579
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.5983514475975809,
+            "identity": 3.2529558692457172
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 3.5142566781611158,
+            "neutral": 1,
+            "pooled": 1.3689496861373285,
+            "identity": 1.4958275301651591
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "GYS",
+            "w": 1.37,
+            "y": 1.1704699910719625,
+            "neutral": 1,
+            "pooled": 1.4388186330470916,
+            "identity": 1.2393425862488072
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 1.6,
+            "neutral": 1,
+            "pooled": 1.5983514475975809,
+            "identity": 1.1319600840167978
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.3152946437965904,
+            "neutral": 1,
+            "pooled": 1.4482014252416628,
+            "identity": 1.2031364230676502
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.8888194417315589,
+            "neutral": 1,
+            "pooled": 1.3689496861373285,
+            "identity": 1.3097552235839083
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 1.1532562594670797,
+            "neutral": 1,
+            "pooled": 1.5420754206035365,
+            "identity": 1.243646019150028
+          }
+        ]
+      },
+      "non_summer_to_other_sites": {
+        "n": 12,
+        "contexts": [
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 0.6476012909729023,
+            "MSE": 0.8655020537311425
+          },
+          "pooled": {
+            "MAE": 0.6420669597516026,
+            "MSE": 0.8517841907347753
+          },
+          "identity": {
+            "MAE": 0.5296580182038318,
+            "MSE": 0.6032585702403259
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.18212328235461406,
+        "identity_MAE_gain_over_pooled": 0.17507354932460395,
+        "context_scores": [
+          {
+            "context": "HS12",
+            "n": 4,
+            "neutral_MAE": 0.603731634898696,
+            "pooled_MAE": 0.603731634898696,
+            "identity_MAE": 0.6710384447475071
+          },
+          {
+            "context": "HS9",
+            "n": 3,
+            "neutral_MAE": 0.5254229391152107,
+            "pooled_MAE": 0.519888607893911,
+            "identity_MAE": 0.31136534012450207
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 1.1680888864117167,
+            "pooled_MAE": 1.162554555190417,
+            "identity_MAE": 0.7091988538728894
+          },
+          {
+            "context": "EDEN",
+            "n": 2,
+            "neutral_MAE": 0.13787673774963105,
+            "pooled_MAE": 0.1212737440857321,
+            "identity_MAE": 0.30502492873188936
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 2,
+        "identity_wins_vs_neutral_contexts": 2,
+        "direction_agreement": 10,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 1.7204650534085253,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.6427017181226822
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 2.1095023109728985,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.6427017181226822
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 1.8788294228055935,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.6427017181226822
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 1.1224972160321824,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.6427017181226822
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.9055385138137416,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 0.633116449603357
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.848528137423857,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 0.633116449603357
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.7973792835876008
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 3.5142566781611158,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.7973792835876008
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 1.6,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.0634109040938007
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.3152946437965904,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.0634109040938007
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.8888194417315589,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.0634109040938007
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 1.1532562594670797,
+            "neutral": 1,
+            "pooled": 1.016602993663899,
+            "identity": 1.0634109040938007
+          }
+        ]
+      }
+    },
+    {
+      "scale": "raw",
+      "temporal": {
+        "n": 28,
+        "contexts": [
+          "summer",
+          "fall",
+          "winter",
+          "spring"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Grindelia",
+          "Juncus",
+          "Phragmites",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 1.6349999999999998,
+            "MSE": 7.0710999999999995
+          },
+          "pooled": {
+            "MAE": 1.8822448979591833,
+            "MSE": 6.321117800453514
+          },
+          "identity": {
+            "MAE": 1.36952380952381,
+            "MSE": 5.307482539682539
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.16237075870103346,
+        "identity_MAE_gain_over_pooled": 0.2723987133615233,
+        "context_scores": [
+          {
+            "context": "summer",
+            "n": 7,
+            "neutral_MAE": 1.8157142857142858,
+            "pooled_MAE": 1.904081632653061,
+            "identity_MAE": 1.5333333333333334
+          },
+          {
+            "context": "fall",
+            "n": 7,
+            "neutral_MAE": 1.5842857142857145,
+            "pooled_MAE": 1.939591836734694,
+            "identity_MAE": 2.224761904761905
+          },
+          {
+            "context": "winter",
+            "n": 7,
+            "neutral_MAE": 1.3685714285714283,
+            "pooled_MAE": 1.5114285714285711,
+            "identity_MAE": 0.4714285714285714
+          },
+          {
+            "context": "spring",
+            "n": 7,
+            "neutral_MAE": 1.7714285714285711,
+            "pooled_MAE": 2.173877551020408,
+            "identity_MAE": 1.2485714285714289
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 3,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 19,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "summer",
+            "w": 1.45,
+            "y": 1.45,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.716666666666667
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "fall",
+            "w": 2.43,
+            "y": 2.43,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 2.39
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "winter",
+            "w": 2.36,
+            "y": 2.36,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 2.4133333333333336
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "spring",
+            "w": 3.36,
+            "y": 3.36,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 2.08
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "summer",
+            "w": 0.58,
+            "y": 0.58,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 0.47666666666666674
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "fall",
+            "w": 0.06,
+            "y": 0.06,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 0.65
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "winter",
+            "w": 0.73,
+            "y": 0.73,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 0.4266666666666666
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "spring",
+            "w": 0.64,
+            "y": 0.64,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 0.4566666666666666
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "summer",
+            "w": 0.88,
+            "y": 0.88,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.753333333333334
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "fall",
+            "w": 6.57,
+            "y": 6.57,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 0.8566666666666666
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "winter",
+            "w": 1.56,
+            "y": 1.56,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 2.526666666666667
+          },
+          {
+            "taxon": "Grindelia",
+            "context": "spring",
+            "w": 0.13,
+            "y": 0.13,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 3.0033333333333334
+          },
+          {
+            "taxon": "Juncus",
+            "context": "summer",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 0.04666666666666667
+          },
+          {
+            "taxon": "Juncus",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 0.04666666666666667
+          },
+          {
+            "taxon": "Juncus",
+            "context": "winter",
+            "w": 0.07,
+            "y": 0.07,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 0.023333333333333334
+          },
+          {
+            "taxon": "Juncus",
+            "context": "spring",
+            "w": 0.07,
+            "y": 0.07,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 0.023333333333333334
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "summer",
+            "w": 3.4,
+            "y": 3.4,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 0.2833333333333334
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "fall",
+            "w": 0.17,
+            "y": 0.17,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 1.36
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "winter",
+            "w": 0.68,
+            "y": 0.68,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 1.19
+          },
+          {
+            "taxon": "Phragmites",
+            "context": "spring",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 1.4166666666666667
+          },
+          {
+            "taxon": "Rumex",
+            "context": "summer",
+            "w": 8.95,
+            "y": 8.95,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 4.8500000000000005
+          },
+          {
+            "taxon": "Rumex",
+            "context": "fall",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 7.833333333333333
+          },
+          {
+            "taxon": "Rumex",
+            "context": "winter",
+            "w": 6.85,
+            "y": 6.85,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 5.55
+          },
+          {
+            "taxon": "Rumex",
+            "context": "spring",
+            "w": 7.7,
+            "y": 7.7,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 5.266666666666667
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "summer",
+            "w": 1.37,
+            "y": 1.37,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 1.1433333333333333
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "fall",
+            "w": 1.32,
+            "y": 1.32,
+            "neutral": 1,
+            "pooled": 2.0423809523809524,
+            "identity": 1.16
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "winter",
+            "w": 1.29,
+            "y": 1.29,
+            "neutral": 1,
+            "pooled": 1.9,
+            "identity": 1.1700000000000002
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "spring",
+            "w": 0.82,
+            "y": 0.82,
+            "neutral": 1,
+            "pooled": 1.939047619047619,
+            "identity": 1.3266666666666669
+          }
+        ]
+      },
+      "spatial_mixed_time": {
+        "n": 19,
+        "contexts": [
+          "GYS",
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Frankenia",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 1.9705263157894732,
+            "MSE": 12.189052631578946
+          },
+          "pooled": {
+            "MAE": 2.2749308565531474,
+            "MSE": 10.02610736529599
+          },
+          "identity": {
+            "MAE": 1.970526315789474,
+            "MSE": 11.121121710526314
+          }
+        },
+        "identity_MAE_gain_over_neutral": -4.440892098500626e-16,
+        "identity_MAE_gain_over_pooled": 0.133808260539791,
+        "context_scores": [
+          {
+            "context": "GYS",
+            "n": 4,
+            "neutral_MAE": 2.2974999999999994,
+            "pooled_MAE": 2.717833333333333,
+            "identity_MAE": 1.1993749999999999
+          },
+          {
+            "context": "HS12",
+            "n": 5,
+            "neutral_MAE": 1.106,
+            "pooled_MAE": 1.5319999999999991,
+            "identity_MAE": 2.6644999999999994
+          },
+          {
+            "context": "HS9",
+            "n": 4,
+            "neutral_MAE": 1.9775,
+            "pooled_MAE": 1.6125,
+            "identity_MAE": 1.339375
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 4.696666666666666,
+            "pooled_MAE": 4.2654901960784315,
+            "identity_MAE": 3.2775
+          },
+          {
+            "context": "EDEN",
+            "n": 3,
+            "neutral_MAE": 0.24,
+            "pooled_MAE": 1.8152941176470587,
+            "identity_MAE": 1.3766666666666667
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 4,
+        "identity_wins_vs_neutral_contexts": 3,
+        "direction_agreement": 17,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "GYS",
+            "w": 1.45,
+            "y": 1.45,
+            "neutral": 1,
+            "pooled": 2.6606666666666663,
+            "identity": 3.05
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 2.96,
+            "neutral": 1,
+            "pooled": 3.165999999999999,
+            "identity": 2.6725
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 4.45,
+            "neutral": 1,
+            "pooled": 2.7693749999999997,
+            "identity": 2.3
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 3.53,
+            "neutral": 1,
+            "pooled": 2.2935294117647054,
+            "identity": 2.53
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 1.26,
+            "neutral": 1,
+            "pooled": 3.0552941176470587,
+            "identity": 3.0974999999999997
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "GYS",
+            "w": 0.58,
+            "y": 0.58,
+            "neutral": 1,
+            "pooled": 2.6606666666666663,
+            "identity": 0.77
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.82,
+            "neutral": 1,
+            "pooled": 3.165999999999999,
+            "identity": 0.6499999999999999
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.72,
+            "neutral": 1,
+            "pooled": 2.7693749999999997,
+            "identity": 0.7
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS12",
+            "w": 1.83,
+            "y": 1.83,
+            "neutral": 1,
+            "pooled": 3.165999999999999,
+            "identity": 2.79
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 4.45,
+            "neutral": 1,
+            "pooled": 2.7693749999999997,
+            "identity": 1.48
+          },
+          {
+            "taxon": "Frankenia",
+            "context": "EDEN",
+            "w": 1.13,
+            "y": 1.13,
+            "neutral": 1,
+            "pooled": 3.0552941176470587,
+            "identity": 3.14
+          },
+          {
+            "taxon": "Rumex",
+            "context": "GYS",
+            "w": 8.95,
+            "y": 8.95,
+            "neutral": 1,
+            "pooled": 2.6606666666666663,
+            "identity": 6.175
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 3.165999999999999,
+            "identity": 10.649999999999999
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 12.35,
+            "neutral": 1,
+            "pooled": 2.2935294117647054,
+            "identity": 4.475
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "GYS",
+            "w": 1.37,
+            "y": 1.37,
+            "neutral": 1,
+            "pooled": 2.6606666666666663,
+            "identity": 1.6025
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 2.56,
+            "neutral": 1,
+            "pooled": 3.165999999999999,
+            "identity": 1.3050000000000002
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.73,
+            "neutral": 1,
+            "pooled": 2.7693749999999997,
+            "identity": 1.5125000000000002
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.79,
+            "neutral": 1,
+            "pooled": 2.2935294117647054,
+            "identity": 1.7475
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 1.33,
+            "neutral": 1,
+            "pooled": 3.0552941176470587,
+            "identity": 1.6125
+          }
+        ]
+      },
+      "non_summer_to_other_sites": {
+        "n": 12,
+        "contexts": [
+          "HS12",
+          "HS9",
+          "CRES",
+          "EDEN"
+        ],
+        "taxa": [
+          "Atriplex",
+          "Distichlis",
+          "Rumex",
+          "Salicornia"
+        ],
+        "models": {
+          "neutral": {
+            "MAE": 1.9866666666666664,
+            "MSE": 12.938783333333333
+          },
+          "pooled": {
+            "MAE": 1.8921428571428571,
+            "MSE": 10.933315306122445
+          },
+          "identity": {
+            "MAE": 1.643888888888889,
+            "MSE": 7.358953703703702
+          }
+        },
+        "identity_MAE_gain_over_neutral": 0.172539149888143,
+        "identity_MAE_gain_over_pooled": 0.13120255022859773,
+        "context_scores": [
+          {
+            "context": "HS12",
+            "n": 4,
+            "neutral_MAE": 1.175,
+            "pooled_MAE": 1.175,
+            "identity_MAE": 1.7133333333333336
+          },
+          {
+            "context": "HS9",
+            "n": 3,
+            "neutral_MAE": 1.486666666666667,
+            "pooled_MAE": 1.2509523809523813,
+            "identity_MAE": 0.8544444444444445
+          },
+          {
+            "context": "CRES",
+            "n": 3,
+            "neutral_MAE": 4.696666666666666,
+            "pooled_MAE": 4.445714285714286,
+            "identity_MAE": 2.888888888888889
+          },
+          {
+            "context": "EDEN",
+            "n": 2,
+            "neutral_MAE": 0.29500000000000004,
+            "pooled_MAE": 0.45785714285714285,
+            "identity_MAE": 0.8216666666666668
+          }
+        ],
+        "identity_wins_vs_pooled_contexts": 2,
+        "identity_wins_vs_neutral_contexts": 2,
+        "direction_agreement": 10,
+        "rows": [
+          {
+            "taxon": "Atriplex",
+            "context": "HS12",
+            "w": 2.96,
+            "y": 2.96,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.716666666666667
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "HS9",
+            "w": 4.45,
+            "y": 4.45,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.716666666666667
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "CRES",
+            "w": 3.53,
+            "y": 3.53,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.716666666666667
+          },
+          {
+            "taxon": "Atriplex",
+            "context": "EDEN",
+            "w": 1.26,
+            "y": 1.26,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 2.716666666666667
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS12",
+            "w": 0.82,
+            "y": 0.82,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 0.47666666666666674
+          },
+          {
+            "taxon": "Distichlis",
+            "context": "HS9",
+            "w": 0.72,
+            "y": 0.72,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 0.47666666666666674
+          },
+          {
+            "taxon": "Rumex",
+            "context": "HS12",
+            "w": 0,
+            "y": 0,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 4.8500000000000005
+          },
+          {
+            "taxon": "Rumex",
+            "context": "CRES",
+            "w": 12.35,
+            "y": 12.35,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 4.8500000000000005
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS12",
+            "w": 2.56,
+            "y": 2.56,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 1.1433333333333333
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "HS9",
+            "w": 1.73,
+            "y": 1.73,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 1.1433333333333333
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "CRES",
+            "w": 0.79,
+            "y": 0.79,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 1.1433333333333333
+          },
+          {
+            "taxon": "Salicornia",
+            "context": "EDEN",
+            "w": 1.33,
+            "y": 1.33,
+            "neutral": 1,
+            "pooled": 1.752857142857143,
+            "identity": 1.1433333333333333
+          }
+        ]
+      }
+    }
+  ],
+  "point_direction_persistence": {
+    "temporal": [
+      {
+        "taxon": "Atriplex",
+        "n": 4,
+        "above": 4,
+        "below": 0
+      },
+      {
+        "taxon": "Distichlis",
+        "n": 4,
+        "above": 0,
+        "below": 4
+      },
+      {
+        "taxon": "Grindelia",
+        "n": 4,
+        "above": 2,
+        "below": 2
+      },
+      {
+        "taxon": "Juncus",
+        "n": 4,
+        "above": 0,
+        "below": 4
+      },
+      {
+        "taxon": "Phragmites",
+        "n": 4,
+        "above": 1,
+        "below": 3
+      },
+      {
+        "taxon": "Rumex",
+        "n": 4,
+        "above": 3,
+        "below": 1
+      },
+      {
+        "taxon": "Salicornia",
+        "n": 4,
+        "above": 3,
+        "below": 1
+      }
+    ],
+    "spatial": [
+      {
+        "taxon": "Atriplex",
+        "n": 5,
+        "above": 5,
+        "below": 0
+      },
+      {
+        "taxon": "Distichlis",
+        "n": 3,
+        "above": 0,
+        "below": 3
+      },
+      {
+        "taxon": "Frankenia",
+        "n": 3,
+        "above": 3,
+        "below": 0
+      },
+      {
+        "taxon": "Phragmites",
+        "n": 1,
+        "above": 1,
+        "below": 0
+      },
+      {
+        "taxon": "Rumex",
+        "n": 3,
+        "above": 2,
+        "below": 1
+      },
+      {
+        "taxon": "Salicornia",
+        "n": 5,
+        "above": 4,
+        "below": 1
+      }
+    ]
+  },
+  "provenance": {
+    "run": 46443563464,
+    "job": 141934777852,
+    "source": "Aylward et al. 2022 Table 2A and B, publisher and PMC online rendered tables matched; XML download timed out. Table point estimates transcribed before execution.",
+    "source_gate_run": 46443135063,
+    "artifact": [
+      {
+        "id": 15389708026,
+        "name": "aylward-selection-transfer-v1",
+        "digest": "sha256:e014705990d653ee06891b6bf909133c13578097fe187e4a8571b006394a873a"
+      }
+    ],
+    "receipt_origin": "parsed job stdout, artifact ZIP not independently downloaded"
+  }
+}
