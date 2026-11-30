@@ -1,0 +1,29 @@
+name: Woodrat literal-slot diagnostic V3
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-woodrat-literal-slot-v3.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: woodrat-macro-source-v1
+          run-id: 46443952579
+          github-token: ${{ github.token }}
+          path: input
+      - run: |
+          echo 'cffd5415d607e74625da2b109144396a36abe3a9125b54f511e7c03a31069a38  input/ps_rarF_Bigtrnl_29Nov23.rds' | sha256sum -c -
+          if ! command -v Rscript >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          Rscript analysis/neon_woodrat_literal_slot_v3.R
+      - uses: actions/upload-artifact@v4
+        with:
+          name: woodrat-literal-slot-v3
+          path: build/
+          if-no-files-found: error
