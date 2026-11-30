@@ -1,0 +1,58 @@
+name: Woodrat macro diet source gate V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-woodrat-macro-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,pathlib,hashlib,json
+          root=pathlib.Path('build')
+          files={
+              'ps_rarF_Bigtrnl_29Nov23.rds':'0d25a91f2ff4b93472ebe9430d3f3bfa350afeac',
+              'diet_pops_30yrnorm_ppt_1980to2010_prism.csv':'3b81b8f493a499811069699b71ae695c3158bcc2',
+              'Diet_pops_factors_23mar24.csv':'71a7e2486f1dd2992c90c78ed9d3bab8664c62ab',
+              'whitewater_ndvi_evi_colnames_19891001_20231218.csv':'0d2cf14dde656f2d7d55eacc6a7529ad9f0d0a91',
+              'whitewater_precip_colnames_19801001_202311XX.csv':'e7346481c064ae62fb964b5a736de7a66fb10216',
+              'all_pop_specialization.R':'96bad720ddeaf6d4d34d74896ca894a2904feaf6',
+              'White_water_multiyear.R':'9cf1e93af539f02ea42bd2bfb6ff49c4a7817a5a',
+              'WW_NDVI.R':'95afb244ff1231103291bfacc9b0dcf0998c1c18',
+              'mark_recap.R':'1131e536bf26cc02858ccf52266f1bfe51ef38c8'
+          }
+          report={'source':'https://github.com/SBWeinstein/DietSpec','commit':'a467d2c0fd8be99ac5b173f672a32b25f20ebb6d','files':[]}
+          for n,blob in files.items():
+              with u.urlopen(f'https://raw.githubusercontent.com/SBWeinstein/DietSpec/a467d2c0fd8be99ac5b173f672a32b25f20ebb6d/'+n,timeout=20) as f:b=f.read(2_000_001)
+              assert len(b)<=2_000_000
+              assert hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()==blob,n
+              (root/n).write_bytes(b)
+              report['files'].append({'file':n,'size':len(b),'git_blob':blob,'sha256':hashlib.sha256(b).hexdigest()})
+          (root/'source_receipt.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+          PY
+      - name: RDS schema audit without modifying original bytes
+        shell: bash
+        run: |
+          if ! command -v Rscript >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          Rscript - <<'RS'
+          x<-readRDS("build/ps_rarF_Bigtrnl_29Nov23.rds")
+          print(class(x));print(names(attributes(x)))
+          for(n in c("otu_table","tax_table","sam_data")) {
+            y<-attr(x,n)
+            cat("SLOT",n,"\n")
+            print(class(y));print(names(attributes(y)));print(dim(y))
+            print(head(rownames(y),3));print(head(colnames(y),30))
+          }
+          RS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: woodrat-macro-source-v1
+          path: build/
+          if-no-files-found: error
