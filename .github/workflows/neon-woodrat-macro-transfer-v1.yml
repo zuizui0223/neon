@@ -1,0 +1,32 @@
+name: Woodrat macro climate transfer V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-woodrat-macro-transfer-v1.yml','analysis/neon_woodrat_macro_transfer_v1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: woodrat-macro-source-v1
+          run-id: 46443952579
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: woodrat-macro-extract-v2
+          run-id: 46444204644
+          github-token: ${{ github.token }}
+          path: extracted
+      - run: python analysis/neon_woodrat_macro_transfer_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: woodrat-macro-transfer-v1
+          path: build/receipt.json
+          if-no-files-found: error
