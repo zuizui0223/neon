@@ -1,0 +1,31 @@
+name: Woodrat macro diet extract V2
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-woodrat-macro-extract-v2.yml','analysis/neon_woodrat_extract_v2.R']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: woodrat-macro-source-v1
+          run-id: 46443952579
+          github-token: ${{ github.token }}
+          path: input
+      - name: Validate source and install native reader
+        run: |
+          echo 'cffd5415d607e74625da2b109144396a36abe3a9125b54f511e7c03a31069a38  input/ps_rarF_Bigtrnl_29Nov23.rds' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core r-bioc-phyloseq
+      - run: Rscript analysis/neon_woodrat_extract_v2.R
+      - uses: actions/upload-artifact@v4
+        with:
+          name: woodrat-macro-extract-v2
+          path: build/
+          if-no-files-found: error
