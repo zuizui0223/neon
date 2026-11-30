@@ -1,0 +1,74 @@
+name: Rodent diet availability independent source gate
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-diet-availability-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,urllib.parse as q,xml.etree.ElementTree as ET,json,pathlib,hashlib,zipfile,io
+          root=pathlib.Path('build')
+          def get(url,cap):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'NEON public research data audit/1.0'}),timeout=20) as r:
+                  b=r.read(cap+1)
+              if len(b)>cap:raise ValueError('cap exceeded')
+              return b
+          def write(name,b):
+              (root/name).write_bytes(b)
+              return {'name':name,'size':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+          report={}
+          for key,pmc,doi in [('california','PMC9289124','10.1002/ece3.9121'),('idaho','PMC7391308','10.1002/ece3.6488')]:
+              rec={'doi':doi};report[key]=rec
+              try:
+                  b=get(f'https://www.ebi.ac.uk/europepmc/webservices/rest/{pmc}/fullTextXML',4_000_000)
+                  d=ET.fromstring(b);assert any(doi in ''.join(x.itertext()) for x in d.findall('.//article-id'))
+                  rec['xml']=write(key+'.xml',b)
+                  tabs=[]
+                  for t in d.findall('.//table-wrap'):
+                      cap=' '.join(''.join(t.find('caption').itertext()).split()) if t.find('caption') is not None else ''
+                      rows=[[' '.join(''.join(c.itertext()).split()) for c in tr if c.tag in ('th','td')] for tr in t.findall('.//tr')]
+                      tabs.append({'id':t.get('id'),'label':t.findtext('label'),'caption':cap,'nrows':len(rows),'preview':rows[:4],'first_attributes':[[c.attrib for c in tr if c.tag in ('th','td')] for tr in t.findall('.//tr')][:4]})
+                  rec['tables']=tabs
+                  rec['supplementary']=[x.attrib for s in d.findall('.//supplementary-material') for x in s.findall('.//media')]
+                  rec['status']='GO'
+              except Exception as e:rec.update(status='STOP',error=str(e))
+          # New DOI only, public API, no repeated retries or raw sequence downloads.
+          for name,doi,allowed in [('idaho_dryad','10.5061/dryad.fttdz08q9',{'RandomForest.zip','dauball_quadrats.csv','daubused_quadrats.csv','README.md','README.txt'}),('africa_dryad','10.5061/dryad.brv15dvcj',set())]:
+              rec={'doi':doi,'files':[]};report[name]=rec
+              try:
+                  b=get('https://datadryad.org/api/v2/datasets/'+q.quote('doi:'+doi,safe=''),2_000_000);meta=json.loads(b)
+                  rec['metadata']=write(name+'_metadata.json',b)
+                  href=meta['_links']['stash:version']['href']
+                  assert href.startswith('/api/v2/versions/')
+                  b=get('https://datadryad.org'+href+'/files?per_page=100',2_000_000);f=json.loads(b)
+                  rec['inventory']=write(name+'_files.json',b)
+                  for x in f['_embedded']['stash:files']:
+                      r={'path':x['path'],'size':x.get('size'),'links':x.get('_links',{})};rec['files'].append(r)
+                      if pathlib.PurePosixPath(x['path']).name not in allowed:continue
+                      try:
+                          assert 0<x['size']<=8_000_000
+                          url=x['_links']['stash:download']['href'];assert url.startswith('/api/v2/files/')
+                          raw=get('https://datadryad.org'+url,8_000_000)
+                          assert len(raw)==x['size']
+                          r['download']=write(name+'_'+pathlib.PurePosixPath(x['path']).name,raw)
+                          if zipfile.is_zipfile(io.BytesIO(raw)):
+                              with zipfile.ZipFile(io.BytesIO(raw)) as z:r['members']=[{'name':a.filename,'size':a.file_size} for a in z.infolist()[:100]]
+                          r['status']='GO'
+                      except Exception as e:r.update(status='STOP',error=str(e))
+                  rec['status']='INVENTORY_ONLY'
+              except Exception as e:rec.update(status='STOP',error=str(e))
+          (root/'receipt.json').write_text(json.dumps(report,indent=2,ensure_ascii=False));print(json.dumps(report,indent=2,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rodent-diet-availability-source-v1
+          path: build/
+          if-no-files-found: error
