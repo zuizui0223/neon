@@ -1,0 +1,627 @@
+{
+  "scope": "Exploratory temporal transfer of processed plant DNA profiles; markers differ, do not pool studies.",
+  "fujii": {
+    "all_asvs": 201,
+    "sample_count": 100,
+    "kept_asvs": 163,
+    "taxa": 71,
+    "exclusions": [
+      {
+        "asv": "rbcL_017",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "Gentiana nipponica*",
+        "ncbi_identity": 1,
+        "chosen": "Gentiana nipponica*",
+        "method": "ncbi",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_057",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "Vaccinium spp.*",
+        "ncbi_identity": 0.989,
+        "chosen": "Vaccinium spp.*",
+        "method": "ncbi",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_060",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "Vaccinium spp.*",
+        "ncbi_identity": 0.996,
+        "chosen": "Vaccinium spp.*",
+        "method": "ncbi",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_091",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "Sieversia pentapetala*",
+        "ncbi_identity": 0.9961832061068703,
+        "chosen": "Sieversia pentapetala*",
+        "method": "ncbi",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_092",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "No hit",
+        "ncbi_identity": null,
+        "chosen": null,
+        "method": "low_identity",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_101",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "No hit",
+        "ncbi_identity": null,
+        "chosen": null,
+        "method": "low_identity",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_104",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "No hit",
+        "ncbi_identity": null,
+        "chosen": null,
+        "method": "low_identity",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_156",
+        "local_label": "Juglandaceae",
+        "local_identity": 1,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Juglandaceae",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_157",
+        "local_label": "Juglandaceae",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Juglandaceae",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_169",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9846743295019157,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_170",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "Hordeum vulgare subsp. vulgare*",
+        "ncbi_identity": 1,
+        "chosen": "Hordeum vulgare subsp. vulgare*",
+        "method": "ncbi",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_171",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_172",
+        "local_label": "No hit",
+        "local_identity": null,
+        "ncbi_label": "No hit",
+        "ncbi_identity": null,
+        "chosen": null,
+        "method": "low_identity",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_173",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9923664122137404,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_174",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885496183206107,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_175",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_176",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_177",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9923664122137404,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_179",
+        "local_label": "Poaceae-1",
+        "local_identity": 0.9885496183206107,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Poaceae-1",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_180",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_181",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 1,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_182",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_183",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_184",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_185",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_186",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_187",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9923664122137404,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_188",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9961832061068703,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_189",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9923664122137404,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_190",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_191",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_192",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_193",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_194",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9923371647509579,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_195",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_196",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9885057471264368,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_197",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9846743295019157,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      },
+      {
+        "asv": "rbcL_198",
+        "local_label": "Hordeum vulgare subsp. vulgare",
+        "local_identity": 0.9846743295019157,
+        "ncbi_label": null,
+        "ncbi_identity": null,
+        "chosen": "Hordeum vulgare subsp. vulgare",
+        "method": "local",
+        "keep": false
+      }
+    ],
+    "year_month_counts": {
+      "2012-09": 1,
+      "2012-11": 3,
+      "2013-05": 1,
+      "2013-07": 3,
+      "2013-09": 1,
+      "2013-11": 1,
+      "2013-12": 4,
+      "2014-01": 2,
+      "2014-02": 5,
+      "2014-03": 15,
+      "2014-05": 6,
+      "2014-06": 16,
+      "2014-07": 16,
+      "2014-09": 16,
+      "2014-10": 10
+    },
+    "postfilter_zero_samples": [],
+    "status": "AUDIT_ONLY",
+    "results": []
+  },
+  "sato": {
+    "sample_count": 12,
+    "month_counts": {
+      "March": 2,
+      "April": 3,
+      "June": 2,
+      "July": 3,
+      "August": 2
+    },
+    "row_count": 63,
+    "raw_read_totals": {
+      "ID#3": 6000,
+      "ID#4": 6000,
+      "ID#7": 6000,
+      "ID#8": 6000,
+      "ID#10": 6000,
+      "ID#13": 6000,
+      "ID#14": 6000,
+      "ID#16": 6000,
+      "ID#17": 6000,
+      "ID#18": 6000,
+      "ID#20": 6000,
+      "ID#22": 6000
+    },
+    "excluded": [
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 77
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 69
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 46
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 27
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 21
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 12
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 9
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 8
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 6
+      },
+      {
+        "order": "unassigned",
+        "family": "unassigned",
+        "genus": "unassigned",
+        "keep": false,
+        "reads": 5
+      },
+      {
+        "order": "Poales",
+        "family": "Poaceae",
+        "genus": "Avena",
+        "keep": false,
+        "reads": 27838
+      },
+      {
+        "order": "Poales",
+        "family": "Poaceae",
+        "genus": "Avena",
+        "keep": false,
+        "reads": 45
+      },
+      {
+        "order": "Poales",
+        "family": "Poaceae",
+        "genus": "Avena",
+        "keep": false,
+        "reads": 20
+      },
+      {
+        "order": "Poales",
+        "family": "Poaceae",
+        "genus": "Avena",
+        "keep": false,
+        "reads": 13
+      }
+    ],
+    "zero_samples": [],
+    "status": "GO",
+    "family_profiles": {
+      "spring": {
+        "Apiales__unassigned_family": 0.002828370924326765,
+        "Fagaceae": 0.5796663281606323,
+        "Laurales__unassigned_family": 0.02186243302010392,
+        "Menispermaceae": 0.00035941917860737047,
+        "Ericales__unassigned_family": 0.0022699235134468294,
+        "Rubiaceae": 0.0011349617567234147,
+        "Poaceae": 0.1013968080637115,
+        "Rosales__unassigned_family": 0.0070441079657669525,
+        "Ericaceae": 0.03530150870241607,
+        "Rutaceae": 0.002963946253774598,
+        "Celastraceae": 0.004338656411266098,
+        "Lauraceae": 0.11395407450163707,
+        "Rosaceae": 0.1266109330835698,
+        "Anacardiaceae": 0.0002685284640171858
+      },
+      "summer": {
+        "Ericaceae": 0.15030558344520978,
+        "Fagaceae": 0.020442642218069695,
+        "Lauraceae": 0.004423763269912954,
+        "Laurales__unassigned_family": 0.4464576069471391,
+        "Ericales__unassigned_family": 0.0029838395731308586,
+        "Menispermaceae": 0.006841115101761587,
+        "Apiales__unassigned_family": 0.0009751340809361287,
+        "Poaceae": 0.004809376704316606,
+        "Anacardiaceae": 0.038594987011935845,
+        "Arecaceae": 0.0026859869234847145,
+        "Caprifoliaceae": 0.0030040643223184305,
+        "Fabaceae": 0.0036332218489850496,
+        "Fabales__unassigned_family": 0.0003180773988337162,
+        "Euphorbiaceae": 0.30900408451408046,
+        "Moraceae": 0.00035341933203746247,
+        "Vitaceae": 0.0025799611238734757,
+        "Asteraceae": 0.0005030542579949695,
+        "Celastraceae": 0.0009342436219906576,
+        "Rutaceae": 0.0011498383039885017
+      }
+    },
+    "season_TV": 0.907203188922194,
+    "cross_phase_core": {
+      "spring": {
+        "training_top": [
+          "Fagaceae",
+          "Rosaceae",
+          "Lauraceae",
+          "Poaceae"
+        ],
+        "training_mass": 0.9216281438095507,
+        "test_mass": 0.029675782192299254,
+        "top_overlap": 0,
+        "test_top": [
+          "Laurales__unassigned_family",
+          "Euphorbiaceae",
+          "Ericaceae",
+          "Anacardiaceae"
+        ]
+      },
+      "summer": {
+        "training_top": [
+          "Laurales__unassigned_family",
+          "Euphorbiaceae",
+          "Ericaceae",
+          "Anacardiaceae"
+        ],
+        "training_mass": 0.9443622619183651,
+        "test_mass": 0.057432470186537174,
+        "top_overlap": 0,
+        "test_top": [
+          "Fagaceae",
+          "Rosaceae",
+          "Lauraceae",
+          "Poaceae"
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "source_run": 46438045462,
+    "run": 46438452319,
+    "job": 141916685975,
+    "artifact": [
+      {
+        "id": 15388202098,
+        "name": "japan-woodmouse-temporal-v1",
+        "digest": "sha256:a7aa236d7a3264f505d84b7c8745066c89cc78aee1e602414ac1a3441a362faa"
+      }
+    ],
+    "receipt_origin": "parsed complete job stdout; artifact ZIP not independently downloaded"
+  }
+}
