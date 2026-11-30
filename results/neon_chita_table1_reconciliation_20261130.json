@@ -1,0 +1,569 @@
+{
+  "scope": "Published Chita seasonal detection table and exploratory within-year transfer; no cross-marker pooling or inference of seed tissue",
+  "published_aggregate": {
+    "n_taxa": 72,
+    "n_samples": 100,
+    "folds": [
+      {
+        "held_season": "spring",
+        "TV": 0.39125795839601607,
+        "train_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Oleaceae-2"
+        ],
+        "test_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Quercus spp."
+        ],
+        "overlap": 3,
+        "train_mass": 0.43867702623684557,
+        "test_mass": 0.2542372881355932
+      },
+      {
+        "held_season": "summer",
+        "TV": 0.2973055539482171,
+        "train_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Oleaceae-2"
+        ],
+        "test_top": [
+          "Cinnamomum spp.",
+          "Quercus spp.",
+          "Fagaceae-1",
+          "Rosaceae"
+        ],
+        "overlap": 3,
+        "train_mass": 0.40669127143898237,
+        "test_mass": 0.35019455252918286
+      },
+      {
+        "held_season": "autumn",
+        "TV": 0.2856633732933119,
+        "train_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Oleaceae-2"
+        ],
+        "test_top": [
+          "Cinnamomum spp.",
+          "Rosaceae",
+          "Oleaceae-2",
+          "Akebia quinata"
+        ],
+        "overlap": 3,
+        "train_mass": 0.39687957907216675,
+        "test_mass": 0.37962962962962965
+      },
+      {
+        "held_season": "winter",
+        "TV": 0.5232351023518043,
+        "train_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Oleaceae-2"
+        ],
+        "test_top": [
+          "Cinnamomum spp.",
+          "Fagaceae-1",
+          "Rosaceae",
+          "Oleaceae-2"
+        ],
+        "overlap": 4,
+        "train_mass": 0.3280204900981353,
+        "test_mass": 0.5862068965517242
+      }
+    ],
+    "mean_TV": 0.37436549699733734,
+    "mean_held_core_mass": 0.3925670917115325
+  },
+  "sample_reconciliation": {
+    "retained_asvs": 164,
+    "published_prose_asvs": 192,
+    "observed_taxa": 72,
+    "n_cells_checked": 288,
+    "mismatches": [],
+    "n_unmatched_eligible_asvs": 33,
+    "excluded_eligible_labels": {
+      "Gentiana nipponica": 1,
+      "Vaccinium spp.": 2,
+      "Sieversia pentapetala": 1,
+      "Juglandaceae": 2,
+      "Hordeum vulgare subsp. vulgare": 27
+    },
+    "empty_samples": [],
+    "status": "TABLE1_MATCH",
+    "held_year_support": "2013 lacks >=3 observations in at least three common seasons; previous gate preserved",
+    "within_2014_support": {
+      "3": 15,
+      "5": 6,
+      "6": 16,
+      "7": 16,
+      "9": 16,
+      "10": 10
+    },
+    "results": [
+      {
+        "representation": "taxon_RRA",
+        "folds": [
+          {
+            "month": 3,
+            "n": 15,
+            "constant_TV": 0.47639978473288586,
+            "season_TV": 0.7273934579784069,
+            "core": {
+              "train_top": [
+                "Fagaceae-1",
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Rubus spp."
+              ],
+              "test_top": [
+                "Rosaceae",
+                "Cinnamomum spp.",
+                "Acer spp.",
+                "Fagaceae-1"
+              ],
+              "overlap": 3,
+              "train_mass": 0.5359586409143379,
+              "test_mass": 0.3492295312785549
+            }
+          },
+          {
+            "month": 5,
+            "n": 6,
+            "constant_TV": 0.6336689075394019,
+            "season_TV": 0.7273934579784069,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Fagaceae-1",
+                "Quercus spp."
+              ],
+              "test_top": [
+                "Fagaceae-1",
+                "Rubus spp.",
+                "Aphananthe aspera",
+                "Distylium racemosum"
+              ],
+              "overlap": 1,
+              "train_mass": 0.5201850406456201,
+              "test_mass": 0.40972397530109855
+            }
+          },
+          {
+            "month": 6,
+            "n": 16,
+            "constant_TV": 0.3518677688880438,
+            "season_TV": 0.4736339406054493,
+            "core": {
+              "train_top": [
+                "Fagaceae-1",
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Quercus spp."
+              ],
+              "test_top": [
+                "Cinnamomum spp.",
+                "Oleaceae-2",
+                "Rosaceae",
+                "Fagaceae-1"
+              ],
+              "overlap": 3,
+              "train_mass": 0.5492880454848821,
+              "test_mass": 0.48025403012173074
+            }
+          },
+          {
+            "month": 7,
+            "n": 16,
+            "constant_TV": 0.3615729656324243,
+            "season_TV": 0.4736339406054493,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Rosaceae",
+                "Oleaceae-2"
+              ],
+              "test_top": [
+                "Fagaceae-1",
+                "Quercus spp.",
+                "Rosaceae",
+                "Cinnamomum spp."
+              ],
+              "overlap": 3,
+              "train_mass": 0.5354173039448749,
+              "test_mass": 0.4801919964954699
+            }
+          },
+          {
+            "month": 9,
+            "n": 16,
+            "constant_TV": 0.5047629251492076,
+            "season_TV": 0.5391886231908132,
+            "core": {
+              "train_top": [
+                "Fagaceae-1",
+                "Cinnamomum spp.",
+                "Quercus spp.",
+                "Rosaceae"
+              ],
+              "test_top": [
+                "Rosaceae",
+                "Cinnamomum spp.",
+                "Adoxaceae",
+                "Akebia quinata"
+              ],
+              "overlap": 2,
+              "train_mass": 0.5015616579674869,
+              "test_mass": 0.6608793312185477
+            }
+          },
+          {
+            "month": 10,
+            "n": 10,
+            "constant_TV": 0.3519589164453901,
+            "season_TV": 0.5391886231908132,
+            "core": {
+              "train_top": [
+                "Rosaceae",
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Quercus spp."
+              ],
+              "test_top": [
+                "Fagaceae-1",
+                "Cinnamomum spp.",
+                "Oleaceae-2",
+                "Quercus spp."
+              ],
+              "overlap": 3,
+              "train_mass": 0.5424319368550705,
+              "test_mass": 0.5382684945557965
+            }
+          }
+        ],
+        "mean_constant_TV": 0.44670521139789227,
+        "mean_season_TV": 0.5800720072582232,
+        "mean_core_mass": 0.48642455982853305
+      },
+      {
+        "representation": "taxon_incidence",
+        "folds": [
+          {
+            "month": 3,
+            "n": 15,
+            "constant_TV": 0.3781003602878603,
+            "season_TV": 0.5323015873015873,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Oleaceae-2",
+                "Rosaceae"
+              ],
+              "test_top": [
+                "Rosaceae",
+                "Cinnamomum spp.",
+                "Acer spp.",
+                "Quercus spp."
+              ],
+              "overlap": 2,
+              "train_mass": 0.37375868922743927,
+              "test_mass": 0.29083333333333333
+            }
+          },
+          {
+            "month": 5,
+            "n": 6,
+            "constant_TV": 0.42345142415454917,
+            "season_TV": 0.5323015873015873,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Fagaceae-1",
+                "Quercus spp."
+              ],
+              "test_top": [
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Prunus serrulata var. spontanea",
+                "Oleaceae-2"
+              ],
+              "overlap": 2,
+              "train_mass": 0.35748283834221334,
+              "test_mass": 0.3363095238095238
+            }
+          },
+          {
+            "month": 6,
+            "n": 16,
+            "constant_TV": 0.2768059775872276,
+            "season_TV": 0.3311946733821734,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Quercus spp.",
+                "Rosaceae"
+              ],
+              "test_top": [
+                "Cinnamomum spp.",
+                "Oleaceae-2",
+                "Rosaceae",
+                "Acer spp."
+              ],
+              "overlap": 2,
+              "train_mass": 0.3777101226319976,
+              "test_mass": 0.3347222222222222
+            }
+          },
+          {
+            "month": 7,
+            "n": 16,
+            "constant_TV": 0.3326238460613461,
+            "season_TV": 0.3311946733821734,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Oleaceae-2",
+                "Rosaceae",
+                "Fagaceae-1"
+              ],
+              "test_top": [
+                "Quercus spp.",
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Acer spp."
+              ],
+              "overlap": 2,
+              "train_mass": 0.3721832160894661,
+              "test_mass": 0.3464171245421246
+            }
+          },
+          {
+            "month": 9,
+            "n": 16,
+            "constant_TV": 0.3274728916916417,
+            "season_TV": 0.4015462662337662,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Fagaceae-1",
+                "Oleaceae-2",
+                "Quercus spp."
+              ],
+              "test_top": [
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Akebia quinata",
+                "Persicaria spp."
+              ],
+              "overlap": 1,
+              "train_mass": 0.3705809294871795,
+              "test_mass": 0.30066626082251086
+            }
+          },
+          {
+            "month": 10,
+            "n": 10,
+            "constant_TV": 0.3785094188219188,
+            "season_TV": 0.4015462662337662,
+            "core": {
+              "train_top": [
+                "Cinnamomum spp.",
+                "Rosaceae",
+                "Fagaceae-1",
+                "Oleaceae-2"
+              ],
+              "test_top": [
+                "Cinnamomum spp.",
+                "Oleaceae-2",
+                "Fagaceae-1",
+                "Rosaceae"
+              ],
+              "overlap": 4,
+              "train_mass": 0.3601548682798683,
+              "test_mass": 0.42154761904761906
+            }
+          }
+        ],
+        "mean_constant_TV": 0.35282731976742393,
+        "mean_season_TV": 0.4216808423058423,
+        "mean_core_mass": 0.33841601396288895
+      },
+      {
+        "representation": "ASV_RRA",
+        "folds": [
+          {
+            "month": 3,
+            "n": 15,
+            "constant_TV": 0.5103465968046551,
+            "season_TV": 0.7561556864945111,
+            "core": {
+              "train_top": [
+                "rbcL_125",
+                "rbcL_036",
+                "rbcL_160",
+                "rbcL_097"
+              ],
+              "test_top": [
+                "rbcL_036",
+                "rbcL_053",
+                "rbcL_097",
+                "rbcL_125"
+              ],
+              "overlap": 3,
+              "train_mass": 0.46219518743138255,
+              "test_mass": 0.2769857324455448
+            }
+          },
+          {
+            "month": 5,
+            "n": 6,
+            "constant_TV": 0.6663625221839162,
+            "season_TV": 0.7561556864945111,
+            "core": {
+              "train_top": [
+                "rbcL_036",
+                "rbcL_125",
+                "rbcL_097",
+                "rbcL_120"
+              ],
+              "test_top": [
+                "rbcL_125",
+                "rbcL_160",
+                "rbcL_103",
+                "rbcL_072"
+              ],
+              "overlap": 1,
+              "train_mass": 0.4194163989580266,
+              "test_mass": 0.39126109963986
+            }
+          },
+          {
+            "month": 6,
+            "n": 16,
+            "constant_TV": 0.4235544480296649,
+            "season_TV": 0.5265684816726192,
+            "core": {
+              "train_top": [
+                "rbcL_125",
+                "rbcL_036",
+                "rbcL_120",
+                "rbcL_097"
+              ],
+              "test_top": [
+                "rbcL_036",
+                "rbcL_149",
+                "rbcL_097",
+                "rbcL_160"
+              ],
+              "overlap": 2,
+              "train_mass": 0.4504249312007725,
+              "test_mass": 0.38762319999208555
+            }
+          },
+          {
+            "month": 7,
+            "n": 16,
+            "constant_TV": 0.43868636000405825,
+            "season_TV": 0.5265684816726192,
+            "core": {
+              "train_top": [
+                "rbcL_036",
+                "rbcL_125",
+                "rbcL_149",
+                "rbcL_097"
+              ],
+              "test_top": [
+                "rbcL_125",
+                "rbcL_120",
+                "rbcL_036",
+                "rbcL_098"
+              ],
+              "overlap": 2,
+              "train_mass": 0.44961551028166863,
+              "test_mass": 0.3697842688195176
+            }
+          },
+          {
+            "month": 9,
+            "n": 16,
+            "constant_TV": 0.5407598087396837,
+            "season_TV": 0.6417443411367081,
+            "core": {
+              "train_top": [
+                "rbcL_125",
+                "rbcL_036",
+                "rbcL_120",
+                "rbcL_149"
+              ],
+              "test_top": [
+                "rbcL_036",
+                "rbcL_097",
+                "rbcL_098",
+                "rbcL_082"
+              ],
+              "overlap": 1,
+              "train_mass": 0.43440974714642855,
+              "test_mass": 0.3508695968635293
+            }
+          },
+          {
+            "month": 10,
+            "n": 10,
+            "constant_TV": 0.4437353772844546,
+            "season_TV": 0.6417443411367081,
+            "core": {
+              "train_top": [
+                "rbcL_036",
+                "rbcL_125",
+                "rbcL_097",
+                "rbcL_098"
+              ],
+              "test_top": [
+                "rbcL_125",
+                "rbcL_036",
+                "rbcL_120",
+                "rbcL_032"
+              ],
+              "overlap": 2,
+              "train_mass": 0.4615293645204498,
+              "test_mass": 0.3383183515504917
+            }
+          }
+        ],
+        "mean_constant_TV": 0.5039075188410721,
+        "mean_season_TV": 0.6414895031012795,
+        "mean_core_mass": 0.3524737082185048
+      }
+    ]
+  },
+  "provenance": {
+    "source_run": 46438045462,
+    "xml_and_uk_gate_run": 46438818814,
+    "run": 46439247376,
+    "job": 141919501995,
+    "conclusion": "success",
+    "artifact": [
+      {
+        "id": 15388902605,
+        "name": "chita-table1-reconciliation-v2",
+        "digest": "sha256:ec48db74cd2603517fefaa6df18306ee2f44ce5906434fa8698d99c269784afa"
+      }
+    ],
+    "receipt_origin": "parsed complete job stdout; artifact ZIP not independently downloaded"
+  },
+  "interpretation": "Author Table 1 whitelist reproduces all 288 seasonal detections, not the reported 192 ASVs. Cross-year gate failed; within-2014 comparison is exploratory and pooled baseline trains on more months, so no conclusion of intrinsic season invariance."
+}
