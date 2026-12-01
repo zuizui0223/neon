@@ -1,0 +1,22 @@
+name: Jansen background resource contrast V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-jansen-background-resource-v1.yml','analysis/neon_jansen_background_resource_v1.mjs']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p build
+          node analysis/neon_jansen_background_resource_v1.mjs > build/receipt.json
+          cat build/receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jansen-background-resource-v1
+          path: build/receipt.json
+          if-no-files-found: error
