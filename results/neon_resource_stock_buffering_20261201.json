@@ -1,0 +1,204 @@
+{
+  "scope": "Exploratory separate evidence panels for food stock buffering, not a meta-analysis or organ-specific phenology fit. No DNA-based tissue assignment.",
+  "wagle": {
+    "source": "https://opensiuc.lib.siu.edu/zool_pubs/49/",
+    "data": [
+      {
+        "phase": "winter",
+        "resourceMast": 74,
+        "resourceHerb": 26,
+        "dietMast": 67,
+        "dietHerb": 30,
+        "unknown": 3,
+        "dietMastBounds": [
+          67,
+          70
+        ],
+        "dietMinusResourceBounds": [
+          -7,
+          -4
+        ]
+      },
+      {
+        "phase": "spring",
+        "resourceMast": 0,
+        "resourceHerb": 100,
+        "dietMast": 61,
+        "dietHerb": 27,
+        "unknown": 12,
+        "dietMastBounds": [
+          61,
+          73
+        ],
+        "dietMinusResourceBounds": [
+          61,
+          73
+        ]
+      },
+      {
+        "phase": "summer",
+        "resourceMast": 14,
+        "resourceHerb": 86,
+        "dietMast": 64,
+        "dietHerb": 11,
+        "unknown": 25,
+        "dietMastBounds": [
+          64,
+          89
+        ],
+        "dietMinusResourceBounds": [
+          50,
+          75
+        ]
+      },
+      {
+        "phase": "fall",
+        "resourceMast": 74,
+        "resourceHerb": 26,
+        "dietMast": 65,
+        "dietHerb": 24,
+        "unknown": 11,
+        "dietMastBounds": [
+          65,
+          76
+        ],
+        "dietMinusResourceBounds": [
+          -9,
+          2
+        ]
+      }
+    ],
+    "availability_amplitude_pp": 74,
+    "observed_diet_amplitude_pp": 6,
+    "arbitrary_unknown_diet_amplitude_bounds_pp": [
+      0,
+      28
+    ],
+    "observed_amplitude_attenuation": 0.9189189189189189,
+    "minimum_attenuation_arbitrary_unknown": 0.6216216216216216,
+    "minimum_attenuation_with_rounding": 0.6027397260273972,
+    "held_phase_comparison": {
+      "mean_constant_abs_error": 2.3333333333333304,
+      "mean_resource_abs_error": 31.75,
+      "folds": [
+        {
+          "phase": "winter",
+          "actual": 67,
+          "pred_constant_other_phases": 63.333333333333336,
+          "pred_resource_share": 74,
+          "constant_abs_error": 3.6666666666666643,
+          "resource_abs_error": 7
+        },
+        {
+          "phase": "spring",
+          "actual": 61,
+          "pred_constant_other_phases": 65.33333333333333,
+          "pred_resource_share": 0,
+          "constant_abs_error": 4.333333333333329,
+          "resource_abs_error": 61
+        },
+        {
+          "phase": "summer",
+          "actual": 64,
+          "pred_constant_other_phases": 64.33333333333333,
+          "pred_resource_share": 14,
+          "constant_abs_error": 0.3333333333333286,
+          "resource_abs_error": 50
+        },
+        {
+          "phase": "fall",
+          "actual": 65,
+          "pred_constant_other_phases": 64,
+          "pred_resource_share": 74,
+          "constant_abs_error": 1,
+          "resource_abs_error": 9
+        }
+      ]
+    },
+    "limitations": "Habitat availability and fecal proportions have different measurement bases; resource share zero means undetected, not proven absence. The equal-share availability prediction is a deliberately simple reference, not fitted optimal foraging. No cache flux measured. Bounds reflect unknown diet material and approximate rounding, not sampling intervals."
+  },
+  "hokkaido": {
+    "source": "https://doi.org/10.1093/jmammal/gyad089",
+    "categories": [
+      "seed",
+      "plant",
+      "fungi",
+      "animal matter",
+      "naturally unavailable"
+    ],
+    "rural": {
+      "spring": [
+        41,
+        35,
+        8,
+        16,
+        0
+      ],
+      "fall": [
+        62,
+        22,
+        8,
+        8,
+        0
+      ]
+    },
+    "urban": {
+      "spring": [
+        57,
+        29,
+        3,
+        7,
+        4
+      ],
+      "fall": [
+        60,
+        26,
+        3,
+        6,
+        5
+      ]
+    },
+    "seed_spring_fall_changes_pp": {
+      "rural": 21,
+      "urban": 3,
+      "urban_minus_rural": -18
+    },
+    "seed_amplitude_attenuation": 0.8571428571428572,
+    "composition_TV_pp": {
+      "rural": 21,
+      "urban": 4
+    },
+    "composition_TV_attenuation": 0.8095238095238095,
+    "observed_supplemental_major_seed_events": 59,
+    "observed_major_seed_events": 100,
+    "urban_all_food_events": 159,
+    "urban_supplemental_events": 87,
+    "source_discrepancy": "Table 4 rural Plant spring 35 and fall 22 imply 13 pp (matches text), printed Seasonal difference column says 7. Use component means without changing source. Urban fungal interval printed fall 0-1 with mean 3; do not calculate uncertainty from those intervals.",
+    "limitations": "Posterior means only, not posterior draws. Two areas and two seasons observational comparison; supplemental feeding not randomized, no separate attribution to feeding vs habitat. Direct events not independent individuals; counts pooled across seasons. No statistical interval for derived contrasts."
+  },
+  "caches": {
+    "source": "https://academic.oup.com/jmammal/article-abstract/79/3/898/859264",
+    "winter_mean_kcal": 6808.6,
+    "spring_mean_kcal": 2556.8,
+    "winter_se": 637.08,
+    "spring_se": 319.12,
+    "n_dens": 12,
+    "stock_decline_fraction": 0.6244749287665599,
+    "limitations": "Original abstract reports a significant seasonal difference; do not derive paired uncertainty without covariance, nor interpret stock depletion as measured consumption. Not the same population as Wagle."
+  },
+  "provenance": {
+    "run": 46665460553,
+    "job": 142706050744,
+    "conclusion": "success",
+    "analysis_commit": "f44118bcb10aa74559e5c442594612a0b7968369",
+    "artifacts": [
+      {
+        "id": 15496781047,
+        "name": "resource-stock-buffering-v1",
+        "digest": "sha256:4d128665731803c07c16502912234b04324c79ca4eda8092ddd2766363faab98"
+      }
+    ],
+    "receipt_origin": "parsed job stdout; artifact ZIP not independently downloaded",
+    "source_limits": "Wagle Table 2 author-posted full-text transcription and institutional abstract agree; institutional PDF not acquired. Takahata publisher HTML verified. Cache stock publisher abstract only. No raw individual or cache retrieval data."
+  }
+}
