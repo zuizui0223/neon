@@ -1,0 +1,2215 @@
+{
+  "scope": "Exploratory single-landscape 2 sites, 12 years, correlated plots. Beech and conifer seed rain are resource proxies, no seed energy, consumption, cache duration or causation. Year held out jointly, future crop not used; actual annual crop known retrospectively. Capture per grid-night, not density. Combined captures across two taxa. Rank-tail categories use fractional cutoff weights. Ridge regularization sensitivity fixed before effects; no p-values.",
+  "n_sites": 2,
+  "n_years": 12,
+  "n_rows": 24,
+  "opportunities": [
+    {
+      "site": "PFs",
+      "beech_low_conifer_high": 0,
+      "conifer_low_beech_high": 0.3333333333333333,
+      "beech_low_conifer_low": 0,
+      "beech_low_years": [
+        2010,
+        2012,
+        2017
+      ],
+      "conifer_high_years": [
+        2011,
+        2015,
+        2018
+      ]
+    },
+    {
+      "site": "PFb",
+      "beech_low_conifer_high": 0.3333333333333333,
+      "conifer_low_beech_high": 0.6666666666666666,
+      "beech_low_conifer_low": 0,
+      "beech_low_years": [
+        2012,
+        2015,
+        2017
+      ],
+      "conifer_high_years": [
+        2011,
+        2015,
+        2018
+      ]
+    }
+  ],
+  "primary_lambda": 0.1,
+  "results": [
+    {
+      "lambda": 0.01,
+      "mse": {
+        "focal": 0.4122971229978914,
+        "focal_background": 0.4516465395348663,
+        "focal_current": 0.4328412812166175,
+        "focal_background_current": 0.5603416892509164
+      },
+      "background_gain_focal": -0.09543946426513417,
+      "background_gain_with_current": -0.29456619219849944,
+      "years_improved_with_current": 5,
+      "folds": [
+        {
+          "year": 2007,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 2.2182931265732635
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.426917406930269
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.8520476793001936
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.009092888810614
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 2.1465429534582956
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.34614919693075
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.8522365847108573
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.0092876403837843
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.1404632669355174,
+            "focal_background": 0.539913901284242,
+            "focal_current": 0.19416480129062916,
+            "focal_background_current": 0.5396398287269203
+          }
+        },
+        {
+          "year": 2008,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.86412375648298
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.6123593059111203
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.6382228860005335
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.4217343134792866
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.7935056172689536
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.545884627188228
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.6588172702291701
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.442237089530752
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4007658367976923,
+            "focal_background": 0.21707789723791787,
+            "focal_current": 0.33338534353446003,
+            "focal_background_current": 0.23012428024545123
+          }
+        },
+        {
+          "year": 2009,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.2626911787207529
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.2219366006226018
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.477213204366063
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.4239549789119232
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.4262571355002196
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.291595178012593
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.4848673076634284
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.4260018038216606
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.26047828405257906,
+            "focal_background": 0.42103572764322433,
+            "focal_current": 0.3055990600873055,
+            "focal_background_current": 0.4236320331657816
+          }
+        },
+        {
+          "year": 2010,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.0862448868624663
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.4528247260154985
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 0.9890549282599208
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.3626530787350752
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.1964104593959988
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.6422509694639014
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 0.962007467798338
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.3197719745340777
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.2354474108843863,
+            "focal_background": 0.26941750362885103,
+            "focal_current": 0.2618061374738741,
+            "focal_background_current": 0.277905707438342
+          }
+        },
+        {
+          "year": 2011,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.4963685182385724
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 3.7476916537750466
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 4.100362507468223
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 4.484017659557439
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.415920426863746
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 3.695254992993246
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 4.3569349642113995
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 4.73162514287752
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.17591385080861785,
+            "focal_background": 1.1881349458596175,
+            "focal_current": 0.12933548496409017,
+            "focal_background_current": 1.79315971517786
+          }
+        },
+        {
+          "year": 2012,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.9466375086877263
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.4428902061819
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.8200136296653086
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.26229922410702206
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.842247740430919
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.32943924546643777
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.8716578395599335
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.3154982014224235
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.193041866885441,
+            "focal_background": 0.08219905297957118,
+            "focal_current": 0.10918541793407857,
+            "focal_background_current": 0.11486950152777531
+          }
+        },
+        {
+          "year": 2013,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.092748913534849
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.4113467879892276
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.0755947563417823
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.6079653148280721
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.3370929270024545
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.7753829975581261
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.1495027272958227
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.7006244546314968
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.1928871241133375,
+            "focal_background": 0.16331713041421977,
+            "focal_current": 0.3607263224374123,
+            "focal_background_current": 0.21244442137709302
+          }
+        },
+        {
+          "year": 2014,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.3984364467820756
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.689822390733216
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.1099693559878343
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.222601539416808
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.4030543589645927
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.6491189752760937
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.0973534927455035
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.2131437877896527
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.18663375973572036,
+            "focal_background": 0.16948067684538792,
+            "focal_current": 0.16423544415573094,
+            "focal_background_current": 0.17622543209135216
+          }
+        },
+        {
+          "year": 2015,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.2433465804229509
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.815333842949713
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.460813860859007
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.0194204100560327
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.1153847257720546
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.7742778156560869
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.1651908404302425
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.8148665037442384
+              }
+            ]
+          },
+          "mse": {
+            "focal": 1.5437740084856257,
+            "focal_background": 1.1015087727778818,
+            "focal_current": 1.7134203148468579,
+            "focal_background_current": 1.6057612185118444
+          }
+        },
+        {
+          "year": 2016,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.6082039503762897
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.8355140601180349
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.3384211354882956
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.656121651437637
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.512972679779354
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.6893041378148912
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.329708174295573
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.6312505617631547
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.35651542943989645,
+            "focal_background": 0.5328404598799352,
+            "focal_current": 0.48496504599826307,
+            "focal_background_current": 0.5599986124117678
+          }
+        },
+        {
+          "year": 2017,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.289498083502334
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.1133811718855893
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.1973456100795006
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 0.9497531804973066
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.2569421267852552
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.060459873073887
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.2131710549117742
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 0.9743671460966791
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.829295687949364,
+            "focal_background": 0.6251518163819981,
+            "focal_current": 0.7566716109744513,
+            "focal_background_current": 0.6554717341448361
+          }
+        },
+        {
+          "year": 2018,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 1.9645280569147023
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.079418215131419
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.333090765272321
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.430849265221867
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.0104383880581307
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.116271825926013
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.2869780171727356
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.396633736392502
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4323489498865191,
+            "focal_background": 0.10968058948554868,
+            "focal_current": 0.3806003909022579,
+            "focal_background_current": 0.13486778619197448
+          }
+        }
+      ]
+    },
+    {
+      "lambda": 0.1,
+      "mse": {
+        "focal": 0.41253173728507936,
+        "focal_background": 0.41802739479836776,
+        "focal_current": 0.43488051049343524,
+        "focal_background_current": 0.48042588958622573
+      },
+      "background_gain_focal": -0.013321781129995047,
+      "background_gain_with_current": -0.10473078924855161,
+      "years_improved_with_current": 7,
+      "folds": [
+        {
+          "year": 2007,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 2.176453872217686
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.352676229197009
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.8324536377273501
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 1.9622025239561065
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 2.0998575954985976
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.2684126339431003
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.8290115324387088
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 1.9589560468694818
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.1757527112282283,
+            "focal_background": 0.5844727349073162,
+            "focal_current": 0.24252508166886724,
+            "focal_background_current": 0.5895302818150373
+          }
+        },
+        {
+          "year": 2008,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.8702817204826627
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.623636784791703
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.6571325327238786
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.4436053370819626
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.7774830374893156
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.5360731701656762
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.6499943240197723
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.436525848874369
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.40793444627163783,
+            "focal_background": 0.22895142888800793,
+            "focal_current": 0.319760188078533,
+            "focal_background_current": 0.22433530054513293
+          }
+        },
+        {
+          "year": 2009,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.3212584911399392
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.2775725533001487
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.5208306704158185
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.4654864436362731
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.5010123981458565
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.3517633864355298
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.5668829260542012
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.4776858241432862
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.2960652591670541,
+            "focal_background": 0.46473864975718465,
+            "focal_current": 0.3601682743513705,
+            "focal_background_current": 0.48371543842932885
+          }
+        },
+        {
+          "year": 2010,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.1596890193046065
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.4824724065499497
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.0668791271245042
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.3974019470743662
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.2815886110548038
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.6992840066004244
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.0985456815534143
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.4491836870506192
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.205920067286882,
+            "focal_background": 0.2289211997329667,
+            "focal_current": 0.2573873579916437,
+            "focal_background_current": 0.22701042786608272
+          }
+        },
+        {
+          "year": 2011,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.317824828065419
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 3.527952654697101
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.824683619379534
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 4.145689969429305
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.2357921640933927
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 3.480819468489719
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 3.8963567204448237
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 4.212145316778159
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.0497749694983878,
+            "focal_background": 0.6115759431443747,
+            "focal_current": 0.030281717916372183,
+            "focal_background_current": 0.7219857339272834
+          }
+        },
+        {
+          "year": 2012,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 1.0427907106228416
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.576321570023836
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.9262510266070408
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.4101378368445531
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.931502925119837
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.45488183382854036
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 0.9462486370269388
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 0.4309665059895458
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.3075667028546781,
+            "focal_background": 0.17039565526858902,
+            "focal_current": 0.1919434373107853,
+            "focal_background_current": 0.1876626648810405
+          }
+        },
+        {
+          "year": 2013,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.0737552428092383
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.4395477648993826
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.0582356832282698
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.6243141563593242
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.343454345691284
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.8362931795139317
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.19317028744139
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.7939223613744464
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.17669775524506284,
+            "focal_background": 0.1536563545383674,
+            "focal_current": 0.3780084872858663,
+            "focal_background_current": 0.25444176193301427
+          }
+        },
+        {
+          "year": 2014,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.3397459788231103
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.5939296648942265
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.065383906149772
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.1496159642086816
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.348230595183095
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.551701429501094
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.0731625251429526
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.1551610762367495
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.15834336442353897,
+            "focal_background": 0.19373276213669863,
+            "focal_current": 0.1376455112512607,
+            "focal_background_current": 0.18892458150580502
+          }
+        },
+        {
+          "year": 2015,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.2982333979158946
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.8921279669308877
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.531102888132525
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.1098287916188245
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.1586630521649965
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.8437088558941188
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.2445276968891292
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 0.9143510013870588
+              }
+            ]
+          },
+          "mse": {
+            "focal": 1.385137806043445,
+            "focal_background": 0.9455754528692248,
+            "focal_current": 1.5656494771447491,
+            "focal_background_current": 1.3902007059965231
+          }
+        },
+        {
+          "year": 2016,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.534046971722628
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.8164033365844616
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.2830407070550534
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.6478847473633762
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.4371786545430343
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.6600244667492863
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.265974512468706
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.5981357493223838
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.3681623560973584,
+            "focal_background": 0.5522731878340387,
+            "focal_current": 0.5168463011650124,
+            "focal_background_current": 0.6085783899795401
+          }
+        },
+        {
+          "year": 2017,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.3551784213225377
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.1806807657486278
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.2685390325456702
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.0277283816240006
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.3132366574813112
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.1137130382845641
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.2716460165922965
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.032484425339606
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.9534654110371399,
+            "focal_background": 0.7451113609606463,
+            "focal_current": 0.8542180250844409,
+            "focal_background_current": 0.7515413110083425
+          }
+        },
+        {
+          "year": 2018,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 1.9460681262781607
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.03872105229648
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.289533823748898
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.3665544357224966
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.0346085958534554
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.11032841416029
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.289103224155511
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.366228438437496
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4655599982675388,
+            "focal_background": 0.13692400754299872,
+            "focal_current": 0.3641322666723224,
+            "focal_background_current": 0.1371840771475789
+          }
+        }
+      ]
+    },
+    {
+      "lambda": 1,
+      "mse": {
+        "focal": 0.5938409940896806,
+        "focal_background": 0.5554734866681765,
+        "focal_current": 0.5997943002727549,
+        "focal_background_current": 0.5784538911438004
+      },
+      "background_gain_focal": 0.06460905832262209,
+      "background_gain_with_current": 0.03557954638656957,
+      "years_improved_with_current": 8,
+      "folds": [
+        {
+          "year": 2007,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.9807712670229012
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 2.00544950885187
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.774528587407777
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 1.7771725746491907
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.9209400528174938
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 1.948754619756545
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.730029107820985,
+                "pred": 1.753645991087961
+              },
+              {
+                "site": "PFb",
+                "actual": 2.5649493574615367,
+                "pred": 1.7612304481223464
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4372136962958234,
+            "focal_background": 0.7667867520240409,
+            "focal_current": 0.517160526850883,
+            "focal_background_current": 0.799644037935336
+          }
+        },
+        {
+          "year": 2008,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.8994124157260055
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.6769857164191724
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.7680501623110343
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.5655493550363488
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.7808111010687104
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.5638247917719568
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.9808292530117262,
+                "pred": 1.6902470183037686
+              },
+              {
+                "site": "PFb",
+                "actual": 1.4663370687934272,
+                "pred": 1.4895295732734761
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4440839397843617,
+            "focal_background": 0.31477991888978846,
+            "focal_current": 0.3247374066761032,
+            "focal_background_current": 0.25190572898800623
+          }
+        },
+        {
+          "year": 2009,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.5969496931605267
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.5394651011338563
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.7114270546194943
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.6471780235449518
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.7525964370761413
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.592517823253692
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.3862943611198906,
+                "pred": 1.8190908607149388
+              },
+              {
+                "site": "PFb",
+                "actual": 0.5108256237659907,
+                "pred": 1.6743762165462126
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.5512374216583931,
+            "focal_background": 0.6985040224328555,
+            "focal_current": 0.6521176126411999,
+            "focal_background_current": 0.7705813960104662
+          }
+        },
+        {
+          "year": 2010,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.5028132855400205
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.6209836570842229
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.442392980298585
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.5684099805861587
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.601499813045506
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.8325734210766893
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.6739764335716716,
+                "pred": 1.5338348901674181
+              },
+              {
+                "site": "PFb",
+                "actual": 1.0986122886681096,
+                "pred": 1.7491448916220542
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.15108433489251386,
+            "focal_background": 0.137170383580707,
+            "focal_current": 0.27197590220468926,
+            "focal_background_current": 0.22141615984688043
+          }
+        },
+        {
+          "year": 2011,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 2.5196754213670247
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 2.545646578394592
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 2.699660707023618
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 2.764682381227634
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 2.4860830257776603
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 2.5589230166046906
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 3.1918471524802814,
+                "pred": 2.6390596383595777
+              },
+              {
+                "site": "PFb",
+                "actual": 3.2386784521643803,
+                "pred": 2.7342739257513244
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.4660540070843281,
+            "focal_background": 0.23345988617736904,
+            "focal_current": 0.4800852273566285,
+            "focal_background_current": 0.2799989810168632
+          }
+        },
+        {
+          "year": 2012,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 1.4929380228066182
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 1.2009889610795657
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 1.4283063507887412
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 1.108888545721735
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 1.389558455027348
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 1.0862063172674998
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.5108256237659907,
+                "pred": 1.3674632032075784
+              },
+              {
+                "site": "PFb",
+                "actual": 0,
+                "pred": 1.0426783970924656
+              }
+            ]
+          },
+          "mse": {
+            "focal": 1.2034596244921556,
+            "focal_background": 1.0357023456455297,
+            "focal_current": 0.9760077762042128,
+            "focal_background_current": 0.9105030911374279
+          }
+        },
+        {
+          "year": 2013,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 1.9832358839828914
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.5739469753027642
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 1.9756375075305121
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.6856930961005065
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.2433028149280876
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.9340641670994192
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.5040773967762742,
+                "pred": 2.195078700094521
+              },
+              {
+                "site": "PFb",
+                "actual": 1.6094379124341003,
+                "pred": 1.9652317620664812
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.11542623124029722,
+            "focal_background": 0.11409189554527327,
+            "focal_current": 0.3259182120298779,
+            "focal_background_current": 0.3020360323118726
+          }
+        },
+        {
+          "year": 2014,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.0661311414720025
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.1468779800800233
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 1.8963709354708216
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 1.872156255958254
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 2.090229518037975
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 2.1275121530865446
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.6878474937846906,
+                "pred": 1.9343316244373134
+              },
+              {
+                "site": "PFb",
+                "actual": 2.1517622032594623,
+                "pred": 1.891374367845224
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.1932775391845305,
+            "focal_background": 0.35230731406328664,
+            "focal_current": 0.17886765493449544,
+            "focal_background_current": 0.317793995095023
+          }
+        },
+        {
+          "year": 2015,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.5577013617063078
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.2551589439596709
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.7598538521544893
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.4405347592720208
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.419420990876257
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.1922634096573617
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 1.9878743481543455,
+                "pred": 1.568101706037294
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4069451083182885,
+                "pred": 1.3196875978030123
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.75583008333878,
+            "focal_background": 0.4929711546698746,
+            "focal_current": 0.8992954242312623,
+            "focal_background_current": 0.6791689826209031
+          }
+        },
+        {
+          "year": 2016,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.1808277687822373
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.7253765086756687
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.036608786767352
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.623707911520127
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.1185534634356276
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.5895542837879635
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.509599262378372,
+                "pred": 2.0078438641384992
+              },
+              {
+                "site": "PFb",
+                "actual": 2.6741486494265287,
+                "pred": 1.5297490855906426
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.5041296350332015,
+            "focal_background": 0.6635728669360424,
+            "focal_current": 0.6646308774228455,
+            "focal_background_current": 0.7807044206853099
+          }
+        },
+        {
+          "year": 2017,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.6640128060611934
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.4971290264251955
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.611186174182619
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.4062252772753552
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.6042439572746194
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.4079967079609168
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 0.26236426446749106,
+                "pred": 1.5723548743203968
+              },
+              {
+                "site": "PFb",
+                "actual": 0.33647223662121295,
+                "pred": 1.3496571906323962
+              }
+            ]
+          },
+          "mse": {
+            "focal": 1.6558714089349194,
+            "focal_background": 1.4818460560581739,
+            "focal_current": 1.4744029013239925,
+            "focal_background_current": 1.3713095744687158
+          }
+        },
+        {
+          "year": 2018,
+          "predictions": {
+            "focal": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 1.8592971833631826
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 1.8474239525033869
+              }
+            ],
+            "focal_background": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.060038054596526
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.039938606538795
+              }
+            ],
+            "focal_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.02041666466341
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 1.9821815323793315
+              }
+            ],
+            "focal_background_current": [
+              {
+                "site": "PFs",
+                "actual": 2.797281334830153,
+                "pred": 2.176984169176
+              },
+              {
+                "site": "PFb",
+                "actual": 2.4932054526026954,
+                "pred": 2.1354345573372657
+              }
+            ]
+          },
+          "mse": {
+            "focal": 0.6484240071368628,
+            "focal_background": 0.3744892439951768,
+            "focal_current": 0.4323320813968685,
+            "focal_background_current": 0.25638429360880133
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "source_run": 46314570133,
+    "source_audit_run": 46680806900,
+    "execution": "Executed on parsed original audited annual rows in source audit stdout, not a new Actions run",
+    "analysis_commit": "08d43428efdcbf8585dd2e1dd29bf08e55e650a8"
+  }
+}
