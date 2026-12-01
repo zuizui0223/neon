@@ -1,0 +1,184 @@
+{
+  "scope": "Exploratory algebra of published conditional model coefficients, NOT a refit or estimate of arithmetic mean cache-days. Do not pool slopes across years; original risk coding and duration log base not independently resolved. No covariance assumed.",
+  "sourceDOI": "10.1093/beheco/ary040",
+  "sourceTable": "Table 2; coefficients and standard errors transcribed from accessible institutional PDF text, screenshot failed",
+  "sourceDataDOI": "10.5061/dryad.4vh37hn",
+  "sourceGate": {
+    "run": 46673581373,
+    "version": "12445",
+    "metadataSHA256": "1e1a934d341861f9af9f7b2625356b4464f8e678d8ff08fad629a44cd981cbd2",
+    "inventorySHA256": "2a97f600c2f3198196904ef71f5a14e19c2202ad4b526c7fc715a16acabdced8",
+    "files": [
+      [
+        "fate_pilferage.xlsx",
+        17594
+      ],
+      [
+        "pilferage among years.xlsx",
+        16485
+      ],
+      [
+        "storagetime_year.xlsx",
+        34486
+      ]
+    ],
+    "status": "all 3 HTTP 401, no raw data acquired; no retry"
+  },
+  "formula": "I*=P(S)*b^E[log_b(T)|S]; d ln I*/dx=(1-P(S))*beta_entry + ln(b)*beta_duration, conditional on fixed station effects. Geometric-duration proxy, not expected stock or mean duration.",
+  "uncertainty": "Per-year approximate Bonferroni joint rectangle from printed marginal Wald SEs, two coefficients, not across-year familywise intervals; assumes asymptotic normality, source SE validity, log bases e or 10. Not a full joint CI. No individual seed bootstrap. Printed coefficients rounded.",
+  "results": [
+    {
+      "year": 2010,
+      "riskMeanPctPerDay": 2,
+      "entry": -0.04,
+      "entrySE": 0.11,
+      "duration": -0.08,
+      "durationSE": 0.02,
+      "larder": 0.87,
+      "larderSE": 0.15,
+      "entryInterval": [
+        -0.28655430003654414,
+        0.20655430003654415
+      ],
+      "durationInterval": [
+        -0.12482805455209894,
+        -0.035171945447901067
+      ],
+      "pointNegativeAllProbabilities": true,
+      "approxJointNegativeAllProbabilities": false,
+      "sensitivity": [
+        {
+          "logBase": 2.718281828459045,
+          "pointSlopeBounds": [
+            -0.12,
+            -0.08
+          ],
+          "approxJointSlopeBounds": [
+            -0.4113823545886431,
+            0.1713823545886431
+          ]
+        },
+        {
+          "logBase": 10,
+          "pointSlopeBounds": [
+            -0.22420680743952368,
+            -0.18420680743952367
+          ],
+          "approxJointSlopeBounds": [
+            -0.5739815176356547,
+            0.12556790275660737
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "riskMeanPctPerDay": 0.2,
+      "entry": -10.74,
+      "entrySE": 1.18,
+      "duration": -1.48,
+      "durationSE": 0.13,
+      "larder": null,
+      "larderSE": null,
+      "entryInterval": [
+        -13.384855218573836,
+        -8.095144781426164
+      ],
+      "durationInterval": [
+        -1.7713823545886431,
+        -1.1886176454113568
+      ],
+      "pointNegativeAllProbabilities": true,
+      "approxJointNegativeAllProbabilities": true,
+      "sensitivity": [
+        {
+          "logBase": 2.718281828459045,
+          "pointSlopeBounds": [
+            -12.22,
+            -1.48
+          ],
+          "approxJointSlopeBounds": [
+            -15.15623757316248,
+            -1.1886176454113568
+          ]
+        },
+        {
+          "logBase": 10,
+          "pointSlopeBounds": [
+            -14.147825937631188,
+            -3.4078259376311877
+          ],
+          "approxJointSlopeBounds": [
+            -17.463613822242337,
+            -2.736893271593873
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "riskMeanPctPerDay": 1,
+      "entry": -2.79,
+      "entrySE": 0.29,
+      "duration": -0.37,
+      "durationSE": 0.08,
+      "larder": -3.49,
+      "larderSE": 0.83,
+      "entryInterval": [
+        -3.440006791005435,
+        -2.1399932089945652
+      ],
+      "durationInterval": [
+        -0.5493122182083957,
+        -0.19068778179160426
+      ],
+      "pointNegativeAllProbabilities": true,
+      "approxJointNegativeAllProbabilities": true,
+      "sensitivity": [
+        {
+          "logBase": 2.718281828459045,
+          "pointSlopeBounds": [
+            -3.16,
+            -0.37
+          ],
+          "approxJointSlopeBounds": [
+            -3.9893190092138306,
+            -0.19068778179160426
+          ]
+        },
+        {
+          "logBase": 10,
+          "pointSlopeBounds": [
+            -3.641956484407797,
+            -0.8519564844077969
+          ],
+          "approxJointSlopeBounds": [
+            -4.704844916051579,
+            -0.43907484376944944
+          ]
+        }
+      ]
+    }
+  ],
+  "excludedYear": {
+    "year": 2012,
+    "offeredPerAnnualProtocol": 1400,
+    "observedRemovedBy28d": 0,
+    "observedEatenBy28d": 3,
+    "eatenPct": 0.21428571428571427,
+    "observedScatterEntryPct": 0,
+    "conditionalDuration": null,
+    "observedCacheIndex": 0,
+    "note": "Only documented experimental seed transfers by day 28; no inference about natural seed caches, transient unobserved handling, true population probabilities or zero duration. Article attributes year exclusion to mast seeding; resource amounts not measured in this calculation."
+  },
+  "annualOrdering": {
+    "reportedScatterProbability": "2013 > 2010 and 2011",
+    "reportedDuration": "2011 > 2013 > 2010",
+    "partialIdentification": "2010 has both lower scatter probability and shorter reported duration than 2013; their product of reported summaries is lower. 2011 versus 2013 not determined from orders alone; product of aggregates not necessarily average cache-days."
+  },
+  "derivativeCheckMaxAbsoluteError": 5.745668663070802e-10,
+  "provenance": {
+    "execution": "Executed deterministic JS directly on published Table 2 transcription; analytic derivative independently finite-difference checked; not Actions rerun",
+    "analysisCommit": "39b1ab1fc572d7639faacba61884560774aaebe5"
+  }
+}
