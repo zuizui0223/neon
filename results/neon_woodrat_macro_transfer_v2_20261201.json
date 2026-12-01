@@ -1,0 +1,2562 @@
+{
+  "scope": "Exploratory processed DNA family composition; macro spatial and single-site temporal panels separate. No direct food biomass, intake, causal effect or temporal response across all populations.",
+  "n_samples": 569,
+  "n_families": 103,
+  "n_population_samples": 387,
+  "n_populations": 57,
+  "n_species": 13,
+  "n_WW_samples": 175,
+  "WW_n_surveys": 13,
+  "date_audit": {
+    "conflicts": [
+      {
+        "sample_key": "22473X17",
+        "Date": "07/14/20",
+        "Year": "2019",
+        "Month": "July",
+        "known_ID": true,
+        "author_pop_keep": "FALSE"
+      }
+    ],
+    "conflicting_individuals": 1,
+    "temporal_excluded_samples": 4,
+    "spatial_retained_conflicts": 0,
+    "spatial_roster_conflict_individuals": 1
+  },
+  "WW_original_samples": 179,
+  "WW_original_surveys": 13,
+  "WW_support": [
+    {
+      "date": "2017-06-08",
+      "n": 8,
+      "known_ID": 8,
+      "ndvi": 0.1552,
+      "ndvi_date_gap": 2
+    },
+    {
+      "date": "2017-10-01",
+      "n": 15,
+      "known_ID": 15,
+      "ndvi": 0.1885,
+      "ndvi_date_gap": 7
+    },
+    {
+      "date": "2018-03-18",
+      "n": 5,
+      "known_ID": 5,
+      "ndvi": 0.3289,
+      "ndvi_date_gap": 1
+    },
+    {
+      "date": "2018-08-11",
+      "n": 11,
+      "known_ID": 11,
+      "ndvi": 0.1714,
+      "ndvi_date_gap": 3
+    },
+    {
+      "date": "2019-01-19",
+      "n": 16,
+      "known_ID": 16,
+      "ndvi": 0.2759,
+      "ndvi_date_gap": 12
+    },
+    {
+      "date": "2019-03-11",
+      "n": 13,
+      "known_ID": 13,
+      "ndvi": 0.5182,
+      "ndvi_date_gap": 1
+    },
+    {
+      "date": "2019-05-05",
+      "n": 22,
+      "known_ID": 22,
+      "ndvi": 0.253,
+      "ndvi_date_gap": 2
+    },
+    {
+      "date": "2019-07-08",
+      "n": 19,
+      "known_ID": 19,
+      "ndvi": 0.207,
+      "ndvi_date_gap": 2
+    },
+    {
+      "date": "2019-11-01",
+      "n": 18,
+      "known_ID": 18,
+      "ndvi": 0.1545,
+      "ndvi_date_gap": 6
+    },
+    {
+      "date": "2020-03-09",
+      "n": 14,
+      "known_ID": 14,
+      "ndvi": 0.2616,
+      "ndvi_date_gap": 3
+    },
+    {
+      "date": "2020-07-14",
+      "n": 15,
+      "known_ID": 15,
+      "ndvi": 0.1797,
+      "ndvi_date_gap": 2
+    },
+    {
+      "date": "2020-11-17",
+      "n": 9,
+      "known_ID": 9,
+      "ndvi": 0.169,
+      "ndvi_date_gap": 0
+    },
+    {
+      "date": "2021-11-17",
+      "n": 10,
+      "known_ID": 10,
+      "ndvi": 0.1222,
+      "ndvi_date_gap": 1
+    }
+  ],
+  "results": [
+    {
+      "representation": "RRA",
+      "spatial": {
+        "n": 41,
+        "blocks": 5,
+        "mean_TV": {
+          "species_pool": 0.7068604451635729,
+          "geo2": 0.7074792330975258,
+          "rain2": 0.6788498262239115
+        },
+        "block_means": {
+          "Neotoma albigula": {
+            "species_pool": 0.692514463340892,
+            "geo2": 0.7175089002267574,
+            "rain2": 0.7177635204081633
+          },
+          "Neotoma bryanti": {
+            "species_pool": 0.8036254166666666,
+            "geo2": 0.7983750000000001,
+            "rain2": 0.7713917857142857
+          },
+          "Neotoma floridana": {
+            "species_pool": 0.7003094874338625,
+            "geo2": 0.6474274470899472,
+            "rain2": 0.6206289351851852
+          },
+          "Neotoma lepida": {
+            "species_pool": 0.6929962509252372,
+            "geo2": 0.7009483994076099,
+            "rain2": 0.6729603998632946
+          },
+          "Neotoma macrotis": {
+            "species_pool": 0.6866910582010582,
+            "geo2": 0.697406746031746,
+            "rain2": 0.6103795238095238
+          }
+        },
+        "equal_block_TV": {
+          "species_pool": 0.7152273353135433,
+          "geo2": 0.7123332985512121,
+          "rain2": 0.6786248329960906
+        }
+      },
+      "spatial_folds": [
+        {
+          "population": "A15",
+          "species": "Neotoma albigula",
+          "n": 6,
+          "n_train": 5,
+          "county": "UT|Grand",
+          "species_pool": 0.7068536507936508,
+          "geo2": 0.8036888888888889,
+          "rain2": 0.799675,
+          "geo_neighbors": [
+            "A18",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A20",
+            "A18"
+          ],
+          "geo_mean_km": 542.0699693700604,
+          "rain_mean_km": 566.7432302207944
+        },
+        {
+          "population": "A18",
+          "species": "Neotoma albigula",
+          "n": 6,
+          "n_train": 6,
+          "county": "AZ|Coconino",
+          "species_pool": 0.7738317460317461,
+          "geo2": 0.7745369047619048,
+          "rain2": 0.8222083333333333,
+          "geo_neighbors": [
+            "A3",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A20",
+            "A15"
+          ],
+          "geo_mean_km": 396.78718266002994,
+          "rain_mean_km": 469.28183652593236
+        },
+        {
+          "population": "A19",
+          "species": "Neotoma albigula",
+          "n": 9,
+          "n_train": 6,
+          "county": "NM|Sierra",
+          "species_pool": 0.6834583333333334,
+          "geo2": 0.6083236111111111,
+          "rain2": 0.8678601190476191,
+          "geo_neighbors": [
+            "A20",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A21",
+            "A3"
+          ],
+          "geo_mean_km": 203.29900218829496,
+          "rain_mean_km": 494.1569808276349
+        },
+        {
+          "population": "A20",
+          "species": "Neotoma albigula",
+          "n": 8,
+          "n_train": 6,
+          "county": "NM|Dona Ana",
+          "species_pool": 0.7297866402116402,
+          "geo2": 0.6478027777777777,
+          "rain2": 0.8286,
+          "geo_neighbors": [
+            "A19",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A15",
+            "A18"
+          ],
+          "geo_mean_km": 230.54955615032756,
+          "rain_mean_km": 621.5758948532866
+        },
+        {
+          "population": "A21",
+          "species": "Neotoma albigula",
+          "n": 8,
+          "n_train": 6,
+          "county": "AZ|Pima",
+          "species_pool": 0.6066714285714285,
+          "geo2": 0.7629059523809524,
+          "rain2": 0.47384444444444446,
+          "geo_neighbors": [
+            "A41",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A19",
+            "A3"
+          ],
+          "geo_mean_km": 317.6232323072164,
+          "rain_mean_km": 547.0525156033069
+        },
+        {
+          "population": "A3",
+          "species": "Neotoma albigula",
+          "n": 7,
+          "n_train": 5,
+          "county": "UT|Grand",
+          "species_pool": 0.7057129365079365,
+          "geo2": 0.7198595238095239,
+          "rain2": 0.6609525793650793,
+          "geo_neighbors": [
+            "A18",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A19",
+            "A21"
+          ],
+          "geo_mean_km": 523.6291116152224,
+          "rain_mean_km": 708.355506843061
+        },
+        {
+          "population": "A41",
+          "species": "Neotoma albigula",
+          "n": 7,
+          "n_train": 6,
+          "county": "AZ|Yuma",
+          "species_pool": 0.641286507936508,
+          "geo2": 0.7054446428571428,
+          "rain2": 0.5712041666666666,
+          "geo_neighbors": [
+            "A21",
+            "A18"
+          ],
+          "rain_neighbors": [
+            "A18",
+            "A20"
+          ],
+          "geo_mean_km": 366.99085384600227,
+          "rain_mean_km": 554.0631870197731
+        },
+        {
+          "population": "B13",
+          "species": "Neotoma bryanti",
+          "n": 4,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.7851904761904762,
+          "geo2": 0.8482732142857143,
+          "rain2": 0.7929375,
+          "geo_neighbors": [
+            "B17",
+            "B2"
+          ],
+          "rain_neighbors": [
+            "B48",
+            "B17"
+          ],
+          "geo_mean_km": 72.78135409281563,
+          "rain_mean_km": 118.925033873341
+        },
+        {
+          "population": "B14",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.6399821428571428,
+          "geo2": 0.6520732142857143,
+          "rain2": 0.5475125,
+          "geo_neighbors": [
+            "B17",
+            "B2"
+          ],
+          "rain_neighbors": [
+            "B2",
+            "B48"
+          ],
+          "geo_mean_km": 59.788114610722744,
+          "rain_mean_km": 124.29789174523351
+        },
+        {
+          "population": "B17",
+          "species": "Neotoma bryanti",
+          "n": 7,
+          "n_train": 4,
+          "county": "CA|Riverside",
+          "species_pool": 0.9346767857142857,
+          "geo2": 0.9381589285714286,
+          "rain2": 0.9484714285714286,
+          "geo_neighbors": [
+            "B13",
+            "B14"
+          ],
+          "rain_neighbors": [
+            "B13",
+            "B48"
+          ],
+          "geo_mean_km": 40.478410063214426,
+          "rain_mean_km": 125.83727639222815
+        },
+        {
+          "population": "B2",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 4,
+          "county": "CA|Orange",
+          "species_pool": 0.7664410714285714,
+          "geo2": 0.7299196428571428,
+          "rain2": 0.7445875,
+          "geo_neighbors": [
+            "B14",
+            "B17"
+          ],
+          "rain_neighbors": [
+            "B14",
+            "B48"
+          ],
+          "geo_mean_km": 81.18615167266378,
+          "rain_mean_km": 143.83896074855522
+        },
+        {
+          "population": "B48",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 4,
+          "county": "CA|Kern",
+          "species_pool": 0.8918366071428572,
+          "geo2": 0.82345,
+          "rain2": 0.82345,
+          "geo_neighbors": [
+            "B14",
+            "B13"
+          ],
+          "rain_neighbors": [
+            "B13",
+            "B14"
+          ],
+          "geo_mean_km": 195.18451623891158,
+          "rain_mean_km": 195.18451623891158
+        },
+        {
+          "population": "F22",
+          "species": "Neotoma floridana",
+          "n": 8,
+          "n_train": 5,
+          "county": "KS|Jefferson",
+          "species_pool": 0.5536919841269842,
+          "geo2": 0.4836142857142857,
+          "rain2": 0.29086190476190477,
+          "geo_neighbors": [
+            "F26",
+            "F25"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F24"
+          ],
+          "geo_mean_km": 60.74257914159958,
+          "rain_mean_km": 61.29992872482446
+        },
+        {
+          "population": "F23",
+          "species": "Neotoma floridana",
+          "n": 8,
+          "n_train": 5,
+          "county": "FL|Monroe",
+          "species_pool": 0.8587835714285714,
+          "geo2": 0.7779767857142857,
+          "rain2": 0.7779767857142857,
+          "geo_neighbors": [
+            "F47",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F47",
+            "F22"
+          ],
+          "geo_mean_km": 1427.5390878766757,
+          "rain_mean_km": 1427.5390878766757
+        },
+        {
+          "population": "F24",
+          "species": "Neotoma floridana",
+          "n": 9,
+          "n_train": 4,
+          "county": "KS|Riley",
+          "species_pool": 0.7147807539682539,
+          "geo2": 0.6429753968253968,
+          "rain2": 0.6429753968253968,
+          "geo_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "geo_mean_km": 120.14491691573213,
+          "rain_mean_km": 120.14491691573213
+        },
+        {
+          "population": "F25",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 4,
+          "county": "KS|Riley",
+          "species_pool": 0.7774133928571428,
+          "geo2": 0.7538,
+          "rain2": 0.7538,
+          "geo_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "geo_mean_km": 119.02287547305,
+          "rain_mean_km": 119.02287547305
+        },
+        {
+          "population": "F26",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 5,
+          "county": "KS|Douglas",
+          "species_pool": 0.6369019047619048,
+          "geo2": 0.5972892857142857,
+          "rain2": 0.6292505952380952,
+          "geo_neighbors": [
+            "F22",
+            "F25"
+          ],
+          "rain_neighbors": [
+            "F22",
+            "F24"
+          ],
+          "geo_mean_km": 60.05568460355394,
+          "rain_mean_km": 60.62037646301118
+        },
+        {
+          "population": "F47",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 5,
+          "county": "GA|Baker",
+          "species_pool": 0.6602853174603174,
+          "geo2": 0.6289089285714285,
+          "rain2": 0.6289089285714285,
+          "geo_neighbors": [
+            "F23",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F23",
+            "F22"
+          ],
+          "geo_mean_km": 1043.7499190771862,
+          "rain_mean_km": 1043.7499190771862
+        },
+        {
+          "population": "L10",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "NV|Clark",
+          "species_pool": 0.6853512414056532,
+          "geo2": 0.6784933333333334,
+          "rain2": 0.8530875,
+          "geo_neighbors": [
+            "L6",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L5",
+            "L16"
+          ],
+          "geo_mean_km": 117.65940103931776,
+          "rain_mean_km": 365.7935918762511
+        },
+        {
+          "population": "L11",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "UT|Washington",
+          "species_pool": 0.46914776801629743,
+          "geo2": 0.55085,
+          "rain2": 0.49438750000000004,
+          "geo_neighbors": [
+            "L43",
+            "L8"
+          ],
+          "rain_neighbors": [
+            "L48",
+            "L43"
+          ],
+          "geo_mean_km": 89.07238214345672,
+          "rain_mean_km": 221.19080521693067
+        },
+        {
+          "population": "L12",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 18,
+          "county": "CA|San Diego",
+          "species_pool": 0.6406293939393939,
+          "geo2": 0.46790000000000004,
+          "rain2": 0.6909880952380952,
+          "geo_neighbors": [
+            "L4",
+            "L7"
+          ],
+          "rain_neighbors": [
+            "L8",
+            "L6"
+          ],
+          "geo_mean_km": 86.37194582223746,
+          "rain_mean_km": 379.146177364172
+        },
+        {
+          "population": "L13",
+          "species": "Neotoma lepida",
+          "n": 10,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.7289364123376624,
+          "geo2": 0.8170942857142858,
+          "rain2": 0.7312657142857143,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L30",
+            "L32"
+          ],
+          "geo_mean_km": 87.36485275958943,
+          "rain_mean_km": 298.6659275838126
+        },
+        {
+          "population": "L16",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "UT|Tooele",
+          "species_pool": 0.8118453559403559,
+          "geo2": 0.5104625,
+          "rain2": 0.4671375,
+          "geo_neighbors": [
+            "L5",
+            "L11"
+          ],
+          "rain_neighbors": [
+            "L5",
+            "L43"
+          ],
+          "geo_mean_km": 340.16994744562794,
+          "rain_mean_km": 340.54786920207357
+        },
+        {
+          "population": "L27",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.7214264285714286,
+          "geo2": 0.6330171428571428,
+          "rain2": 0.8832028571428572,
+          "geo_neighbors": [
+            "L32",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L33",
+            "L31"
+          ],
+          "geo_mean_km": 24.09471508571132,
+          "rain_mean_km": 27.760421654384054
+        },
+        {
+          "population": "L28",
+          "species": "Neotoma lepida",
+          "n": 11,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.5625194415584416,
+          "geo2": 0.6402112554112555,
+          "rain2": 0.6292896969696969,
+          "geo_neighbors": [
+            "L32",
+            "L33"
+          ],
+          "rain_neighbors": [
+            "L31",
+            "L33"
+          ],
+          "geo_mean_km": 97.91731619769766,
+          "rain_mean_km": 113.70614861384414
+        },
+        {
+          "population": "L29",
+          "species": "Neotoma lepida",
+          "n": 5,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.6322669886363637,
+          "geo2": 0.5317714285714286,
+          "rain2": 0.6483314285714286,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L32",
+            "L27"
+          ],
+          "geo_mean_km": 198.36668165397757,
+          "rain_mean_km": 335.92806626670335
+        },
+        {
+          "population": "L30",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.7676988095238095,
+          "geo2": 0.7067514285714286,
+          "rain2": 0.7050014285714286,
+          "geo_neighbors": [
+            "L32",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L13",
+            "L32"
+          ],
+          "geo_mean_km": 85.69378265895294,
+          "rain_mean_km": 177.66797567096808
+        },
+        {
+          "population": "L31",
+          "species": "Neotoma lepida",
+          "n": 5,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.660718023538961,
+          "geo2": 0.8908457142857142,
+          "rain2": 0.6198449350649351,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L27",
+            "L28"
+          ],
+          "geo_mean_km": 38.51736414856418,
+          "rain_mean_km": 70.9849604885968
+        },
+        {
+          "population": "L32",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.5750556304112554,
+          "geo2": 0.7480714285714285,
+          "rain2": 0.6394942857142857,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L30",
+            "L29"
+          ],
+          "geo_mean_km": 41.48345326448452,
+          "rain_mean_km": 211.53230821454162
+        },
+        {
+          "population": "L33",
+          "species": "Neotoma lepida",
+          "n": 3,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.8375601893939394,
+          "geo2": 0.9552714285714285,
+          "rain2": 0.7711753246753247,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L27",
+            "L28"
+          ],
+          "geo_mean_km": 46.15538071735327,
+          "rain_mean_km": 70.48160977963138
+        },
+        {
+          "population": "L4",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 18,
+          "county": "CA|Riverside",
+          "species_pool": 0.641606341991342,
+          "geo2": 0.6805285714285715,
+          "rain2": 0.7334002597402598,
+          "geo_neighbors": [
+            "L7",
+            "L13"
+          ],
+          "rain_neighbors": [
+            "L28",
+            "L31"
+          ],
+          "geo_mean_km": 54.268345817661114,
+          "rain_mean_km": 393.7473176980068
+        },
+        {
+          "population": "L43",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "NV|Lincoln",
+          "species_pool": 0.6467737542087543,
+          "geo2": 0.5859875,
+          "rain2": 0.5377,
+          "geo_neighbors": [
+            "L11",
+            "L5"
+          ],
+          "rain_neighbors": [
+            "L48",
+            "L11"
+          ],
+          "geo_mean_km": 40.270346082592816,
+          "rain_mean_km": 214.2131313444965
+        },
+        {
+          "population": "L48",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "CA|Kern",
+          "species_pool": 0.7527107395382395,
+          "geo2": 0.916402380952381,
+          "rain2": 0.642675,
+          "geo_neighbors": [
+            "L30",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L43",
+            "L11"
+          ],
+          "geo_mean_km": 149.60773113370533,
+          "rain_mean_km": 417.0995442466768
+        },
+        {
+          "population": "L5",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "UT|Washington",
+          "species_pool": 0.7631071033868092,
+          "geo2": 0.779975,
+          "rain2": 0.4355125,
+          "geo_neighbors": [
+            "L43",
+            "L8"
+          ],
+          "rain_neighbors": [
+            "L16",
+            "L43"
+          ],
+          "geo_mean_km": 134.1144243122943,
+          "rain_mean_km": 187.9689374746528
+        },
+        {
+          "population": "L6",
+          "species": "Neotoma lepida",
+          "n": 6,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.9227012380952381,
+          "geo2": 0.989,
+          "rain2": 0.9116857142857143,
+          "geo_neighbors": [
+            "L31",
+            "L32"
+          ],
+          "rain_neighbors": [
+            "L12",
+            "L8"
+          ],
+          "geo_mean_km": 55.90610232733737,
+          "rain_mean_km": 241.48006923253843
+        },
+        {
+          "population": "L7",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.6422073944805194,
+          "geo2": 0.5231428571428571,
+          "rain2": 0.7025571428571429,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L11",
+            "L48"
+          ],
+          "geo_mean_km": 81.52847811631521,
+          "rain_mean_km": 311.80369741651737
+        },
+        {
+          "population": "L8",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "NV|Clark",
+          "species_pool": 0.704666512605042,
+          "geo2": 0.7122433333333333,
+          "rain2": 0.6895107142857143,
+          "geo_neighbors": [
+            "L31",
+            "L33"
+          ],
+          "rain_neighbors": [
+            "L12",
+            "L4"
+          ],
+          "geo_mean_km": 101.85284779217133,
+          "rain_mean_km": 357.240345759981
+        },
+        {
+          "population": "M1",
+          "species": "Neotoma macrotis",
+          "n": 5,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.9595407407407408,
+          "geo2": 0.9779057142857143,
+          "rain2": 0.9509111111111112,
+          "geo_neighbors": [
+            "M9",
+            "M2"
+          ],
+          "rain_neighbors": [
+            "M2",
+            "M35"
+          ],
+          "geo_mean_km": 70.20033286962249,
+          "rain_mean_km": 207.10083259116993
+        },
+        {
+          "population": "M2",
+          "species": "Neotoma macrotis",
+          "n": 7,
+          "n_train": 3,
+          "county": "CA|Orange",
+          "species_pool": 0.5225733333333333,
+          "geo2": 0.6926171428571428,
+          "rain2": 0.3685628571428571,
+          "geo_neighbors": [
+            "M9",
+            "M1"
+          ],
+          "rain_neighbors": [
+            "M35",
+            "M9"
+          ],
+          "geo_mean_km": 92.65867979907995,
+          "rain_mean_km": 156.93030854532904
+        },
+        {
+          "population": "M35",
+          "species": "Neotoma macrotis",
+          "n": 9,
+          "n_train": 3,
+          "county": "CA|Santa Barbara",
+          "species_pool": 0.6346082539682539,
+          "geo2": 0.5344612698412698,
+          "rain2": 0.5344612698412698,
+          "geo_neighbors": [
+            "M2",
+            "M9"
+          ],
+          "rain_neighbors": [
+            "M9",
+            "M2"
+          ],
+          "geo_mean_km": 264.66567457642384,
+          "rain_mean_km": 264.66567457642384
+        },
+        {
+          "population": "M9",
+          "species": "Neotoma macrotis",
+          "n": 5,
+          "n_train": 3,
+          "county": "CA|Riverside",
+          "species_pool": 0.6300419047619048,
+          "geo2": 0.5846428571428571,
+          "rain2": 0.5875828571428571,
+          "geo_neighbors": [
+            "M1",
+            "M2"
+          ],
+          "rain_neighbors": [
+            "M35",
+            "M2"
+          ],
+          "geo_mean_km": 55.47112551617191,
+          "rain_mean_km": 185.66483847672416
+        }
+      ],
+      "temporal": {
+        "n": 13,
+        "blocks": 5,
+        "mean_TV": {
+          "all_years_pool": 0.3482227801171687,
+          "calendar2": 0.2768747271048789,
+          "ndvi2": 0.36523441976601895
+        },
+        "block_means": {
+          "2017": {
+            "all_years_pool": 0.30895363333104964,
+            "calendar2": 0.21010177033492822,
+            "ndvi2": 0.36275941919191923
+          },
+          "2018": {
+            "all_years_pool": 0.3763299232199767,
+            "calendar2": 0.26622006493506495,
+            "ndvi2": 0.30014287157287156
+          },
+          "2019": {
+            "all_years_pool": 0.40927710361276154,
+            "calendar2": 0.332545403406535,
+            "ndvi2": 0.423414865129023
+          },
+          "2020": {
+            "all_years_pool": 0.29463370658970656,
+            "calendar2": 0.27120766233766236,
+            "ndvi2": 0.3591658128908129
+          },
+          "2021": {
+            "all_years_pool": 0.22604239058821293,
+            "calendar2": 0.1703777777777778,
+            "ndvi2": 0.2276711111111111
+          }
+        },
+        "equal_block_TV": {
+          "all_years_pool": 0.32304735146834146,
+          "calendar2": 0.2500905357583937,
+          "ndvi2": 0.33463081597914757
+        }
+      },
+      "temporal_folds": [
+        {
+          "survey": "2017-06-08",
+          "year": "2017",
+          "n": 8,
+          "ndvi": 0.1552,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 11,
+          "all_years_pool": 0.3412806020388437,
+          "calendar2": 0.20814354066985646,
+          "ndvi2": 0.39278611111111117,
+          "calendar_neighbors": [
+            "2019-07-08",
+            "2019-05-05"
+          ],
+          "ndvi_neighbors": [
+            "2019-11-01",
+            "2020-11-17"
+          ],
+          "calendar_mean_days": 32,
+          "ndvi_mean_diff": 0.0072500000000000064
+        },
+        {
+          "survey": "2017-10-01",
+          "year": "2017",
+          "n": 15,
+          "ndvi": 0.1885,
+          "nearest_ndvi_days": 7,
+          "training_surveys": 11,
+          "all_years_pool": 0.2766266646232555,
+          "calendar2": 0.21206,
+          "ndvi2": 0.33273272727272724,
+          "calendar_neighbors": [
+            "2019-11-01",
+            "2020-11-17"
+          ],
+          "ndvi_neighbors": [
+            "2020-07-14",
+            "2018-08-11"
+          ],
+          "calendar_mean_days": 39,
+          "ndvi_mean_diff": 0.012950000000000003
+        },
+        {
+          "survey": "2018-03-18",
+          "year": "2018",
+          "n": 5,
+          "ndvi": 0.3289,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 11,
+          "all_years_pool": 0.3800179318394024,
+          "calendar2": 0.17780558441558442,
+          "ndvi2": 0.24698857142857145,
+          "calendar_neighbors": [
+            "2019-03-11",
+            "2020-03-09"
+          ],
+          "ndvi_neighbors": [
+            "2019-01-19",
+            "2020-03-09"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.06015000000000004
+        },
+        {
+          "survey": "2018-08-11",
+          "year": "2018",
+          "n": 11,
+          "ndvi": 0.1714,
+          "nearest_ndvi_days": 3,
+          "training_surveys": 11,
+          "all_years_pool": 0.37264191460055096,
+          "calendar2": 0.3546345454545455,
+          "ndvi2": 0.35329717171717173,
+          "calendar_neighbors": [
+            "2020-07-14",
+            "2019-07-08"
+          ],
+          "ndvi_neighbors": [
+            "2020-11-17",
+            "2020-07-14"
+          ],
+          "calendar_mean_days": 31,
+          "ndvi_mean_diff": 0.005349999999999994
+        },
+        {
+          "survey": "2019-01-19",
+          "year": "2019",
+          "n": 16,
+          "ndvi": 0.2759,
+          "nearest_ndvi_days": 12,
+          "training_surveys": 7,
+          "all_years_pool": 0.4248127380952381,
+          "calendar2": 0.42287416666666666,
+          "ndvi2": 0.42287416666666666,
+          "calendar_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "calendar_mean_days": 54.5,
+          "ndvi_mean_diff": 0.03365000000000001
+        },
+        {
+          "survey": "2019-03-11",
+          "year": "2019",
+          "n": 13,
+          "ndvi": 0.5182,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 7,
+          "all_years_pool": 0.5430422832722833,
+          "calendar2": 0.44499794871794873,
+          "ndvi2": 0.44499794871794873,
+          "calendar_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2018-03-18",
+            "2020-03-09"
+          ],
+          "calendar_mean_days": 4.5,
+          "ndvi_mean_diff": 0.22294999999999998
+        },
+        {
+          "survey": "2019-05-05",
+          "year": "2019",
+          "n": 22,
+          "ndvi": 0.253,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 7,
+          "all_years_pool": 0.32290613997114,
+          "calendar2": 0.35431886363636367,
+          "ndvi2": 0.40773757575757574,
+          "calendar_neighbors": [
+            "2017-06-08",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2020-03-09",
+            "2017-10-01"
+          ],
+          "calendar_mean_days": 41,
+          "ndvi_mean_diff": 0.03655
+        },
+        {
+          "survey": "2019-07-08",
+          "year": "2019",
+          "n": 19,
+          "ndvi": 0.207,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 7,
+          "all_years_pool": 0.3774577694235589,
+          "calendar2": 0.2520138157894737,
+          "ndvi2": 0.3224049122807017,
+          "calendar_neighbors": [
+            "2020-07-14",
+            "2017-06-08"
+          ],
+          "ndvi_neighbors": [
+            "2017-10-01",
+            "2020-07-14"
+          ],
+          "calendar_mean_days": 18,
+          "ndvi_mean_diff": 0.02289999999999999
+        },
+        {
+          "survey": "2019-11-01",
+          "year": "2019",
+          "n": 18,
+          "ndvi": 0.1545,
+          "nearest_ndvi_days": 6,
+          "training_surveys": 7,
+          "all_years_pool": 0.37816658730158725,
+          "calendar2": 0.18852222222222223,
+          "ndvi2": 0.5190597222222222,
+          "calendar_neighbors": [
+            "2021-11-17",
+            "2017-10-01"
+          ],
+          "ndvi_neighbors": [
+            "2017-06-08",
+            "2018-08-11"
+          ],
+          "calendar_mean_days": 23.5,
+          "ndvi_mean_diff": 0.008800000000000002
+        },
+        {
+          "survey": "2020-03-09",
+          "year": "2020",
+          "n": 14,
+          "ndvi": 0.2616,
+          "nearest_ndvi_days": 3,
+          "training_surveys": 10,
+          "all_years_pool": 0.4038276926406926,
+          "calendar2": 0.4408142857142857,
+          "ndvi2": 0.4255479437229437,
+          "calendar_neighbors": [
+            "2019-03-11",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2019-05-05",
+            "2019-01-19"
+          ],
+          "calendar_mean_days": 5.5,
+          "ndvi_mean_diff": 0.011449999999999988
+        },
+        {
+          "survey": "2020-07-14",
+          "year": "2020",
+          "n": 15,
+          "ndvi": 0.1797,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 10,
+          "all_years_pool": 0.2547553766233766,
+          "calendar2": 0.22490536796536795,
+          "ndvi2": 0.3058242424242424,
+          "calendar_neighbors": [
+            "2019-07-08",
+            "2018-08-11"
+          ],
+          "ndvi_neighbors": [
+            "2018-08-11",
+            "2017-10-01"
+          ],
+          "calendar_mean_days": 17,
+          "ndvi_mean_diff": 0.008550000000000002
+        },
+        {
+          "survey": "2020-11-17",
+          "year": "2020",
+          "n": 9,
+          "ndvi": 0.169,
+          "nearest_ndvi_days": 0,
+          "training_surveys": 10,
+          "all_years_pool": 0.2253180505050505,
+          "calendar2": 0.14790333333333333,
+          "ndvi2": 0.34612525252525256,
+          "calendar_neighbors": [
+            "2021-11-17",
+            "2019-11-01"
+          ],
+          "ndvi_neighbors": [
+            "2018-08-11",
+            "2017-06-08"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.008099999999999996
+        },
+        {
+          "survey": "2021-11-17",
+          "year": "2021",
+          "n": 10,
+          "ndvi": 0.1222,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 12,
+          "all_years_pool": 0.22604239058821293,
+          "calendar2": 0.1703777777777778,
+          "ndvi2": 0.2276711111111111,
+          "calendar_neighbors": [
+            "2020-11-17",
+            "2019-11-01"
+          ],
+          "ndvi_neighbors": [
+            "2019-11-01",
+            "2017-06-08"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.03265
+        }
+      ]
+    },
+    {
+      "representation": "incidence",
+      "spatial": {
+        "n": 41,
+        "blocks": 5,
+        "mean_TV": {
+          "species_pool": 0.6301760572607756,
+          "geo2": 0.6446010854144565,
+          "rain2": 0.6245181789835536
+        },
+        "block_means": {
+          "Neotoma albigula": {
+            "species_pool": 0.6122207375013498,
+            "geo2": 0.601883233452111,
+            "rain2": 0.6665708346830795
+          },
+          "Neotoma bryanti": {
+            "species_pool": 0.690073578042328,
+            "geo2": 0.7260912698412698,
+            "rain2": 0.7018799603174602
+          },
+          "Neotoma floridana": {
+            "species_pool": 0.6223459333876,
+            "geo2": 0.5909826546359285,
+            "rain2": 0.5682913220487625
+          },
+          "Neotoma lepida": {
+            "species_pool": 0.61667030881498,
+            "geo2": 0.6392096108778439,
+            "rain2": 0.6074935207336523
+          },
+          "Neotoma macrotis": {
+            "species_pool": 0.6626234567901235,
+            "geo2": 0.7235317460317461,
+            "rain2": 0.6194312169312169
+          }
+        },
+        "equal_block_TV": {
+          "species_pool": 0.6407868029072763,
+          "geo2": 0.6563397029677799,
+          "rain2": 0.6327333709428343
+        }
+      },
+      "spatial_folds": [
+        {
+          "population": "A15",
+          "species": "Neotoma albigula",
+          "n": 6,
+          "n_train": 5,
+          "county": "UT|Grand",
+          "species_pool": 0.5379157218442933,
+          "geo2": 0.5847883597883597,
+          "rain2": 0.6055059523809524,
+          "geo_neighbors": [
+            "A18",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A20",
+            "A18"
+          ],
+          "geo_mean_km": 542.0699693700604,
+          "rain_mean_km": 566.7432302207944
+        },
+        {
+          "population": "A18",
+          "species": "Neotoma albigula",
+          "n": 6,
+          "n_train": 6,
+          "county": "AZ|Coconino",
+          "species_pool": 0.6382479843789368,
+          "geo2": 0.595734126984127,
+          "rain2": 0.6556547619047619,
+          "geo_neighbors": [
+            "A3",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A20",
+            "A15"
+          ],
+          "geo_mean_km": 396.78718266002994,
+          "rain_mean_km": 469.28183652593236
+        },
+        {
+          "population": "A19",
+          "species": "Neotoma albigula",
+          "n": 9,
+          "n_train": 6,
+          "county": "NM|Sierra",
+          "species_pool": 0.6441728080120938,
+          "geo2": 0.6534722222222222,
+          "rain2": 0.7168816137566137,
+          "geo_neighbors": [
+            "A20",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A21",
+            "A3"
+          ],
+          "geo_mean_km": 203.29900218829496,
+          "rain_mean_km": 494.1569808276349
+        },
+        {
+          "population": "A20",
+          "species": "Neotoma albigula",
+          "n": 8,
+          "n_train": 6,
+          "county": "NM|Dona Ana",
+          "species_pool": 0.6089427437641723,
+          "geo2": 0.5497685185185185,
+          "rain2": 0.6810515873015873,
+          "geo_neighbors": [
+            "A19",
+            "A21"
+          ],
+          "rain_neighbors": [
+            "A15",
+            "A18"
+          ],
+          "geo_mean_km": 230.54955615032756,
+          "rain_mean_km": 621.5758948532866
+        },
+        {
+          "population": "A21",
+          "species": "Neotoma albigula",
+          "n": 8,
+          "n_train": 6,
+          "county": "AZ|Pima",
+          "species_pool": 0.5655399659863946,
+          "geo2": 0.605796485260771,
+          "rain2": 0.6268518518518519,
+          "geo_neighbors": [
+            "A41",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A19",
+            "A3"
+          ],
+          "geo_mean_km": 317.6232323072164,
+          "rain_mean_km": 547.0525156033069
+        },
+        {
+          "population": "A3",
+          "species": "Neotoma albigula",
+          "n": 7,
+          "n_train": 5,
+          "county": "UT|Grand",
+          "species_pool": 0.6735506424792139,
+          "geo2": 0.6421957671957672,
+          "rain2": 0.7532572751322751,
+          "geo_neighbors": [
+            "A18",
+            "A19"
+          ],
+          "rain_neighbors": [
+            "A19",
+            "A21"
+          ],
+          "geo_mean_km": 523.6291116152224,
+          "rain_mean_km": 708.355506843061
+        },
+        {
+          "population": "A41",
+          "species": "Neotoma albigula",
+          "n": 7,
+          "n_train": 6,
+          "county": "AZ|Yuma",
+          "species_pool": 0.6171752960443436,
+          "geo2": 0.5814271541950113,
+          "rain2": 0.6267928004535147,
+          "geo_neighbors": [
+            "A21",
+            "A18"
+          ],
+          "rain_neighbors": [
+            "A18",
+            "A20"
+          ],
+          "geo_mean_km": 366.99085384600227,
+          "rain_mean_km": 554.0631870197731
+        },
+        {
+          "population": "B13",
+          "species": "Neotoma bryanti",
+          "n": 4,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.6759093915343916,
+          "geo2": 0.7440476190476191,
+          "rain2": 0.7178571428571429,
+          "geo_neighbors": [
+            "B17",
+            "B2"
+          ],
+          "rain_neighbors": [
+            "B48",
+            "B17"
+          ],
+          "geo_mean_km": 72.78135409281563,
+          "rain_mean_km": 118.925033873341
+        },
+        {
+          "population": "B14",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.6171296296296296,
+          "geo2": 0.6630952380952381,
+          "rain2": 0.5828125,
+          "geo_neighbors": [
+            "B17",
+            "B2"
+          ],
+          "rain_neighbors": [
+            "B2",
+            "B48"
+          ],
+          "geo_mean_km": 59.788114610722744,
+          "rain_mean_km": 124.29789174523351
+        },
+        {
+          "population": "B17",
+          "species": "Neotoma bryanti",
+          "n": 7,
+          "n_train": 4,
+          "county": "CA|Riverside",
+          "species_pool": 0.8376612103174602,
+          "geo2": 0.8604166666666666,
+          "rain2": 0.8635416666666667,
+          "geo_neighbors": [
+            "B13",
+            "B14"
+          ],
+          "rain_neighbors": [
+            "B13",
+            "B48"
+          ],
+          "geo_mean_km": 40.478410063214426,
+          "rain_mean_km": 125.83727639222815
+        },
+        {
+          "population": "B2",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 4,
+          "county": "CA|Orange",
+          "species_pool": 0.5814980158730159,
+          "geo2": 0.6611111111111111,
+          "rain2": 0.6434027777777778,
+          "geo_neighbors": [
+            "B14",
+            "B17"
+          ],
+          "rain_neighbors": [
+            "B14",
+            "B48"
+          ],
+          "geo_mean_km": 81.18615167266378,
+          "rain_mean_km": 143.83896074855522
+        },
+        {
+          "population": "B48",
+          "species": "Neotoma bryanti",
+          "n": 8,
+          "n_train": 4,
+          "county": "CA|Kern",
+          "species_pool": 0.7381696428571428,
+          "geo2": 0.7017857142857142,
+          "rain2": 0.7017857142857142,
+          "geo_neighbors": [
+            "B14",
+            "B13"
+          ],
+          "rain_neighbors": [
+            "B13",
+            "B14"
+          ],
+          "geo_mean_km": 195.18451623891158,
+          "rain_mean_km": 195.18451623891158
+        },
+        {
+          "population": "F22",
+          "species": "Neotoma floridana",
+          "n": 8,
+          "n_train": 5,
+          "county": "KS|Jefferson",
+          "species_pool": 0.5597700084307227,
+          "geo2": 0.5456752572824001,
+          "rain2": 0.4057848566777138,
+          "geo_neighbors": [
+            "F26",
+            "F25"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F24"
+          ],
+          "geo_mean_km": 60.74257914159958,
+          "rain_mean_km": 61.29992872482446
+        },
+        {
+          "population": "F23",
+          "species": "Neotoma floridana",
+          "n": 8,
+          "n_train": 5,
+          "county": "FL|Monroe",
+          "species_pool": 0.7908717803360661,
+          "geo2": 0.7715419501133787,
+          "rain2": 0.7715419501133787,
+          "geo_neighbors": [
+            "F47",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F47",
+            "F22"
+          ],
+          "geo_mean_km": 1427.5390878766757,
+          "rain_mean_km": 1427.5390878766757
+        },
+        {
+          "population": "F24",
+          "species": "Neotoma floridana",
+          "n": 9,
+          "n_train": 4,
+          "county": "KS|Riley",
+          "species_pool": 0.5514756035961393,
+          "geo2": 0.43769941202976914,
+          "rain2": 0.43769941202976914,
+          "geo_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "geo_mean_km": 120.14491691573213,
+          "rain_mean_km": 120.14491691573213
+        },
+        {
+          "population": "F25",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 4,
+          "county": "KS|Riley",
+          "species_pool": 0.6788604624542124,
+          "geo2": 0.6488348704866562,
+          "rain2": 0.6488348704866562,
+          "geo_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F26",
+            "F22"
+          ],
+          "geo_mean_km": 119.02287547305,
+          "rain_mean_km": 119.02287547305
+        },
+        {
+          "population": "F26",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 5,
+          "county": "KS|Douglas",
+          "species_pool": 0.49456578144078145,
+          "geo2": 0.42825200593057733,
+          "rain2": 0.43199441101226815,
+          "geo_neighbors": [
+            "F22",
+            "F25"
+          ],
+          "rain_neighbors": [
+            "F22",
+            "F24"
+          ],
+          "geo_mean_km": 60.05568460355394,
+          "rain_mean_km": 60.62037646301118
+        },
+        {
+          "population": "F47",
+          "species": "Neotoma floridana",
+          "n": 7,
+          "n_train": 5,
+          "county": "GA|Baker",
+          "species_pool": 0.6585319640676783,
+          "geo2": 0.7138924319727892,
+          "rain2": 0.7138924319727892,
+          "geo_neighbors": [
+            "F23",
+            "F22"
+          ],
+          "rain_neighbors": [
+            "F23",
+            "F22"
+          ],
+          "geo_mean_km": 1043.7499190771862,
+          "rain_mean_km": 1043.7499190771862
+        },
+        {
+          "population": "L10",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "NV|Clark",
+          "species_pool": 0.6767914665866347,
+          "geo2": 0.64,
+          "rain2": 0.7852678571428572,
+          "geo_neighbors": [
+            "L6",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L5",
+            "L16"
+          ],
+          "geo_mean_km": 117.65940103931776,
+          "rain_mean_km": 365.7935918762511
+        },
+        {
+          "population": "L11",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "UT|Washington",
+          "species_pool": 0.5444986858379716,
+          "geo2": 0.5404017857142858,
+          "rain2": 0.5636904761904762,
+          "geo_neighbors": [
+            "L43",
+            "L8"
+          ],
+          "rain_neighbors": [
+            "L48",
+            "L43"
+          ],
+          "geo_mean_km": 89.07238214345672,
+          "rain_mean_km": 221.19080521693067
+        },
+        {
+          "population": "L12",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 18,
+          "county": "CA|San Diego",
+          "species_pool": 0.6380997761057285,
+          "geo2": 0.475,
+          "rain2": 0.6535714285714286,
+          "geo_neighbors": [
+            "L4",
+            "L7"
+          ],
+          "rain_neighbors": [
+            "L8",
+            "L6"
+          ],
+          "geo_mean_km": 86.37194582223746,
+          "rain_mean_km": 379.146177364172
+        },
+        {
+          "population": "L13",
+          "species": "Neotoma lepida",
+          "n": 10,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.7271182890769944,
+          "geo2": 0.8993197278911564,
+          "rain2": 0.683078231292517,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L30",
+            "L32"
+          ],
+          "geo_mean_km": 87.36485275958943,
+          "rain_mean_km": 298.6659275838126
+        },
+        {
+          "population": "L16",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "UT|Tooele",
+          "species_pool": 0.7424465745894316,
+          "geo2": 0.6351190476190476,
+          "rain2": 0.5275297619047619,
+          "geo_neighbors": [
+            "L5",
+            "L11"
+          ],
+          "rain_neighbors": [
+            "L5",
+            "L43"
+          ],
+          "geo_mean_km": 340.16994744562794,
+          "rain_mean_km": 340.54786920207357
+        },
+        {
+          "population": "L27",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.6114931972789116,
+          "geo2": 0.618095238095238,
+          "rain2": 0.7665646258503401,
+          "geo_neighbors": [
+            "L32",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L33",
+            "L31"
+          ],
+          "geo_mean_km": 24.09471508571132,
+          "rain_mean_km": 27.760421654384054
+        },
+        {
+          "population": "L28",
+          "species": "Neotoma lepida",
+          "n": 11,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.4706365010650725,
+          "geo2": 0.5105905998763142,
+          "rain2": 0.46454545454545454,
+          "geo_neighbors": [
+            "L32",
+            "L33"
+          ],
+          "rain_neighbors": [
+            "L31",
+            "L33"
+          ],
+          "geo_mean_km": 97.91731619769766,
+          "rain_mean_km": 113.70614861384414
+        },
+        {
+          "population": "L29",
+          "species": "Neotoma lepida",
+          "n": 5,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.5505834331838796,
+          "geo2": 0.4441156462585034,
+          "rain2": 0.5756462585034013,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L32",
+            "L27"
+          ],
+          "geo_mean_km": 198.36668165397757,
+          "rain_mean_km": 335.92806626670335
+        },
+        {
+          "population": "L30",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.6540138888888889,
+          "geo2": 0.6282993197278912,
+          "rain2": 0.5986224489795918,
+          "geo_neighbors": [
+            "L32",
+            "L31"
+          ],
+          "rain_neighbors": [
+            "L13",
+            "L32"
+          ],
+          "geo_mean_km": 85.69378265895294,
+          "rain_mean_km": 177.66797567096808
+        },
+        {
+          "population": "L31",
+          "species": "Neotoma lepida",
+          "n": 5,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.6028626748995053,
+          "geo2": 0.7253401360544217,
+          "rain2": 0.4570470006184292,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L27",
+            "L28"
+          ],
+          "geo_mean_km": 38.51736414856418,
+          "rain_mean_km": 70.9849604885968
+        },
+        {
+          "population": "L32",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.5166823448129252,
+          "geo2": 0.6393707482993197,
+          "rain2": 0.6122278911564626,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L30",
+            "L29"
+          ],
+          "geo_mean_km": 41.48345326448452,
+          "rain_mean_km": 211.53230821454162
+        },
+        {
+          "population": "L33",
+          "species": "Neotoma lepida",
+          "n": 3,
+          "n_train": 16,
+          "county": "NV|Nye",
+          "species_pool": 0.7689125792362399,
+          "geo2": 0.842687074829932,
+          "rain2": 0.7085961657390228,
+          "geo_neighbors": [
+            "L27",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L27",
+            "L28"
+          ],
+          "geo_mean_km": 46.15538071735327,
+          "rain_mean_km": 70.48160977963138
+        },
+        {
+          "population": "L4",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 18,
+          "county": "CA|Riverside",
+          "species_pool": 0.5972443897592707,
+          "geo2": 0.7192176870748299,
+          "rain2": 0.7020160791589363,
+          "geo_neighbors": [
+            "L7",
+            "L13"
+          ],
+          "rain_neighbors": [
+            "L28",
+            "L31"
+          ],
+          "geo_mean_km": 54.268345817661114,
+          "rain_mean_km": 393.7473176980068
+        },
+        {
+          "population": "L43",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "NV|Lincoln",
+          "species_pool": 0.4473341693579789,
+          "geo2": 0.45238095238095233,
+          "rain2": 0.4306547619047619,
+          "geo_neighbors": [
+            "L11",
+            "L5"
+          ],
+          "rain_neighbors": [
+            "L48",
+            "L11"
+          ],
+          "geo_mean_km": 40.270346082592816,
+          "rain_mean_km": 214.2131313444965
+        },
+        {
+          "population": "L48",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 18,
+          "county": "CA|Kern",
+          "species_pool": 0.5920877353466639,
+          "geo2": 0.7101190476190475,
+          "rain2": 0.5512648809523809,
+          "geo_neighbors": [
+            "L30",
+            "L6"
+          ],
+          "rain_neighbors": [
+            "L43",
+            "L11"
+          ],
+          "geo_mean_km": 149.60773113370533,
+          "rain_mean_km": 417.0995442466768
+        },
+        {
+          "population": "L5",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "UT|Washington",
+          "species_pool": 0.6041805661658602,
+          "geo2": 0.7273065476190476,
+          "rain2": 0.3944940476190476,
+          "geo_neighbors": [
+            "L43",
+            "L8"
+          ],
+          "rain_neighbors": [
+            "L16",
+            "L43"
+          ],
+          "geo_mean_km": 134.1144243122943,
+          "rain_mean_km": 187.9689374746528
+        },
+        {
+          "population": "L6",
+          "species": "Neotoma lepida",
+          "n": 6,
+          "n_train": 15,
+          "county": "CA|Inyo",
+          "species_pool": 0.8337636054421769,
+          "geo2": 0.8471768707482993,
+          "rain2": 0.7654761904761904,
+          "geo_neighbors": [
+            "L31",
+            "L32"
+          ],
+          "rain_neighbors": [
+            "L12",
+            "L8"
+          ],
+          "geo_mean_km": 55.90610232733737,
+          "rain_mean_km": 241.48006923253843
+        },
+        {
+          "population": "L7",
+          "species": "Neotoma lepida",
+          "n": 7,
+          "n_train": 16,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.5717456452277881,
+          "geo2": 0.5054421768707483,
+          "rain2": 0.6765731292517007,
+          "geo_neighbors": [
+            "L4",
+            "L12"
+          ],
+          "rain_neighbors": [
+            "L11",
+            "L48"
+          ],
+          "geo_mean_km": 81.52847811631521,
+          "rain_mean_km": 311.80369741651737
+        },
+        {
+          "population": "L8",
+          "species": "Neotoma lepida",
+          "n": 8,
+          "n_train": 17,
+          "county": "NV|Clark",
+          "species_pool": 0.5662403446226976,
+          "geo2": 0.585,
+          "rain2": 0.6255102040816326,
+          "geo_neighbors": [
+            "L31",
+            "L33"
+          ],
+          "rain_neighbors": [
+            "L12",
+            "L4"
+          ],
+          "geo_mean_km": 101.85284779217133,
+          "rain_mean_km": 357.240345759981
+        },
+        {
+          "population": "M1",
+          "species": "Neotoma macrotis",
+          "n": 5,
+          "n_train": 3,
+          "county": "CA|San Bernardino",
+          "species_pool": 0.8304232804232804,
+          "geo2": 0.9047619047619048,
+          "rain2": 0.8051587301587302,
+          "geo_neighbors": [
+            "M9",
+            "M2"
+          ],
+          "rain_neighbors": [
+            "M2",
+            "M35"
+          ],
+          "geo_mean_km": 70.20033286962249,
+          "rain_mean_km": 207.10083259116993
+        },
+        {
+          "population": "M2",
+          "species": "Neotoma macrotis",
+          "n": 7,
+          "n_train": 3,
+          "county": "CA|Orange",
+          "species_pool": 0.5724514991181657,
+          "geo2": 0.704047619047619,
+          "rain2": 0.4301058201058201,
+          "geo_neighbors": [
+            "M9",
+            "M1"
+          ],
+          "rain_neighbors": [
+            "M35",
+            "M9"
+          ],
+          "geo_mean_km": 92.65867979907995,
+          "rain_mean_km": 156.93030854532904
+        },
+        {
+          "population": "M35",
+          "species": "Neotoma macrotis",
+          "n": 9,
+          "n_train": 3,
+          "county": "CA|Santa Barbara",
+          "species_pool": 0.5632275132275132,
+          "geo2": 0.5948412698412698,
+          "rain2": 0.5948412698412698,
+          "geo_neighbors": [
+            "M2",
+            "M9"
+          ],
+          "rain_neighbors": [
+            "M9",
+            "M2"
+          ],
+          "geo_mean_km": 264.66567457642384,
+          "rain_mean_km": 264.66567457642384
+        },
+        {
+          "population": "M9",
+          "species": "Neotoma macrotis",
+          "n": 5,
+          "n_train": 3,
+          "county": "CA|Riverside",
+          "species_pool": 0.6843915343915343,
+          "geo2": 0.6904761904761905,
+          "rain2": 0.6476190476190476,
+          "geo_neighbors": [
+            "M1",
+            "M2"
+          ],
+          "rain_neighbors": [
+            "M35",
+            "M2"
+          ],
+          "geo_mean_km": 55.47112551617191,
+          "rain_mean_km": 185.66483847672416
+        }
+      ],
+      "temporal": {
+        "n": 13,
+        "blocks": 5,
+        "mean_TV": {
+          "all_years_pool": 0.2818604022864382,
+          "calendar2": 0.2468078252718941,
+          "ndvi2": 0.29687451888182076
+        },
+        "block_means": {
+          "2017": {
+            "all_years_pool": 0.2666117403385645,
+            "calendar2": 0.23744327675248733,
+            "ndvi2": 0.31639790764790765
+          },
+          "2018": {
+            "all_years_pool": 0.39677900062688065,
+            "calendar2": 0.3444119769119769,
+            "ndvi2": 0.36024118738404454
+          },
+          "2019": {
+            "all_years_pool": 0.2713802895795377,
+            "calendar2": 0.24287755641045114,
+            "ndvi2": 0.27750394561578773
+          },
+          "2020": {
+            "all_years_pool": 0.26112874779541445,
+            "calendar2": 0.24531966490299822,
+            "ndvi2": 0.30800685425685426
+          },
+          "2021": {
+            "all_years_pool": 0.1971160565088745,
+            "calendar2": 0.09444444444444443,
+            "ndvi2": 0.19455026455026456
+          }
+        },
+        "equal_block_TV": {
+          "all_years_pool": 0.2786031669698544,
+          "calendar2": 0.2328993838844716,
+          "ndvi2": 0.29134003189097174
+        }
+      },
+      "temporal_folds": [
+        {
+          "survey": "2017-06-08",
+          "year": "2017",
+          "n": 8,
+          "ndvi": 0.1552,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 11,
+          "all_years_pool": 0.2682314162113803,
+          "calendar2": 0.25683099794941905,
+          "ndvi2": 0.3601190476190476,
+          "calendar_neighbors": [
+            "2019-07-08",
+            "2019-05-05"
+          ],
+          "ndvi_neighbors": [
+            "2019-11-01",
+            "2020-11-17"
+          ],
+          "calendar_mean_days": 32,
+          "ndvi_mean_diff": 0.0072500000000000064
+        },
+        {
+          "survey": "2017-10-01",
+          "year": "2017",
+          "n": 15,
+          "ndvi": 0.1885,
+          "nearest_ndvi_days": 7,
+          "training_surveys": 11,
+          "all_years_pool": 0.26499206446574863,
+          "calendar2": 0.21805555555555559,
+          "ndvi2": 0.2726767676767677,
+          "calendar_neighbors": [
+            "2019-11-01",
+            "2020-11-17"
+          ],
+          "ndvi_neighbors": [
+            "2020-07-14",
+            "2018-08-11"
+          ],
+          "calendar_mean_days": 39,
+          "ndvi_mean_diff": 0.012950000000000003
+        },
+        {
+          "survey": "2018-03-18",
+          "year": "2018",
+          "n": 5,
+          "ndvi": 0.3289,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 11,
+          "all_years_pool": 0.4127793353337662,
+          "calendar2": 0.3378787878787879,
+          "ndvi2": 0.379421768707483,
+          "calendar_neighbors": [
+            "2019-03-11",
+            "2020-03-09"
+          ],
+          "ndvi_neighbors": [
+            "2019-01-19",
+            "2020-03-09"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.06015000000000004
+        },
+        {
+          "survey": "2018-08-11",
+          "year": "2018",
+          "n": 11,
+          "ndvi": 0.1714,
+          "nearest_ndvi_days": 3,
+          "training_surveys": 11,
+          "all_years_pool": 0.38077866591999515,
+          "calendar2": 0.3509451659451659,
+          "ndvi2": 0.341060606060606,
+          "calendar_neighbors": [
+            "2020-07-14",
+            "2019-07-08"
+          ],
+          "ndvi_neighbors": [
+            "2020-11-17",
+            "2020-07-14"
+          ],
+          "calendar_mean_days": 31,
+          "ndvi_mean_diff": 0.005349999999999994
+        },
+        {
+          "survey": "2019-01-19",
+          "year": "2019",
+          "n": 16,
+          "ndvi": 0.2759,
+          "nearest_ndvi_days": 12,
+          "training_surveys": 7,
+          "all_years_pool": 0.3071645880574452,
+          "calendar2": 0.2885813492063492,
+          "ndvi2": 0.2885813492063492,
+          "calendar_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "calendar_mean_days": 54.5,
+          "ndvi_mean_diff": 0.03365000000000001
+        },
+        {
+          "survey": "2019-03-11",
+          "year": "2019",
+          "n": 13,
+          "ndvi": 0.5182,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 7,
+          "all_years_pool": 0.3470445229373801,
+          "calendar2": 0.28556166056166055,
+          "ndvi2": 0.28556166056166055,
+          "calendar_neighbors": [
+            "2020-03-09",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2018-03-18",
+            "2020-03-09"
+          ],
+          "calendar_mean_days": 4.5,
+          "ndvi_mean_diff": 0.22294999999999998
+        },
+        {
+          "survey": "2019-05-05",
+          "year": "2019",
+          "n": 22,
+          "ndvi": 0.253,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 7,
+          "all_years_pool": 0.18336142032570604,
+          "calendar2": 0.2861525974025974,
+          "ndvi2": 0.277020202020202,
+          "calendar_neighbors": [
+            "2017-06-08",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2020-03-09",
+            "2017-10-01"
+          ],
+          "calendar_mean_days": 41,
+          "ndvi_mean_diff": 0.03655
+        },
+        {
+          "survey": "2019-07-08",
+          "year": "2019",
+          "n": 19,
+          "ndvi": 0.207,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 7,
+          "all_years_pool": 0.2695831841508533,
+          "calendar2": 0.2359440267335004,
+          "ndvi2": 0.14657477025898077,
+          "calendar_neighbors": [
+            "2020-07-14",
+            "2017-06-08"
+          ],
+          "ndvi_neighbors": [
+            "2017-10-01",
+            "2020-07-14"
+          ],
+          "calendar_mean_days": 18,
+          "ndvi_mean_diff": 0.02289999999999999
+        },
+        {
+          "survey": "2019-11-01",
+          "year": "2019",
+          "n": 18,
+          "ndvi": 0.1545,
+          "nearest_ndvi_days": 6,
+          "training_surveys": 7,
+          "all_years_pool": 0.24974773242630385,
+          "calendar2": 0.11814814814814815,
+          "ndvi2": 0.38978174603174603,
+          "calendar_neighbors": [
+            "2021-11-17",
+            "2017-10-01"
+          ],
+          "ndvi_neighbors": [
+            "2017-06-08",
+            "2018-08-11"
+          ],
+          "calendar_mean_days": 23.5,
+          "ndvi_mean_diff": 0.008800000000000002
+        },
+        {
+          "survey": "2020-03-09",
+          "year": "2020",
+          "n": 14,
+          "ndvi": 0.2616,
+          "nearest_ndvi_days": 3,
+          "training_surveys": 10,
+          "all_years_pool": 0.28036075036075037,
+          "calendar2": 0.40148809523809526,
+          "ndvi2": 0.2595418470418471,
+          "calendar_neighbors": [
+            "2019-03-11",
+            "2018-03-18"
+          ],
+          "ndvi_neighbors": [
+            "2019-05-05",
+            "2019-01-19"
+          ],
+          "calendar_mean_days": 5.5,
+          "ndvi_mean_diff": 0.011449999999999988
+        },
+        {
+          "survey": "2020-07-14",
+          "year": "2020",
+          "n": 15,
+          "ndvi": 0.1797,
+          "nearest_ndvi_days": 2,
+          "training_surveys": 10,
+          "all_years_pool": 0.2608212481962482,
+          "calendar2": 0.22484126984126981,
+          "ndvi2": 0.2688888888888889,
+          "calendar_neighbors": [
+            "2019-07-08",
+            "2018-08-11"
+          ],
+          "ndvi_neighbors": [
+            "2018-08-11",
+            "2017-10-01"
+          ],
+          "calendar_mean_days": 17,
+          "ndvi_mean_diff": 0.008550000000000002
+        },
+        {
+          "survey": "2020-11-17",
+          "year": "2020",
+          "n": 9,
+          "ndvi": 0.169,
+          "nearest_ndvi_days": 0,
+          "training_surveys": 10,
+          "all_years_pool": 0.24220424482924485,
+          "calendar2": 0.10962962962962963,
+          "ndvi2": 0.3955898268398268,
+          "calendar_neighbors": [
+            "2021-11-17",
+            "2019-11-01"
+          ],
+          "ndvi_neighbors": [
+            "2018-08-11",
+            "2017-06-08"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.008099999999999996
+        },
+        {
+          "survey": "2021-11-17",
+          "year": "2021",
+          "n": 10,
+          "ndvi": 0.1222,
+          "nearest_ndvi_days": 1,
+          "training_surveys": 12,
+          "all_years_pool": 0.1971160565088745,
+          "calendar2": 0.09444444444444443,
+          "ndvi2": 0.19455026455026456,
+          "calendar_neighbors": [
+            "2020-11-17",
+            "2019-11-01"
+          ],
+          "ndvi_neighbors": [
+            "2019-11-01",
+            "2017-06-08"
+          ],
+          "calendar_mean_days": 8,
+          "ndvi_mean_diff": 0.03265
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "representation": "RRA",
+      "spatial": {
+        "n": 41,
+        "geo_to_rain_gain": 0.04046678055590036,
+        "pool_to_rain_gain": 0.039626802053097654,
+        "rain_wins_geo": 22,
+        "rain_wins_pool": 25,
+        "geo_mean_km": 200.36667876057624,
+        "rain_mean_km": 318.3661096272431,
+        "equal_species_gain_geo": 0.047321198691230526
+      },
+      "temporal": {
+        "n": 13,
+        "ndvi_to_calendar_gain": 0.24192597378348435,
+        "pool_to_calendar_gain": 0.20489197458099329,
+        "calendar_wins_ndvi": 9,
+        "calendar_wins_pool": 11,
+        "equal_year_gain_ndvi": 0.2526374624924621,
+        "years_calendar_wins_ndvi": 5,
+        "years_calendar_wins_pool": 5
+      }
+    },
+    {
+      "representation": "incidence",
+      "spatial": {
+        "n": 41,
+        "geo_to_rain_gain": 0.031155557887387553,
+        "pool_to_rain_gain": 0.008978250144595301,
+        "rain_wins_geo": 19,
+        "rain_wins_pool": 20,
+        "geo_mean_km": 200.36667876057624,
+        "rain_mean_km": 318.3661096272431,
+        "equal_species_gain_geo": 0.03596663727366256
+      },
+      "temporal": {
+        "n": 13,
+        "ndvi_to_calendar_gain": 0.168645978100455,
+        "pool_to_calendar_gain": 0.12436148082596654,
+        "calendar_wins_ndvi": 7,
+        "calendar_wins_pool": 11,
+        "equal_year_gain_ndvi": 0.2005925777765083,
+        "years_calendar_wins_ndvi": 5,
+        "years_calendar_wins_pool": 5
+      }
+    }
+  ],
+  "provenance": {
+    "source_runs": [
+      46443952579,
+      46444204644
+    ],
+    "independent_literal_slot_roster_check": 46444954817,
+    "source_commit": "a467d2c0fd8be99ac5b173f672a32b25f20ebb6d",
+    "initial_run": 46445035134,
+    "initial_attempt_status": [
+      "cancelled during artifact download",
+      "failed Date/Year assertion before effects"
+    ],
+    "correction_commit": "3f1d827dd446f1dbb83f8325c4acac6e67a190f7",
+    "run": 46664484955,
+    "job": 142702564253,
+    "status": "completed",
+    "conclusion": "success",
+    "artifacts": [
+      {
+        "id": 15495388832,
+        "name": "woodrat-macro-transfer-v2",
+        "digest": "sha256:249ae86897cb6ff0e52992e8bff7bfe45e4fbde9309eff0e76d37bbf08491c9c"
+      }
+    ],
+    "receipt_origin": "Parsed full job stdout; output ZIP not independently downloaded."
+  },
+  "interpretation": "Exploratory conditional transfer on same-species populations and one longitudinal site. Mean precipitation is not resource seasonality, NDVI is not dietary taxon-specific availability; no significance, no causal inference. The disputed record is not in the original spatial roster, which was preserved; one other record from the quarantined individual remains in that separate author-defined roster. All records of this individual excluded in temporal panel. No corrected dates assigned. No generalization of temporal predictors across 57 populations."
+}
