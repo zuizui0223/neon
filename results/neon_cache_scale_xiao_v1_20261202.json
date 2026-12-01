@@ -1,0 +1,193 @@
+{
+  "scope": "Re-expression of published Model B point estimates, no raw data or ecological curve fit; source uses removal then conditional caching, alternative q-only denominator shown. Conditional random intercept zero; PCSA is crop per plant divided by metabolic rodent index. Hold denominator fixed. C is normalized count, not ecosystem total. T scaling is hypothetical; observed PCSA range not independently recovered.",
+  "source": "Xiao, Zhang & Krebs 2013 https://doi.org/10.1111/1365-2745.12113 Table 1 Model B",
+  "pdf": "https://www.zoology.ubc.ca/~krebs/papers/276.pdf",
+  "prior_art": "Zhang et al. 2008 https://doi.org/10.1007/s00442-008-1114-y; mast seeding promotes evolution of scatter-hoarding (2021) https://pmc.ncbi.nlm.nih.gov/articles/PMC8520775/",
+  "coefs": {
+    "removal": {
+      "intercept": 0.606,
+      "interceptSE": 0.654,
+      "slope": -1.045,
+      "slopeSE": 1.046
+    },
+    "conditionalCache": {
+      "intercept": -3.282,
+      "interceptSE": 0.519,
+      "slope": -2.625,
+      "slopeSE": 0.816
+    }
+  },
+  "main": {
+    "shape": "interior_peak",
+    "low": 1,
+    "high": -0.5938607485849341,
+    "peak": {
+      "x": 0.1859883281818483,
+      "r": 0.7972811694031445,
+      "q": 0.2035261276113022,
+      "p": 0.16226754902603263,
+      "count": 0.030179870161517915,
+      "seedTime": 0.030179870161517915,
+      "elasticity": 0
+    }
+  },
+  "alternativeDenominator": {
+    "shape": "interior_peak",
+    "low": 1,
+    "high": -0.14002301499603598,
+    "peak": {
+      "x": 0.3152441520183874,
+      "r": 0.7558229990284494,
+      "q": 0.12282472647845881,
+      "p": 0.12282472647845881,
+      "count": 0.03871977674559212,
+      "seedTime": 0.03871977674559212,
+      "elasticity": 0
+    }
+  },
+  "contrasts": [
+    {
+      "from": 0.05,
+      "to": 0.1,
+      "perSeedRatio": 0.6124318679615325,
+      "countRatio": 1.2248637359230647
+    },
+    {
+      "from": 0.1,
+      "to": 0.2,
+      "perSeedRatio": 0.5264473654861994,
+      "countRatio": 1.0528947309723988
+    },
+    {
+      "from": 0.2,
+      "to": 1,
+      "perSeedRatio": 0.15529109547674796,
+      "countRatio": 0.7764554773837398
+    }
+  ],
+  "duration": {
+    "assumption": "T proportional to x^delta; not observed. Original PCSA association with recovery time p=.379, not evidence that delta is zero.",
+    "deltaOpenIntervalForHump": [
+      -1,
+      0.5938607485849341
+    ],
+    "qOnlyDeltaOpenIntervalForHump": [
+      -1,
+      0.14002301499603598
+    ],
+    "scenarios": [
+      {
+        "delta": -1,
+        "shape": "decreasing",
+        "low": 0,
+        "high": -1.593860748584934
+      },
+      {
+        "delta": -0.5,
+        "shape": "interior_peak",
+        "low": 0.5,
+        "high": -1.093860748584934,
+        "peak": {
+          "x": 0.03859214294591464,
+          "r": 0.8892505567383638,
+          "q": 0.6055011892233856,
+          "p": 0.538442269622637,
+          "count": 0.02077964103739952,
+          "seedTime": 0.10577635407840963,
+          "elasticity": 1.6653345369377348e-16
+        }
+      },
+      {
+        "delta": 0,
+        "shape": "interior_peak",
+        "low": 1,
+        "high": -0.5938607485849341,
+        "peak": {
+          "x": 0.1859883281818483,
+          "r": 0.7972811694031445,
+          "q": 0.2035261276113022,
+          "p": 0.16226754902603263,
+          "count": 0.030179870161517915,
+          "seedTime": 0.030179870161517915,
+          "elasticity": 0
+        }
+      },
+      {
+        "delta": 0.25,
+        "shape": "interior_peak",
+        "low": 1.25,
+        "high": -0.3438607485849341,
+        "peak": {
+          "x": 0.9095314173760973,
+          "r": 0.6567930814591054,
+          "q": 0.04015994805054397,
+          "p": 0.026376776031354368,
+          "count": 0.02399050648960961,
+          "seedTime": 0.0234284654350865,
+          "elasticity": 2.220446049250313e-16
+        }
+      },
+      {
+        "delta": 0.5,
+        "shape": "interior_peak",
+        "low": 1.5,
+        "high": -0.0938607485849341,
+        "peak": {
+          "x": 74.18384897163259,
+          "r": 0.20612008327953527,
+          "q": 0.000276904183549288,
+          "p": 0.00005707551337363096,
+          "count": 0.004234081264087835,
+          "seedTime": 0.036468161584287694,
+          "elasticity": 0
+        }
+      },
+      {
+        "delta": 0.75,
+        "shape": "increasing",
+        "low": 1.75,
+        "high": 0.1561392514150659
+      },
+      {
+        "delta": 1,
+        "shape": "increasing",
+        "low": 2,
+        "high": 0.4061392514150659
+      }
+    ]
+  },
+  "uncertainty": {
+    "approximateJointTwoSlopeWaldRectangle": {
+      "z": 2.2414027276049464,
+      "removal": [
+        -3.389507253074774,
+        1.2995072530747742
+      ],
+      "caching": [
+        -4.453984625725636,
+        -0.7960153742743639
+      ]
+    },
+    "example": {
+      "pars": [
+        0.606,
+        -0.2,
+        -3.282,
+        -1
+      ],
+      "shape": "increasing",
+      "low": 1,
+      "high": 0.4788466217160978
+    },
+    "meaning": "Hump not guaranteed throughout the approximate joint rectangle. No parameter covariance, no peak CI or probability. Not a rejection of monotonicity."
+  },
+  "checks": {
+    "maxFiniteDifferenceError": 8.86526407839483e-11,
+    "independentLocalPythonPeak": 0.1859883281818483
+  },
+  "blockers": "Cao 2018 source remains unavailable (three HTTP 401s from prior gate 46673581373); no new Cao attachment mounted. Web PDF screenshots of Xiao pp4–6 failed; table text used and matched printed z statistics. No extrapolated peak claimed as observed. No formal meta-analysis. No merge/submission.",
+  "provenance": {
+    "execution": "Executed JS in connector runtime and compared with local independent Python calculation; Actions not rerun",
+    "analysisCommit": "d56f97633c57f237efe2fc9fbd8fa88ee56394ca"
+  }
+}
