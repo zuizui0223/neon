@@ -1,0 +1,329 @@
+{
+  "scope": "Separate exploratory evidence of cache allocation and reported duration; no species-wide strategy-duration meta-analysis.",
+  "white": {
+    "source": "https://hdl.handle.net/10415/1146",
+    "article": "https://academic.oup.com/jmammal/article-abstract/93/1/149/894983",
+    "groups": {
+      "summer2006": {
+        "n": 21,
+        "S_only": 18,
+        "L_only": 0,
+        "both": 3,
+        "any_S": 1,
+        "any_L": 0.14285714285714285,
+        "scatter_cache_count": 83,
+        "larder_trip_count": 13,
+        "harvest_known_n": 21,
+        "mean_harvest_pct": 83.9047619047619,
+        "harvest_mean_bounds_pct": [
+          83.9047619047619,
+          83.9047619047619
+        ]
+      },
+      "summer2007": {
+        "n": 18,
+        "S_only": 17,
+        "L_only": 0,
+        "both": 1,
+        "any_S": 1,
+        "any_L": 0.05555555555555555,
+        "scatter_cache_count": 69,
+        "larder_trip_count": 4,
+        "harvest_known_n": 18,
+        "mean_harvest_pct": 82.66666666666667,
+        "harvest_mean_bounds_pct": [
+          82.66666666666667,
+          82.66666666666667
+        ]
+      },
+      "winter2007": {
+        "n": 8,
+        "S_only": 0,
+        "L_only": 7,
+        "both": 1,
+        "any_S": 0.125,
+        "any_L": 1,
+        "scatter_cache_count": 3,
+        "larder_trip_count": 33,
+        "harvest_known_n": 8,
+        "mean_harvest_pct": 82.375,
+        "harvest_mean_bounds_pct": [
+          82.375,
+          82.375
+        ]
+      },
+      "winter2008": {
+        "n": 7,
+        "S_only": 1,
+        "L_only": 5,
+        "both": 1,
+        "any_S": 0.2857142857142857,
+        "any_L": 0.8571428571428571,
+        "scatter_cache_count": 5,
+        "larder_trip_count": 25,
+        "harvest_known_n": 6,
+        "mean_harvest_pct": 73.33333333333333,
+        "harvest_mean_bounds_pct": [
+          62.857142857142854,
+          77.14285714285714
+        ]
+      }
+    },
+    "summer": {
+      "n": 39,
+      "S_only": 35,
+      "L_only": 0,
+      "both": 4,
+      "any_S": 1,
+      "any_L": 0.10256410256410256,
+      "scatter_cache_count": 152,
+      "larder_trip_count": 17,
+      "harvest_known_n": 39,
+      "mean_harvest_pct": 83.33333333333333,
+      "harvest_mean_bounds_pct": [
+        83.33333333333333,
+        83.33333333333333
+      ]
+    },
+    "winter": {
+      "n": 15,
+      "S_only": 1,
+      "L_only": 12,
+      "both": 2,
+      "any_S": 0.2,
+      "any_L": 0.9333333333333333,
+      "scatter_cache_count": 8,
+      "larder_trip_count": 58,
+      "harvest_known_n": 14,
+      "mean_harvest_pct": 78.5,
+      "harvest_mean_bounds_pct": [
+        73.26666666666667,
+        79.93333333333334
+      ]
+    },
+    "winter_minus_summer_any_S_pp": -80,
+    "winter_minus_summer_any_L_pp": 83.07692307692308,
+    "winter_minus_summer_harvest_bounds_pp": [
+      -10.066666666666663,
+      -3.3999999999999915
+    ],
+    "year_pairs": [
+      {
+        "contrast": "winter2007 minus summer2006",
+        "any_S_pp": -87.5,
+        "any_L_pp": 85.71428571428572,
+        "harvest_delta_bounds_pp": [
+          -1.529761904761898,
+          -1.529761904761898
+        ]
+      },
+      {
+        "contrast": "winter2008 minus summer2007",
+        "any_S_pp": -71.42857142857143,
+        "any_L_pp": 80.15873015873015,
+        "harvest_delta_bounds_pp": [
+          -19.809523809523817,
+          -5.523809523809533
+        ]
+      }
+    ],
+    "sex_sensitivity": {
+      "F": {
+        "summer": {
+          "n": 18,
+          "S_only": 14,
+          "L_only": 0,
+          "both": 4,
+          "any_S": 1,
+          "any_L": 0.2222222222222222,
+          "scatter_cache_count": 62,
+          "larder_trip_count": 17,
+          "harvest_known_n": 18,
+          "mean_harvest_pct": 85.33333333333333,
+          "harvest_mean_bounds_pct": [
+            85.33333333333333,
+            85.33333333333333
+          ]
+        },
+        "winter": {
+          "n": 10,
+          "S_only": 0,
+          "L_only": 8,
+          "both": 2,
+          "any_S": 0.2,
+          "any_L": 1,
+          "scatter_cache_count": 4,
+          "larder_trip_count": 42,
+          "harvest_known_n": 9,
+          "mean_harvest_pct": 84.22222222222223,
+          "harvest_mean_bounds_pct": [
+            75.8,
+            85.8
+          ]
+        }
+      },
+      "M": {
+        "summer": {
+          "n": 21,
+          "S_only": 21,
+          "L_only": 0,
+          "both": 0,
+          "any_S": 1,
+          "any_L": 0,
+          "scatter_cache_count": 90,
+          "larder_trip_count": 0,
+          "harvest_known_n": 21,
+          "mean_harvest_pct": 81.61904761904762,
+          "harvest_mean_bounds_pct": [
+            81.61904761904762,
+            81.61904761904762
+          ]
+        },
+        "winter": {
+          "n": 5,
+          "S_only": 1,
+          "L_only": 4,
+          "both": 0,
+          "any_S": 0.2,
+          "any_L": 0.8,
+          "scatter_cache_count": 4,
+          "larder_trip_count": 16,
+          "harvest_known_n": 5,
+          "mean_harvest_pct": 68.2,
+          "harvest_mean_bounds_pct": [
+            68.2,
+            68.2
+          ]
+        }
+      }
+    },
+    "limitations": "Different adults per source, one landscape. Conditional on identified harvesting/caching, not population prevalence. One missing harvest amount bounded [0,100]. Caches/trips are not comparable seed counts. No winter cache life measurements; no within-individual switching claim."
+  },
+  "tamura": {
+    "source": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/10775331",
+    "seasonal_contrasts": [
+      {
+        "period": "1996-97",
+        "autumn_counts_S_L_eaten": [
+          28,
+          2,
+          20
+        ],
+        "winter_counts_S_L_eaten": [
+          0,
+          0,
+          43
+        ],
+        "winter_minus_autumn_pp": [
+          -56,
+          -4,
+          60
+        ]
+      },
+      {
+        "period": "1999-2000",
+        "autumn_counts_S_L_eaten": [
+          13,
+          3,
+          1
+        ],
+        "winter_counts_S_L_eaten": [
+          6,
+          14,
+          16
+        ],
+        "winter_minus_autumn_pp": [
+          -59.803921568627445,
+          21.241830065359473,
+          38.56209150326797
+        ]
+      }
+    ],
+    "initially_scatter_cached_1996": 28,
+    "mouse_consumed": 20,
+    "squirrel_consumed": 1,
+    "germinated": 7,
+    "germinated_fraction_among_scatter": 0.25,
+    "germinated_fraction_offered": 0.07368421052631578,
+    "larder_fate_unknown": 2,
+    "limitations": "Only first period fate tracked; larder fate not tracked; no independent seasonal offered denominators."
+  },
+  "amazon": [
+    {
+      "source": "Haugaasen_primary_2006",
+      "offered_per_season": 900,
+      "initial_burial_counts": {
+        "wet": 637,
+        "dry": 244
+      },
+      "reported_final_removal_days": {
+        "wet": 38.7,
+        "dry": 11.3
+      },
+      "burial_fraction_ratio": 2.6106557377049175,
+      "reported_duration_ratio": 3.424778761061947,
+      "documented_burial_duration_index": {
+        "wet": 27.391000000000002,
+        "dry": 3.063555555555556,
+        "ratio": 8.940918322936312
+      },
+      "log_ratio_components": {
+        "entry": 0.9596014302789613,
+        "reported_duration": 1.2310368743174414
+      },
+      "symmetric_difference_contributions": {
+        "entry": 10.916666666666664,
+        "duration": 13.41077777777778
+      },
+      "include_hidden_sensitivity_ratio": 6.851192248355753,
+      "limitations": "Product of published initial frequency and mean reported time until final removal, not measured cache stock or restricted mean survival. Later relocation, censoring and missing fates unresolved; wet/dry follow-up unequal in Persson, Table 2 wet burial outcome count mismatch. No sampling CI, no causal interpretation. Two studies in same landscape, not independent."
+    },
+    {
+      "source": "Persson_secondary_2009",
+      "offered_per_season": 450,
+      "initial_burial_counts": {
+        "wet": 196,
+        "dry": 111
+      },
+      "reported_final_removal_days": {
+        "wet": 99.7,
+        "dry": 24.1
+      },
+      "burial_fraction_ratio": 1.7657657657657657,
+      "reported_duration_ratio": 4.136929460580912,
+      "documented_burial_duration_index": {
+        "wet": 43.42488888888889,
+        "dry": 5.944666666666667,
+        "ratio": 7.304848416881611
+      },
+      "log_ratio_components": {
+        "entry": 0.568584457918183,
+        "reported_duration": 1.4199538364711832
+      },
+      "symmetric_difference_contributions": {
+        "entry": 11.692222222222222,
+        "duration": 25.787999999999997
+      },
+      "include_hidden_sensitivity_ratio": 6.075382238559479,
+      "limitations": "Product of published initial frequency and mean reported time until final removal, not measured cache stock or restricted mean survival. Later relocation, censoring and missing fates unresolved; wet/dry follow-up unequal in Persson, Table 2 wet burial outcome count mismatch. No sampling CI, no causal interpretation. Two studies in same landscape, not independent."
+    }
+  ],
+  "source_gate": {
+    "Cao2018": "Dryad 10.5061/dryad.4vh37hn 3 spreadsheets, 68.56 KB, not acquired. Paper confirms different year/species responses; larder residence time not reported. Figure screenshots unavailable.",
+    "Cha2025": "Public author-linked Figshare share URL returned HTTP 403. No raw data acquired."
+  },
+  "provenance": {
+    "run": 46667304704,
+    "job": 142712663005,
+    "analysis_commit": "3667596415948eec0fe01db7f0adf517a110a91f",
+    "artifact": [
+      {
+        "id": 15497537077,
+        "name": "cache-strategy-duration-bridge-v1",
+        "digest": "sha256:9e076a533b4fb39fee9dbc12583f07ef02a6cdbca8f0008b1c99b5b49027c72d"
+      }
+    ],
+    "receipt_origin": "parsed job stdout; ZIP not independently downloaded",
+    "transcription": "White Appendix 5 adult trial rows reconciled to text 54 adults, 160 scatter cache events and 75 larder trips. PDF screenshot attempts failed for White, Cao and Persson; text extraction only. Amazon printed means and counts, no raw source reanalysis."
+  }
+}
