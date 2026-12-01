@@ -1,0 +1,57 @@
+name: Mast synchrony schema audit V2
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-mast-synchrony-audit-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: mast-synchrony-source-v1
+          run-id: 46680628171
+          github-token: ${{ github.token }}
+          path: input
+      - uses: actions/download-artifact@v4
+        with:
+          name: rothwald-matched-annual-window-v1
+          run-id: 46314570133
+          github-token: ${{ github.token }}
+          path: austria
+      - run: python -m pip install beautifulsoup4
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,json,pathlib,hashlib,collections,io
+          from bs4 import BeautifulSoup
+          p=pathlib.Path('input/MASTREEplus_2024-06-26_V2.csv')
+          b=p.read_bytes();assert hashlib.sha256(b).hexdigest()=='218790c1cbc2bfad684b56a96be0228d17037c257842582f8a6a7e62f86c1ea9'
+          # Lossless byte mapping for schema audit; no guessed name normalization.
+          rows=list(csv.DictReader(io.StringIO(b.decode('latin-1'))));assert all(None not in x for x in rows)
+          cols=list(rows[0]);a={'n':len(rows),'fields':cols,'preview':[{k:v[:140] for k,v in r.items()} for r in rows[:3]],'columns':{}}
+          for k in cols:
+              c=collections.Counter(x[k] for x in rows)
+              a['columns'][k]={'n_values':len(c),'top':[(v[:150],n) for v,n in c.most_common(8)],'nonascii':sum(n for v,n in c.items() if not v.isascii())}
+          p=pathlib.Path('input/lichti_5630760_appendix-C.htm');b=p.read_bytes();assert hashlib.sha256(b).hexdigest()=='9be9181ed5ace1c841a95184b7f989b72a4a06f5c831b7ee204d4be00b734024'
+          soup=BeautifulSoup(b,'html.parser')
+          t=[]
+          for i,tab in enumerate(soup.find_all('table')):
+              rr=[[c.get_text(' ',strip=True) for c in tr.find_all(['td','th'])] for tr in tab.find_all('tr')]
+              t.append({'index':i,'rows':len(rr),'first':rr[:5],'last':rr[-2:],'preceding':tab.find_previous_sibling().get_text(' ',strip=True)[:500] if tab.find_previous_sibling() else ''})
+              with open('build/lichti_table_'+str(i)+'.csv','w',newline='',encoding='utf8') as f:csv.writer(f).writerows(rr)
+          ap=pathlib.Path('austria/rothwald_annual.csv')
+          au=list(csv.DictReader(ap.open()))
+          r={'mastree':a,'lichti_tables':t,'rothwald':au}
+          pathlib.Path('build/receipt.json').write_text(json.dumps(r,indent=2,ensure_ascii=True));print(json.dumps(r,indent=2,ensure_ascii=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mast-synchrony-audit-v2
+          path: build/
+          if-no-files-found: error
