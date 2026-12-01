@@ -1,0 +1,56 @@
+name: Cao cache fate and duration source gate
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-cao-cache-duration-source.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,urllib.parse as q,json,pathlib,hashlib,zipfile,io
+          root=pathlib.Path("build")
+          base="https://datadryad.org"
+          doi="10.5061/dryad.4vh37hn"
+          def get(url,cap=2_000_000):
+              with u.urlopen(u.Request(url,headers={"User-Agent":"NEON open research source audit"}),timeout=15) as r:
+                  b=r.read(cap+1)
+              if len(b)>cap:raise ValueError("size cap")
+              return b
+          result={"doi":doi,"files":[],"status":"STOP","scope":"metadata and permitted public file download only"}
+          try:
+              b=get(base+"/api/v2/datasets/"+q.quote("doi:"+doi,safe=""))
+              d=json.loads(b);(root/"dataset.json").write_bytes(b)
+              assert doi in json.dumps(d)
+              result["title"]=d.get("title");result["metadata_sha256"]=hashlib.sha256(b).hexdigest()
+              url=d["_links"]["stash:version"]["href"];assert url.startswith("/api/v2/versions/")
+              result["version"]=url
+              b=get(base+url+"/files?per_page=100");(root/"inventory.json").write_bytes(b)
+              result["inventory_sha256"]=hashlib.sha256(b).hexdigest()
+              records=json.loads(b)["_embedded"]["stash:files"]
+              assert {f["path"] for f in records}=={"fate_pilferage.xlsx","pilferage among years.xlsx","storagetime_year.xlsx"}
+              for f in records:
+                  row={"path":f["path"],"size":f["size"]};result["files"].append(row)
+                  try:
+                      url=f["_links"]["stash:download"]["href"];assert url.startswith("/api/v2/files/")
+                      b=get(base+url,500_000)
+                      assert len(b)==f["size"] and zipfile.is_zipfile(io.BytesIO(b))
+                      with zipfile.ZipFile(io.BytesIO(b)) as z:assert "xl/workbook.xml" in z.namelist()
+                      (root/f["path"]).write_bytes(b)
+                      row.update(status="GO",sha256=hashlib.sha256(b).hexdigest())
+                  except Exception as e:row.update(status="STOP",error=str(e))
+              result["status"]="GO" if all(x["status"]=="GO" for x in result["files"]) else "SOURCE_INCOMPLETE"
+          except Exception as e:result["error"]=str(e)
+          (root/"receipt.json").write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cao-cache-duration-source
+          path: build/
+          if-no-files-found: error
