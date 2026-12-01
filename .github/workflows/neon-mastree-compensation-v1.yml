@@ -1,0 +1,26 @@
+name: MASTREE compensation opportunity V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-mastree-compensation-v1.yml','analysis/neon_mastree_compensation_v1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mast-synchrony-source-v1
+          run-id: 46680628171
+          github-token: ${{ github.token }}
+          path: input
+      - run: python analysis/neon_mastree_compensation_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mastree-compensation-v1
+          path: build/
+          if-no-files-found: error
