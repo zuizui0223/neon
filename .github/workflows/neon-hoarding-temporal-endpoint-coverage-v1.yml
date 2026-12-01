@@ -1,0 +1,40 @@
+name: Hoarding temporal endpoint coverage V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-hoarding-temporal-endpoint-coverage-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-table-audit
+          run-id: 46273831490
+          github-token: ${{ github.token }}
+          path: source
+      - shell: bash
+        run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,json,pathlib,collections,re
+          p=pathlib.Path('source/table_1.csv')
+          rows=list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')))
+          assert len(rows)==183
+          names=['Dipodomys ordii','Apodemus speciosus','Acomys subspinosus','Leopoldamys edwardsi','Niviventer confucianus','Niviventer fulvescens','Maxomys surifer','Tamias striatus','Tamias amoenus','Dasyprocta punctata','Myoprocta acouchy','Sciurus carolinensis']
+          match=[]
+          for name in names:
+              hits=[r for r in rows if r['Scientific name'].strip()==name]
+              match.append({'species':name,'matches':len(hits),'source_records':[{'label':r['Hoarding behavior'],'reference_behavior':r['Reference behavior']} for r in hits]})
+          result={'scope':'Original 183 species classification only; no duration inferred from S/L/SL, references are candidate evidence not verified temporal endpoint observations','original_fields':list(rows[0]),'n_rows':len(rows),'strategy_labels':dict(collections.Counter(r['Hoarding behavior'] for r in rows)),'target_matches':match,'coverage_decision':'White and Tamura provide separate seasonal cohort contrasts, not paired within-individual measurements of duration. Amazon duration estimates are community-level; cannot assign to one named species. No standardized species-level cache residence duration is in original trait table; no 183-species duration regression.'}
+          pathlib.Path('build/receipt.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hoarding-temporal-endpoint-coverage-v1
+          path: build/receipt.json
+          if-no-files-found: error
