@@ -1,0 +1,420 @@
+{
+  "scope": "Exploratory conditional reproductive opportunity; MASTREE+ does not measure rodent use or resource biomass. Equal ranks ignore quantities, substitutability and seed phenology within year. Same source, exact site and coordinates, stand/patch, flag A, named genera only. No inference about all plant communities. Circular-shift expectation is exact marginal reference, not inferential null test. Equal study and site summaries; bootstrap descriptive only.",
+  "source_sha256": "218790c1cbc2bfad684b56a96be0228d17037c257842582f8a6a7e62f86c1ea9",
+  "n_source_rows": 81452,
+  "results": [
+    {
+      "mode": "seed_cont",
+      "min_common_years": 15,
+      "tail_fraction": 0.25,
+      "input_eligible_rows": 7616,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 202,
+      "summary": {
+        "n_pairs": 83,
+        "n_sites": 26,
+        "n_studies": 8,
+        "n_countries": 3,
+        "n_species": 22,
+        "total_pair_years": 2065,
+        "pair_mean": {
+          "compensatory": 0.18116561324650213,
+          "joint_low": 0.4008378137313607,
+          "joint_high": 0.362922941346781,
+          "excess_compensation": -0.06883438675349787,
+          "excess_joint_low": 0.15083781373136068
+        },
+        "site_mean": {
+          "compensatory": 0.16378609750391615,
+          "joint_low": 0.45463543578564797,
+          "joint_high": 0.3612716305960641,
+          "excess_compensation": -0.08621390249608385,
+          "excess_joint_low": 0.204635435785648
+        },
+        "study_mean": {
+          "compensatory": 0.12857355760305214,
+          "joint_low": 0.4958871439936477,
+          "joint_high": 0.37921654829745577,
+          "excess_compensation": -0.12142644239694785,
+          "excess_joint_low": 0.24588714399364772
+        },
+        "studies_positive_compensation": 0,
+        "studies_positive_joint_low": 8,
+        "site_excess_compensation_quantiles": [
+          -0.25,
+          -0.09729689366786141,
+          0.125
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "United States of America (the)": 79,
+          "France": 3,
+          "Canada": 1
+        },
+        "study_pair_counts": {
+          "D00009": 9,
+          "D06205": 3,
+          "M00058": 1,
+          "M01003": 1,
+          "P05001": 18,
+          "P05039": 1,
+          "P05092": 47,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.17886478511754864,
+          -0.06295870046146397
+        ]
+      }
+    },
+    {
+      "mode": "seed_all",
+      "min_common_years": 15,
+      "tail_fraction": 0.25,
+      "input_eligible_rows": 8134,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 208,
+      "summary": {
+        "n_pairs": 83,
+        "n_sites": 26,
+        "n_studies": 8,
+        "n_countries": 3,
+        "n_species": 22,
+        "total_pair_years": 2065,
+        "pair_mean": {
+          "compensatory": 0.18116561324650213,
+          "joint_low": 0.4008378137313607,
+          "joint_high": 0.362922941346781,
+          "excess_compensation": -0.06883438675349787,
+          "excess_joint_low": 0.15083781373136068
+        },
+        "site_mean": {
+          "compensatory": 0.16378609750391615,
+          "joint_low": 0.45463543578564797,
+          "joint_high": 0.3612716305960641,
+          "excess_compensation": -0.08621390249608385,
+          "excess_joint_low": 0.204635435785648
+        },
+        "study_mean": {
+          "compensatory": 0.12857355760305214,
+          "joint_low": 0.4958871439936477,
+          "joint_high": 0.37921654829745577,
+          "excess_compensation": -0.12142644239694785,
+          "excess_joint_low": 0.24588714399364772
+        },
+        "studies_positive_compensation": 0,
+        "studies_positive_joint_low": 8,
+        "site_excess_compensation_quantiles": [
+          -0.25,
+          -0.09729689366786141,
+          0.125
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "United States of America (the)": 79,
+          "France": 3,
+          "Canada": 1
+        },
+        "study_pair_counts": {
+          "D00009": 9,
+          "D06205": 3,
+          "M00058": 1,
+          "M01003": 1,
+          "P05001": 18,
+          "P05039": 1,
+          "P05092": 47,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.17886478511754864,
+          -0.06295870046146397
+        ]
+      }
+    },
+    {
+      "mode": "repro_all",
+      "min_common_years": 15,
+      "tail_fraction": 0.25,
+      "input_eligible_rows": 13591,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 327,
+      "summary": {
+        "n_pairs": 83,
+        "n_sites": 26,
+        "n_studies": 8,
+        "n_countries": 3,
+        "n_species": 22,
+        "total_pair_years": 2065,
+        "pair_mean": {
+          "compensatory": 0.18116561324650213,
+          "joint_low": 0.4008378137313607,
+          "joint_high": 0.362922941346781,
+          "excess_compensation": -0.06883438675349787,
+          "excess_joint_low": 0.15083781373136068
+        },
+        "site_mean": {
+          "compensatory": 0.16378609750391615,
+          "joint_low": 0.45463543578564797,
+          "joint_high": 0.3612716305960641,
+          "excess_compensation": -0.08621390249608385,
+          "excess_joint_low": 0.204635435785648
+        },
+        "study_mean": {
+          "compensatory": 0.12857355760305214,
+          "joint_low": 0.4958871439936477,
+          "joint_high": 0.37921654829745577,
+          "excess_compensation": -0.12142644239694785,
+          "excess_joint_low": 0.24588714399364772
+        },
+        "studies_positive_compensation": 0,
+        "studies_positive_joint_low": 8,
+        "site_excess_compensation_quantiles": [
+          -0.25,
+          -0.09729689366786141,
+          0.125
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "United States of America (the)": 79,
+          "France": 3,
+          "Canada": 1
+        },
+        "study_pair_counts": {
+          "D00009": 9,
+          "D06205": 3,
+          "M00058": 1,
+          "M01003": 1,
+          "P05001": 18,
+          "P05039": 1,
+          "P05092": 47,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.17886478511754864,
+          -0.06295870046146397
+        ]
+      }
+    },
+    {
+      "mode": "seed_cont",
+      "min_common_years": 10,
+      "tail_fraction": 0.25,
+      "input_eligible_rows": 7616,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 308,
+      "summary": {
+        "n_pairs": 100,
+        "n_sites": 32,
+        "n_studies": 12,
+        "n_countries": 6,
+        "n_species": 29,
+        "total_pair_years": 2290,
+        "pair_mean": {
+          "compensatory": 0.17901596326810104,
+          "joint_low": 0.380493157069801,
+          "joint_high": 0.3787590083507953,
+          "excess_compensation": -0.07098403673189896,
+          "excess_joint_low": 0.13049315706980102
+        },
+        "site_mean": {
+          "compensatory": 0.15742071098831364,
+          "joint_low": 0.42192947966090205,
+          "joint_high": 0.3961717071853094,
+          "excess_compensation": -0.09257928901168636,
+          "excess_joint_low": 0.17192947966090208
+        },
+        "study_mean": {
+          "compensatory": 0.12423214618930922,
+          "joint_low": 0.42318105421039004,
+          "joint_high": 0.44367641681368847,
+          "excess_compensation": -0.12576785381069078,
+          "excess_joint_low": 0.17318105421039
+        },
+        "studies_positive_compensation": 1,
+        "studies_positive_joint_low": 10,
+        "site_excess_compensation_quantiles": [
+          -0.25,
+          -0.10571835571835572,
+          0.125
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "Slovakia": 1,
+          "United States of America (the)": 79,
+          "Austria": 6,
+          "France": 4,
+          "Canada": 1,
+          "Japan": 9
+        },
+        "study_pair_counts": {
+          "A00208": 1,
+          "D00009": 9,
+          "D00035": 6,
+          "D06205": 4,
+          "M00058": 1,
+          "M01003": 1,
+          "M10112": 3,
+          "M10118": 6,
+          "P05001": 18,
+          "P05039": 1,
+          "P05092": 47,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.17266365218314142,
+          -0.07571142234155416
+        ]
+      }
+    },
+    {
+      "mode": "seed_cont",
+      "min_common_years": 20,
+      "tail_fraction": 0.25,
+      "input_eligible_rows": 7616,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 156,
+      "summary": {
+        "n_pairs": 72,
+        "n_sites": 22,
+        "n_studies": 6,
+        "n_countries": 2,
+        "n_species": 18,
+        "total_pair_years": 1872,
+        "pair_mean": {
+          "compensatory": 0.17309198739502962,
+          "joint_low": 0.4099326746498702,
+          "joint_high": 0.38751697990049244,
+          "excess_compensation": -0.07690801260497039,
+          "excess_joint_low": 0.1599326746498702
+        },
+        "site_mean": {
+          "compensatory": 0.14384177624393513,
+          "joint_low": 0.47643844237912375,
+          "joint_high": 0.40920441836864124,
+          "excess_compensation": -0.10615822375606487,
+          "excess_joint_low": 0.22643844237912378
+        },
+        "study_mean": {
+          "compensatory": 0.12080178682671336,
+          "joint_low": 0.4958315749968127,
+          "joint_high": 0.4550038257854635,
+          "excess_compensation": -0.12919821317328664,
+          "excess_joint_low": 0.24583157499681269
+        },
+        "studies_positive_compensation": 0,
+        "studies_positive_joint_low": 6,
+        "site_excess_compensation_quantiles": [
+          -0.22916666666666666,
+          -0.11894586894586895,
+          0.10648148148148145
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "United States of America (the)": 71,
+          "Canada": 1
+        },
+        "study_pair_counts": {
+          "D00009": 9,
+          "M00058": 1,
+          "M01003": 1,
+          "P05001": 13,
+          "P05092": 45,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.17295258007623598,
+          -0.08636977219626323
+        ]
+      }
+    },
+    {
+      "mode": "seed_cont",
+      "min_common_years": 15,
+      "tail_fraction": 0.3333333333333333,
+      "input_eligible_rows": 7616,
+      "invalid_rows": 0,
+      "conflicting_series_excluded": 0,
+      "n_series_chosen": 202,
+      "summary": {
+        "n_pairs": 83,
+        "n_sites": 26,
+        "n_studies": 8,
+        "n_countries": 3,
+        "n_species": 22,
+        "total_pair_years": 2065,
+        "pair_mean": {
+          "compensatory": 0.2410274886066729,
+          "joint_low": 0.4679315335950604,
+          "joint_high": 0.4314165597686405,
+          "excess_compensation": -0.09230584472666044,
+          "excess_joint_low": 0.13459820026172709
+        },
+        "site_mean": {
+          "compensatory": 0.21734902377256077,
+          "joint_low": 0.51580373975551,
+          "joint_high": 0.43883316413238815,
+          "excess_compensation": -0.11598430956077256,
+          "excess_joint_low": 0.18247040642217663
+        },
+        "study_mean": {
+          "compensatory": 0.1807300508702255,
+          "joint_low": 0.5387516809184524,
+          "joint_high": 0.47472107532743235,
+          "excess_compensation": -0.1526032824631078,
+          "excess_joint_low": 0.2054183475851191
+        },
+        "studies_positive_compensation": 0,
+        "studies_positive_joint_low": 8,
+        "site_excess_compensation_quantiles": [
+          -0.275,
+          -0.12557870370370372,
+          0.07291666666666669
+        ],
+        "pair_overlap_year_median": 22,
+        "countries": {
+          "United States of America (the)": 79,
+          "France": 3,
+          "Canada": 1
+        },
+        "study_pair_counts": {
+          "D00009": 9,
+          "D06205": 3,
+          "M00058": 1,
+          "M01003": 1,
+          "P05001": 18,
+          "P05039": 1,
+          "P05092": 47,
+          "P05093": 3
+        },
+        "descriptive_study_bootstrap_95": [
+          -0.20172088206627684,
+          -0.10232759060298612
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "source_commit": "c758085c67c543e9202f57644369d40e2866edda",
+    "source_git_blob": "5aab1a43f8dbd13ae01e3e5f15a0e65b1b12dbe5",
+    "source_run": 46680628171,
+    "source_read_initial_status": "UTF-8 decode error after byte verification; raw bytes retained",
+    "schema_audit_run": 46680806900,
+    "analysis_commit": "0b5dae639eeeeb99e7cc3772df1738fc20e60419",
+    "run": 46681225229,
+    "job": 142762814187,
+    "artifacts": [
+      {
+        "id": 15504149927,
+        "name": "mastree-compensation-v1",
+        "digest": "sha256:c5438359b4a6b75b7ca7a8647a3ce738d3896c8bbe73c6b598513ab4302c235e"
+      }
+    ],
+    "receipt_origin": "parsed job stdout; provider ZIP digest not independently downloaded"
+  },
+  "limitations": "Study_ID is a source grouping, not guaranteed independent projects. 79/83 primary pairs USA. Equal-rank opportunity and conditional tail overlap do not measure energy, consumer access, phenological overlap within a year, or buffering from food stores. Circular shifts including zero give exact 25% marginal reference; no randomization p-value. Seed_all and repro_all repeat same eligible paired sample, not independent replication. A selected longest series per species may exclude otherwise eligible pair overlaps; fixed source-only selection. Cross-species synchrony is established prior art: LaMontagne et al. 2024 doi:10.1111/ele.14498; mixed-seed effects Lichti et al. 2014 doi:10.1890/13-1657.1. Figshare 3306858 files acquired; supplemental model estimates and R code, no individual fate table."
+}
