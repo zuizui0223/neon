@@ -1,0 +1,73 @@
+name: Torpor repertoire hoarder coverage V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-torpor-repertoire-hoarder-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: torpor-repertoire-source-v1
+          run-id: 46832855533
+          github-token: ${{ github.token }}
+          path: repertoire
+      - uses: actions/download-artifact@v4
+        with:
+          name: scarcity-strategy-source-v1
+          run-id: 46786000914
+          github-token: ${{ github.token }}
+          path: hoarders
+      - run: python -m pip install openpyxl
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,json,pathlib,hashlib,collections as C,openpyxl
+          p=next(pathlib.Path("repertoire").glob("41099102_*"))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="0eecb773a65763d20ba705cffdf9382fbe179c6b403809cebbb457af25f3dcc7"
+          w=openpyxl.load_workbook(p,read_only=True,data_only=True)
+          s=w.worksheets[0];s.reset_dimensions();r=list(s.values)
+          h=r[0];assert len(h)==len(set(h))==15 and len(r)==276
+          allrows=[dict(zip(h,x)) for x in r[1:]]
+          notes=list(w["Notes"].values);w.close()
+          h=list(csv.DictReader(open("hoarders/traits.csv",encoding="utf8")))
+          assert len(h)==166 and len({r["source_name"] for r in h})==166
+          def norm(x):return " ".join(str(x or "").replace("_"," ").split()).casefold()
+          rod=[x for x in allrows if x["Order"]=="Rodentia"]
+          idx=C.defaultdict(set)
+          for i,x in enumerate(rod):
+              for k in ["Species","Alternate SciName"]:
+                  z=norm(x[k])
+                  if z not in ("","na","dd"):idx[z].add(i)
+          keep=[];ambiguous=[];unmatched=[]
+          for x in h:
+              names={norm(x[k]) for k in ["source_name","iucn2020_binomial","phylacine_binomial"]}
+              ids=set().union(*(idx.get(k,set()) for k in names if k not in ("","na","dd")))
+              if len(ids)==0:unmatched.append(x["source_name"]);continue
+              if len(ids)>1:ambiguous.append({"source_name":x["source_name"],"candidates":[rod[i]["Species"] for i in sorted(ids)]});continue
+              i=next(iter(ids));y=rod[i]
+              keep.append({"source_name":x["source_name"],"strategy":x["strategy"],"family":x["family"],"COMBINE_torpor":x["hibernation_torpor"],"COMBINE_bodymass":x["adult_mass_g"],"COMBINE_diet_breadth":x["det_diet_breadth_n"],"repertoire_row":i,**y})
+          # No taxonomic graft, no treating nonmatches as no torpor. Reject many-to-one.
+          counts=C.Counter(x["repertoire_row"] for x in keep)
+          shared=[x["source_name"] for x in keep if counts[x["repertoire_row"]]!=1]
+          keep=[x for x in keep if counts[x["repertoire_row"]]==1]
+          assert len(keep)+len(unmatched)+len(ambiguous)+len(shared)==166
+          fields=["DailyTorpor","ShortTorpor","ProlongedTorpor","Hibernation","MaxTorporLength","TorporPredictability","Seasonality","HibernationPredictability"]
+          inv=lambda rs:{k:dict(C.Counter(str(x[k]) for x in rs)) for k in fields}
+          table={g:{"n":sum(x["strategy"]==g for x in keep),"COMBINE":dict(C.Counter(x["COMBINE_torpor"] for x in keep if x["strategy"]==g)),"traits":inv([x for x in keep if x["strategy"]==g])} for g in ["S","L","SL"]}
+          # HibernationPredictability explicitly includes seasonal food storing,
+          # so never test its association with hoarding (circular definition).
+          d={"scope":"Coverage audit only. Nowack catalog selected for known torpor, absence from catalog is not evidence of absence. Do not merge COMBINE 0 and Nowack records without definition/source review. No torpor trait inference by unmatched names, no association with HibernationPredictability (definition includes seasonal storage).","source":"10.6084/m9.figshare.23310731.v1","n_mammals":len(allrows),"n_rodents":len(rod),"n_hoarder_join":len(h),"n_unique_match":len(keep),"unmatched_n":len(unmatched),"ambiguous":ambiguous,"many_to_one_excluded":shared,"notes":notes,"rodent_catalog_inventory":inv(rod),"matched_by_strategy":table,"matches":keep}
+          pathlib.Path("build/receipt.json").write_text(json.dumps(d,indent=2,default=str))
+          print("RECEIPT "+json.dumps(d,default=str))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: torpor-repertoire-hoarder-v1
+          path: build/
+          if-no-files-found: error
