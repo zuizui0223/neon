@@ -1,0 +1,268 @@
+{
+  "scope": "Exploratory conditional comparison among documented seed-hoarding rodents only; no inference of flexibility, seasonal behavior, or non-hoarders. No climate or environment covariates. Complete reported COMBINE v4 traits, exact original unique source name matches; no imputation or grafting.",
+  "source": {
+    "hoarding": "Zhang et al. 2022, 10.1111/ele.13992",
+    "traits": "Soria et al. 2021, 10.1002/ecy.3344; Figshare 10.6084/m9.figshare.13028255.v4, reported table SHA256 14ace2dff03b71c20dc923a9eb293aaadc29934e21c6f11fa30d1b70e5abab92",
+    "trees": "PHYLACINE 1.2 via megatrees release asset 422772195, SHA256 2b233eefc3054f8489feedccb8ec1cbd982fb32336909fc13000031250b46efe",
+    "tree_indices": [
+      1,
+      6,
+      11,
+      16,
+      21,
+      26,
+      31,
+      36,
+      41,
+      46,
+      51,
+      56,
+      61,
+      66,
+      71,
+      76,
+      81,
+      86,
+      91,
+      96
+    ]
+  },
+  "roster": {
+    "original": 183,
+    "unique_exact": 166,
+    "complete": 140,
+    "tree_matched": 140,
+    "torpor_present": 21,
+    "torpor_absent": 119,
+    "families": 15,
+    "genera": 73,
+    "informative_families": 5,
+    "informative_genera": 4,
+    "reported_breadth_exactly_reconstructed": 140
+  },
+  "results": [
+    {
+      "response": "breadth",
+      "model": "fixed0",
+      "n": 140,
+      "beta_median": -0.06722806,
+      "beta_range": [
+        -0.06722806,
+        -0.06722806
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 0,
+      "median_lower_upper": [
+        -0.5351354,
+        0.4006793
+      ]
+    },
+    {
+      "response": "breadth",
+      "model": "fixed.5",
+      "n": 140,
+      "beta_median": -0.1447577,
+      "beta_range": [
+        -0.1818775,
+        -0.09367527
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 0.5,
+      "median_lower_upper": [
+        -0.5315941,
+        0.2451382
+      ]
+    },
+    {
+      "response": "breadth",
+      "model": "fixed1",
+      "n": 140,
+      "beta_median": -0.05670807,
+      "beta_range": [
+        -0.0870502,
+        0.008836123
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 1,
+      "median_lower_upper": [
+        -0.2813959,
+        0.1932382
+      ]
+    },
+    {
+      "response": "breadth",
+      "model": "profile",
+      "n": 140,
+      "beta_median": -0.05670807,
+      "beta_range": [
+        -0.0870502,
+        0.008836123
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 1,
+      "median_lower_upper": [
+        -0.2813959,
+        0.1932382
+      ]
+    },
+    {
+      "response": "log_effective_diet",
+      "model": "fixed0",
+      "n": 140,
+      "beta_median": 0.1353563,
+      "beta_range": [
+        0.1353563,
+        0.1353563
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 0,
+      "median_lower_upper": [
+        -0.07212232,
+        0.3428349
+      ]
+    },
+    {
+      "response": "log_effective_diet",
+      "model": "fixed.5",
+      "n": 140,
+      "beta_median": 0.05796677,
+      "beta_range": [
+        0.04317627,
+        0.08100048
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 0.5,
+      "median_lower_upper": [
+        -0.1350452,
+        0.2524993
+      ]
+    },
+    {
+      "response": "log_effective_diet",
+      "model": "fixed1",
+      "n": 140,
+      "beta_median": 0.06380732,
+      "beta_range": [
+        0.01055398,
+        0.2346169
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 3,
+      "lambda_median": 1,
+      "median_lower_upper": [
+        -0.06442022,
+        0.1924697
+      ]
+    },
+    {
+      "response": "log_effective_diet",
+      "model": "profile",
+      "n": 140,
+      "beta_median": 0.06380732,
+      "beta_range": [
+        0.01055398,
+        0.2142349
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 3,
+      "lambda_median": 1,
+      "median_lower_upper": [
+        -0.06442022,
+        0.2020016
+      ]
+    },
+    {
+      "response": "seed_percent",
+      "model": "fixed0",
+      "n": 140,
+      "beta_median": 13.28238,
+      "beta_range": [
+        13.28238,
+        13.28238
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 20,
+      "lambda_median": 0,
+      "median_lower_upper": [
+        1.76159,
+        24.80317
+      ]
+    },
+    {
+      "response": "seed_percent",
+      "model": "fixed.5",
+      "n": 140,
+      "beta_median": 9.672084,
+      "beta_range": [
+        8.736169,
+        10.40452
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 1,
+      "lambda_median": 0.5,
+      "median_lower_upper": [
+        -1.125317,
+        20.46949
+      ]
+    },
+    {
+      "response": "seed_percent",
+      "model": "fixed1",
+      "n": 140,
+      "beta_median": -3.076395,
+      "beta_range": [
+        -30.83261,
+        20.8142
+      ],
+      "conditional_intervals_negative": 4,
+      "conditional_intervals_positive": 1,
+      "lambda_median": 1,
+      "median_lower_upper": [
+        -10.599,
+        5.608671
+      ]
+    },
+    {
+      "response": "seed_percent",
+      "model": "profile",
+      "n": 140,
+      "beta_median": -1.014067,
+      "beta_range": [
+        -7.045544,
+        6.265617
+      ],
+      "conditional_intervals_negative": 0,
+      "conditional_intervals_positive": 0,
+      "lambda_median": 0.9982061,
+      "median_lower_upper": [
+        -9.391433,
+        7.105786
+      ]
+    }
+  ],
+  "stdout": "BREADTH_AUDIT 140 140 sumrange 100 100 \nCOMPLETE 140 torpor 119 21 \nhibernation_torpor strategy  n  breadth     seed     mass effective_diet\n1                  0        L 50 2.100000 25.40000 2.019059       2.166886\n2                  1        L 14 2.142857 42.85714 1.951589       2.646643\n3                  0        S 45 2.755556 28.22222 2.280303       2.909828\n4                  1        S  6 2.333333 50.00000 1.294367       2.560192\n5                  0       SL 24 2.791667 40.83333 1.713868       2.980664\n6                  1       SL  1 3.000000 40.00000 2.356599       2.871746\n\n0  1\nBathyergidae   2  0\nCastoridae     2  0\nCaviidae       1  0\nCricetidae    25  6\nDasyproctidae  6  0\nDipodidae      1  1\nGeomyidae      3  0\nGliridae       0  3\nHeteromyidae  19  5\nHystricidae    1  0\nMuridae       32  0\nNesomyidae     3  1\nOctodontidae   1  0\nSciuridae     20  5\nSpalacidae     3  0\n\n0  1\nL  50 14\nS  45  6\nSL 24  1\nTREE_MATCH 140 excluded  \nSUMMARY breadth fixed0 n 140 beta_median -0.06722806 range -0.06722806 -0.06722806 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 0 median_lower_upper -0.5351354 0.4006793 \nSUMMARY breadth fixed.5 n 140 beta_median -0.1447577 range -0.1818775 -0.09367527 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 0.5 median_lower_upper -0.5315941 0.2451382 \nSUMMARY breadth fixed1 n 140 beta_median -0.05670807 range -0.0870502 0.008836123 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 1 median_lower_upper -0.2813959 0.1932382 \nSUMMARY breadth profile n 140 beta_median -0.05670807 range -0.0870502 0.008836123 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 1 median_lower_upper -0.2813959 0.1932382 \nSUMMARY log_effective_diet fixed0 n 140 beta_median 0.1353563 range 0.1353563 0.1353563 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 0 median_lower_upper -0.07212232 0.3428349 \nSUMMARY log_effective_diet fixed.5 n 140 beta_median 0.05796677 range 0.04317627 0.08100048 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 0.5 median_lower_upper -0.1350452 0.2524993 \nSUMMARY log_effective_diet fixed1 n 140 beta_median 0.06380732 range 0.01055398 0.2346169 CI_excludes_zero_negative 0 CI_excludes_zero_positive 3 lambda_median 1 median_lower_upper -0.06442022 0.1924697 \nSUMMARY log_effective_diet profile n 140 beta_median 0.06380732 range 0.01055398 0.2142349 CI_excludes_zero_negative 0 CI_excludes_zero_positive 3 lambda_median 1 median_lower_upper -0.06442022 0.2020016 \nSUMMARY seed_percent fixed0 n 140 beta_median 13.28238 range 13.28238 13.28238 CI_excludes_zero_negative 0 CI_excludes_zero_positive 20 lambda_median 0 median_lower_upper 1.76159 24.80317 \nSUMMARY seed_percent fixed.5 n 140 beta_median 9.672084 range 8.736169 10.40452 CI_excludes_zero_negative 0 CI_excludes_zero_positive 1 lambda_median 0.5 median_lower_upper -1.125317 20.46949 \nSUMMARY seed_percent fixed1 n 140 beta_median -3.076395 range -30.83261 20.8142 CI_excludes_zero_negative 4 CI_excludes_zero_positive 1 lambda_median 1 median_lower_upper -10.599 5.608671 \nSUMMARY seed_percent profile n 140 beta_median -1.014067 range -7.045544 6.265617 CI_excludes_zero_negative 0 CI_excludes_zero_positive 0 lambda_median 0.9982061 median_lower_upper -9.391433 7.105786 \nresponse  group   n  df     estimate       lower       upper\n1            breadth family 140 121 -0.230896285 -0.70672854  0.24493597\n2            breadth  genus 140  63 -0.004758472 -0.09194180  0.08242486\n3 log_effective_diet family 140 121 -0.013435115 -0.21299285  0.18612262\n4 log_effective_diet  genus 140  63 -0.002906781 -0.05616396  0.05035040\n5       seed_percent family 140 121  9.262301247 -1.99841413 20.52301662\n6       seed_percent  genus 140  63 -0.142754153 -2.75825407  2.47274576\ninformative_groups\n1                  5\n2                  4\n3                  5\n4                  4\n5                  5\n6                  4\ntorpor det_diet_breadth_n effective_diet det_seed\n1      0           2.487395       2.611954 29.57983\n2      1           2.238095       2.632662 44.76190\nROSTER 140 known_torpor 21 families 15 genera 73 ",
+  "interpretation": "No primary torpor association with breadth in any fixed/profile lambda/tree analysis. Seed percentage positive in naive OLS adjusted for mass and strategy, not consistent after accounting for phylogeny. Profile lambda estimates at or near 1. The coarse diet breadth count is not behavioral plasticity; entropy-derived effective categories have a distinct pattern and no consistent exclusion of zero. Ordinary conditional 95% t intervals, not joint CIs or evidence of equivalence. Torpor and hibernation collapsed into one trait; no actual torpor depth/duration, stock size, climate, or within-individual adjustment. Source group differences and limited within-genus contrast restrict inference. Model treats bounded count as linear approximation. 20 posterior trees are sensitivity, not independent tests.",
+  "provenance": {
+    "source_gate_failed": 46785913139,
+    "source_gate_success": 46786000914,
+    "source_correction_commit": "a9d53650572b22c7c076e9843bbb9a765e7b0506",
+    "analysis_commit": "2363e2fa91b83ecd916acaeedeb71a976f5ed9b6",
+    "workflow_commit": "91719075f97eee23c0ba6a0564500963cc08426b",
+    "run": 46786213617,
+    "job": 143136724639,
+    "artifacts": [
+      {
+        "id": 15558268303,
+        "name": "scarcity-strategy-pgls-v1",
+        "digest": "sha256:2b7bff32aec23d383218d0ed7fa6834fa4d7dd90bcbdfa72b8d490678e81e1da"
+      }
+    ],
+    "receipt_origin": "parsed completed job stdout; provider-reported ZIP digest; detailed fit CSV in workflow artifact, not independently downloaded"
+  }
+}
