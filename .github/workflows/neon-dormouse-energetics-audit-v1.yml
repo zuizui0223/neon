@@ -1,0 +1,61 @@
+name: Dormouse energetics endpoint and DLW audit V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-dormouse-energetics-audit-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dormouse-huddling-source-v1
+          run-id: 46813107095
+          github-token: ${{ github.token }}
+          path: input
+      - run: python -m pip install openpyxl
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,collections as C,pathlib,hashlib,json,statistics as st,math,openpyxl
+          p=next(pathlib.Path("input").glob("62220371_*"))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="168f8b5267abaf4de1e2625c3396d9e49cbeff17ed7af21786c6451b2a17aa5d"
+          raw=list(csv.DictReader(p.open(encoding="utf-8-sig",newline="")))
+          assert len(raw)==1246 and len({(r["year"],r["Animal ID"],r["Time"]) for r in raw})==1246
+          fs=["body_mass","tot-FI_kJ","TEE","FM","FFM","rH2O","minTMR","maxEMR","meanTMR","meanEMR","totMR","tot.tolen","tot.arlen","Respiro"]
+          present=lambda v:v not in ("","NA","NaN","N/A",None)
+          def summary(v):
+              a=[float(x) for x in v if present(x)]
+              return {"n":len(a),"min":min(a),"max":max(a),"mean":st.mean(a)} if a else {"n":0}
+          cells=C.defaultdict(list)
+          for r in raw:cells[r["year"],r["Time"],r["Sex"],r["Group"],r["Treatment"]].append(r)
+          sums=[]
+          for k,v in sorted(cells.items()):
+              sums.append({"key":k,"n":len(v),"cages":len({r["Interaction"] for r in v}),"data":{f:summary([r[f] for r in v]) for f in fs}})
+          p=next(pathlib.Path("input").glob("62220368_*"))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="9c8b8aa62d31a82a3bfe9832d2137513c1d9bf582f095a74acf25dc17ee118d8"
+          book=openpyxl.load_workbook(p,read_only=True,data_only=True)
+          sh=book["Final Results"];sh.reset_dimensions()
+          rows=list(sh.values)
+          wb={"headers":[list(r) for r in rows[:12]],"middle":[list(r) for r in rows[55:65]],"last":[list(r) for r in rows[-5:]],"sheet_names":book.sheetnames}
+          book.close()
+          # Print full individual endpoint values only at the pre/post DLW time labels,
+          # and distinct cage-level respiratory rows for later source reconciliation.
+          endpoints=[{k:r[k] for k in ["year","Animal ID","Sex","Group","Treatment","Interaction","Time",*fs]} for r in raw if present(r["TEE"]) or present(r["FM"])]
+          respiro=[{k:r[k] for k in ["year","Animal ID","Sex","Group","Treatment","Interaction","Time",*fs]} for r in raw if present(r["minTMR"])]
+          rep={"n_rows":len(raw),"endpoint_by_cell":sums,"workbook":wb,"DLW_endpoints":endpoints,"respiro_endpoints":respiro}
+          pathlib.Path("build/receipt.json").write_text(json.dumps(rep,indent=2,default=str))
+          print("WORKBOOK "+json.dumps(wb,default=str))
+          print("COVERAGE "+json.dumps([r for r in sums if r["data"]["TEE"]["n"] or r["data"]["FM"]["n"] or r["data"]["minTMR"]["n"]]))
+          print("DLW_COUNTS "+json.dumps(dict(C.Counter(str((r["year"],r["Time"])) for r in endpoints))))
+          print("RESPIRO_COUNTS "+json.dumps(dict(C.Counter(str((r["year"],r["Time"],r["Group"],r["Treatment"])) for r in respiro))))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dormouse-energetics-audit-v1
+          path: build/
+          if-no-files-found: error
