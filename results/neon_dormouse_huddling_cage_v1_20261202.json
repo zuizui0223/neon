@@ -1,0 +1,1224 @@
+{
+  "scope": "Descriptive cage-level contrast of within-2018 factorial food and housing intervention. Positive difference-in-differences means fasting effect smaller in huddled cages. No inferential CI, no 2019 replication. Missing-data bounds only; nest-temperature-derived torpor hours do not equal individual core-temperature or metabolic energy. Equal cage and sex weights. All 56 roster animals included in interval bounds. Source animal count 83 vs paper 80 unresolved in 2019; 2018 roster matches reported 56. Original primary time window common weeks 6-8 selected without outcome values.",
+  "source": "10.6084/m9.figshare.31429901.v1",
+  "sha256": "168f8b5267abaf4de1e2625c3396d9e49cbeff17ed7af21786c6451b2a17aa5d",
+  "n_source_rows": 1246,
+  "n_animal_years": 83,
+  "n_2018_animals": 56,
+  "n_cages": 32,
+  "n_huddle_cages": 8,
+  "n_single_cages": 24,
+  "n_2019_animals": 27,
+  "n_paper_2019": 24,
+  "results": [
+    {
+      "window": "late_common_6_8",
+      "weeks": {
+        "F": [
+          6,
+          7,
+          8
+        ],
+        "M": [
+          6,
+          7,
+          8
+        ]
+      },
+      "n_complete_cages": 32,
+      "n_missing": 0,
+      "all_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 1.2888888888749999,
+            "low": 1.288888888875,
+            "high": 1.288888888875
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.9194444445,
+            "low": 0.9194444445,
+            "high": 0.9194444445
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 10.755555554166666,
+            "low": 10.755555554166666,
+            "high": 10.755555554166666
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 8.525000000458334,
+            "low": 8.525000000458334,
+            "high": 8.525000000458334
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 13.962962963777779,
+            "low": 13.962962963777777,
+            "high": 13.962962963777777
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 2.7962962963333333,
+            "low": 2.7962962963333333,
+            "high": 2.7962962963333333
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 21.748148149333336,
+            "low": 21.748148149333336,
+            "high": 21.748148149333336
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 30.518518518166665,
+            "low": 30.51851851816667,
+            "high": 30.51851851816667
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 7.785185185555557,
+              "missing_bounds": [
+                7.785185185555559,
+                7.785185185555559
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 9.466666665291665,
+              "missing_bounds": [
+                9.466666665291665,
+                9.466666665291665
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": -1.6814814797361088,
+              "missing_bounds": [
+                -1.6814814797361068,
+                -1.6814814797361068
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 27.72222222183333,
+              "missing_bounds": [
+                27.722222221833334,
+                27.722222221833334
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 7.605555555958334,
+              "missing_bounds": [
+                7.605555555958334,
+                7.605555555958334
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 20.116666665874998,
+              "missing_bounds": [
+                20.116666665875,
+                20.116666665875
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 17.753703703694445,
+            "missing_bounds": [
+              17.75370370369445,
+              17.75370370369445
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 8.536111110625,
+            "missing_bounds": [
+              8.536111110625,
+              8.536111110625
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 9.217592593069444,
+            "missing_bounds": [
+              9.217592593069448,
+              9.217592593069448
+            ]
+          }
+        }
+      },
+      "complete_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 1.2888888888749999,
+            "low": 1.288888888875,
+            "high": 1.288888888875
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.9194444445,
+            "low": 0.9194444445,
+            "high": 0.9194444445
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 10.755555554166666,
+            "low": 10.755555554166666,
+            "high": 10.755555554166666
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 8.525000000458334,
+            "low": 8.525000000458334,
+            "high": 8.525000000458334
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 13.962962963777779,
+            "low": 13.962962963777777,
+            "high": 13.962962963777777
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 2.7962962963333333,
+            "low": 2.7962962963333333,
+            "high": 2.7962962963333333
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 21.748148149333336,
+            "low": 21.748148149333336,
+            "high": 21.748148149333336
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 30.518518518166665,
+            "low": 30.51851851816667,
+            "high": 30.51851851816667
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 7.785185185555557,
+              "missing_bounds": [
+                7.785185185555559,
+                7.785185185555559
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 9.466666665291665,
+              "missing_bounds": [
+                9.466666665291665,
+                9.466666665291665
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": -1.6814814797361088,
+              "missing_bounds": [
+                -1.6814814797361068,
+                -1.6814814797361068
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 27.72222222183333,
+              "missing_bounds": [
+                27.722222221833334,
+                27.722222221833334
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 7.605555555958334,
+              "missing_bounds": [
+                7.605555555958334,
+                7.605555555958334
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 20.116666665874998,
+              "missing_bounds": [
+                20.116666665875,
+                20.116666665875
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 17.753703703694445,
+            "missing_bounds": [
+              17.75370370369445,
+              17.75370370369445
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 8.536111110625,
+            "missing_bounds": [
+              8.536111110625,
+              8.536111110625
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 9.217592593069444,
+            "missing_bounds": [
+              9.217592593069448,
+              9.217592593069448
+            ]
+          }
+        }
+      }
+    },
+    {
+      "window": "all_common_1_8",
+      "weeks": {
+        "F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "M": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "n_complete_cages": 32,
+      "n_missing": 0,
+      "all_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.499999999984375,
+            "low": 0.499999999984375,
+            "high": 0.499999999984375
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.4697916666875,
+            "low": 0.4697916666875,
+            "high": 0.4697916666875
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 4.616666666140626,
+            "low": 4.616666666140626,
+            "high": 4.616666666140626
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 3.2802083334843752,
+            "low": 3.2802083334843752,
+            "high": 3.2802083334843752
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 5.595833333770833,
+            "low": 5.595833333770833,
+            "high": 5.595833333770833
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 1.0694444444583333,
+            "low": 1.0694444444583333,
+            "high": 1.0694444444583333
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 11.541666666833333,
+            "low": 11.541666666833333,
+            "high": 11.541666666833333
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 12.9680555558125,
+            "low": 12.9680555558125,
+            "high": 12.9680555558125
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 5.9458333330625,
+              "missing_bounds": [
+                5.9458333330625,
+                5.9458333330625
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 4.1166666661562505,
+              "missing_bounds": [
+                4.1166666661562505,
+                4.1166666661562505
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 1.829166666906249,
+              "missing_bounds": [
+                1.829166666906249,
+                1.829166666906249
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 11.898611111354166,
+              "missing_bounds": [
+                11.898611111354166,
+                11.898611111354166
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 2.810416666796875,
+              "missing_bounds": [
+                2.810416666796875,
+                2.810416666796875
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 9.088194444557292,
+              "missing_bounds": [
+                9.088194444557292,
+                9.088194444557292
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 8.922222222208333,
+            "missing_bounds": [
+              8.922222222208333,
+              8.922222222208333
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 3.463541666476563,
+            "missing_bounds": [
+              3.463541666476563,
+              3.463541666476563
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 5.45868055573177,
+            "missing_bounds": [
+              5.45868055573177,
+              5.45868055573177
+            ]
+          }
+        }
+      },
+      "complete_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.499999999984375,
+            "low": 0.499999999984375,
+            "high": 0.499999999984375
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.4697916666875,
+            "low": 0.4697916666875,
+            "high": 0.4697916666875
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 4.616666666140626,
+            "low": 4.616666666140626,
+            "high": 4.616666666140626
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 3.2802083334843752,
+            "low": 3.2802083334843752,
+            "high": 3.2802083334843752
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 5.595833333770833,
+            "low": 5.595833333770833,
+            "high": 5.595833333770833
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 1.0694444444583333,
+            "low": 1.0694444444583333,
+            "high": 1.0694444444583333
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 11.541666666833333,
+            "low": 11.541666666833333,
+            "high": 11.541666666833333
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 12.9680555558125,
+            "low": 12.9680555558125,
+            "high": 12.9680555558125
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 5.9458333330625,
+              "missing_bounds": [
+                5.9458333330625,
+                5.9458333330625
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 4.1166666661562505,
+              "missing_bounds": [
+                4.1166666661562505,
+                4.1166666661562505
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 1.829166666906249,
+              "missing_bounds": [
+                1.829166666906249,
+                1.829166666906249
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 11.898611111354166,
+              "missing_bounds": [
+                11.898611111354166,
+                11.898611111354166
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 2.810416666796875,
+              "missing_bounds": [
+                2.810416666796875,
+                2.810416666796875
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 9.088194444557292,
+              "missing_bounds": [
+                9.088194444557292,
+                9.088194444557292
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 8.922222222208333,
+            "missing_bounds": [
+              8.922222222208333,
+              8.922222222208333
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 3.463541666476563,
+            "missing_bounds": [
+              3.463541666476563,
+              3.463541666476563
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 5.45868055573177,
+            "missing_bounds": [
+              5.45868055573177,
+              5.45868055573177
+            ]
+          }
+        }
+      }
+    },
+    {
+      "window": "last_three_source_labels",
+      "weeks": {
+        "F": [
+          6,
+          7,
+          8
+        ],
+        "M": [
+          8,
+          9,
+          10
+        ]
+      },
+      "n_complete_cages": 32,
+      "n_missing": 0,
+      "all_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 1.2888888888749999,
+            "low": 1.288888888875,
+            "high": 1.288888888875
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.286111111,
+            "low": 0.28611111100000003,
+            "high": 0.28611111100000003
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 10.755555554166666,
+            "low": 10.755555554166666,
+            "high": 10.755555554166666
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 5.01111111125,
+            "low": 5.011111111249999,
+            "high": 5.011111111249999
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 13.962962963777779,
+            "low": 13.962962963777777,
+            "high": 13.962962963777777
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 10.848148148277778,
+            "low": 10.848148148277778,
+            "high": 10.848148148277778
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 21.748148149333336,
+            "low": 21.748148149333336,
+            "high": 21.748148149333336
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 30.581481481944444,
+            "low": 30.581481481944444,
+            "high": 30.581481481944444
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 7.785185185555557,
+              "missing_bounds": [
+                7.785185185555559,
+                7.785185185555559
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 9.466666665291665,
+              "missing_bounds": [
+                9.466666665291665,
+                9.466666665291665
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": -1.6814814797361088,
+              "missing_bounds": [
+                -1.6814814797361068,
+                -1.6814814797361068
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 19.733333333666664,
+              "missing_bounds": [
+                19.733333333666664,
+                19.733333333666664
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 4.72500000025,
+              "missing_bounds": [
+                4.725000000249999,
+                4.725000000249999
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 15.008333333416665,
+              "missing_bounds": [
+                15.008333333416667,
+                15.008333333416667
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 13.75925925961111,
+            "missing_bounds": [
+              13.759259259611111,
+              13.759259259611111
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 7.095833332770832,
+            "missing_bounds": [
+              7.095833332770832,
+              7.095833332770832
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 6.6634259268402785,
+            "missing_bounds": [
+              6.66342592684028,
+              6.66342592684028
+            ]
+          }
+        }
+      },
+      "complete_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 1.2888888888749999,
+            "low": 1.288888888875,
+            "high": 1.288888888875
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.286111111,
+            "low": 0.28611111100000003,
+            "high": 0.28611111100000003
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 10.755555554166666,
+            "low": 10.755555554166666,
+            "high": 10.755555554166666
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 5.01111111125,
+            "low": 5.011111111249999,
+            "high": 5.011111111249999
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 13.962962963777779,
+            "low": 13.962962963777777,
+            "high": 13.962962963777777
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 10.848148148277778,
+            "low": 10.848148148277778,
+            "high": 10.848148148277778
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 21.748148149333336,
+            "low": 21.748148149333336,
+            "high": 21.748148149333336
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 30.581481481944444,
+            "low": 30.581481481944444,
+            "high": 30.581481481944444
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 7.785185185555557,
+              "missing_bounds": [
+                7.785185185555559,
+                7.785185185555559
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 9.466666665291665,
+              "missing_bounds": [
+                9.466666665291665,
+                9.466666665291665
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": -1.6814814797361088,
+              "missing_bounds": [
+                -1.6814814797361068,
+                -1.6814814797361068
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 19.733333333666664,
+              "missing_bounds": [
+                19.733333333666664,
+                19.733333333666664
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 4.72500000025,
+              "missing_bounds": [
+                4.725000000249999,
+                4.725000000249999
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 15.008333333416665,
+              "missing_bounds": [
+                15.008333333416667,
+                15.008333333416667
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 13.75925925961111,
+            "missing_bounds": [
+              13.759259259611111,
+              13.759259259611111
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 7.095833332770832,
+            "missing_bounds": [
+              7.095833332770832,
+              7.095833332770832
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 6.6634259268402785,
+            "missing_bounds": [
+              6.66342592684028,
+              6.66342592684028
+            ]
+          }
+        }
+      }
+    },
+    {
+      "window": "early_common_1_4",
+      "weeks": {
+        "F": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "M": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "n_complete_cages": 32,
+      "n_missing": 0,
+      "all_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.40000000003125,
+            "low": 0.40000000003125,
+            "high": 0.40000000003125
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0.147222222125,
+            "low": 0.147222222125,
+            "high": 0.147222222125
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 1.71666666625,
+            "low": 1.71666666625,
+            "high": 1.71666666625
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0.28055555575,
+            "low": 0.28055555575,
+            "high": 0.28055555575
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 1.5694444441250002,
+              "missing_bounds": [
+                1.5694444441250002,
+                1.5694444441250002
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 0.40000000003125,
+              "missing_bounds": [
+                0.40000000003125,
+                0.40000000003125
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 1.1694444440937501,
+              "missing_bounds": [
+                1.1694444440937501,
+                1.1694444440937501
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 0.28055555575,
+              "missing_bounds": [
+                0.28055555575,
+                0.28055555575
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 0,
+              "missing_bounds": [
+                0,
+                0
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 0.28055555575,
+              "missing_bounds": [
+                0.28055555575,
+                0.28055555575
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 0.9249999999375,
+            "missing_bounds": [
+              0.9249999999375,
+              0.9249999999375
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 0.200000000015625,
+            "missing_bounds": [
+              0.200000000015625,
+              0.200000000015625
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 0.724999999921875,
+            "missing_bounds": [
+              0.724999999921875,
+              0.724999999921875
+            ]
+          }
+        }
+      },
+      "complete_cages": {
+        "cells": {
+          "F|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "M|huddling|AL": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0.40000000003125,
+            "low": 0.40000000003125,
+            "high": 0.40000000003125
+          },
+          "M|huddling|IF": {
+            "n_cages": 2,
+            "n_animals": 8,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0.147222222125,
+            "low": 0.147222222125,
+            "high": 0.147222222125
+          },
+          "M|single|AL": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0,
+            "low": 0,
+            "high": 0
+          },
+          "F|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 1.71666666625,
+            "low": 1.71666666625,
+            "high": 1.71666666625
+          },
+          "M|single|IF": {
+            "n_cages": 6,
+            "n_animals": 6,
+            "n_missing": 0,
+            "observed": 0.28055555575,
+            "low": 0.28055555575,
+            "high": 0.28055555575
+          }
+        },
+        "sexes": {
+          "F": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 1.5694444441250002,
+              "missing_bounds": [
+                1.5694444441250002,
+                1.5694444441250002
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 0.40000000003125,
+              "missing_bounds": [
+                0.40000000003125,
+                0.40000000003125
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 1.1694444440937501,
+              "missing_bounds": [
+                1.1694444440937501,
+                1.1694444440937501
+              ]
+            }
+          },
+          "M": {
+            "fast_effect_single": {
+              "point_observed_hours_per_week": 0.28055555575,
+              "missing_bounds": [
+                0.28055555575,
+                0.28055555575
+              ]
+            },
+            "fast_effect_huddle": {
+              "point_observed_hours_per_week": 0,
+              "missing_bounds": [
+                0,
+                0
+              ]
+            },
+            "huddling_reduction_of_fast_effect": {
+              "point_observed_hours_per_week": 0.28055555575,
+              "missing_bounds": [
+                0.28055555575,
+                0.28055555575
+              ]
+            }
+          }
+        },
+        "equal_sex": {
+          "fast_effect_single": {
+            "point_observed_hours_per_week": 0.9249999999375,
+            "missing_bounds": [
+              0.9249999999375,
+              0.9249999999375
+            ]
+          },
+          "fast_effect_huddle": {
+            "point_observed_hours_per_week": 0.200000000015625,
+            "missing_bounds": [
+              0.200000000015625,
+              0.200000000015625
+            ]
+          },
+          "huddling_reduction_of_fast_effect": {
+            "point_observed_hours_per_week": 0.724999999921875,
+            "missing_bounds": [
+              0.724999999921875,
+              0.724999999921875
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "source_run": 46813107095,
+    "source_audit_run": 46813491462,
+    "analysis_commit": "565bcf904936c8110d8a7c447d58eefafe8fcaa3",
+    "workflow_commit": "266b850ab1a1f08a087cc4abf1b3a1f6d0115bfa",
+    "run": 46813671741,
+    "job": 143229869518,
+    "artifacts": [
+      {
+        "id": 15571213901,
+        "name": "dormouse-huddling-cage-v1",
+        "digest": "sha256:64578d74da2213191d73cc20714f41fc4f62abe0405ad7658f714e189ee77bba"
+      }
+    ],
+    "receipt_origin": "parsed completed stdout; provider ZIP digest not independently downloaded"
+  },
+  "interpretation": "Primary common weeks 6–8, zero missing in 2018. Males: fasting adds 27.72 h/week single and 7.61 h/week huddling, difference 20.12. Females: 7.79 vs 9.47, difference -1.68. Equal-sex descriptive contrast 9.22 hours/week. All 1–8 weeks and sex-specific last 3 labels support male attenuation; early weeks small. Source already reports food/housing/sex/time differences, reanalysis adds cage-unit difference-in-differences. Small cage counts: only two grouped cages per sex-by-food cell; no statistical interaction or generalization proven. Full second cohort confounded by housing and feeding, 27 rows vs reported 24, excluded in entirety before outcomes. No estimates of actual energy saved or reproduction; no independent cross-species pooled effect."
+}
