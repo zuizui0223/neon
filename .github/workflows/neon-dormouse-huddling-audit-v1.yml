@@ -1,0 +1,51 @@
+name: Dormouse huddling experimental unit audit V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-dormouse-huddling-audit-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dormouse-huddling-source-v1
+          run-id: 46813107095
+          github-token: ${{ github.token }}
+          path: input
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,collections as C,pathlib,hashlib,json,math
+          p=next(pathlib.Path("input").glob("62220371_*"))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="168f8b5267abaf4de1e2625c3396d9e49cbeff17ed7af21786c6451b2a17aa5d"
+          rs=list(csv.DictReader(p.open(encoding="utf-8-sig",newline="")))
+          assert all(None not in r for r in rs)
+          def present(x):return x not in ("","NA","NaN","N/A",None)
+          inds=C.defaultdict(list)
+          for r in rs:inds[r["year"],r["Animal ID"]].append(r)
+          rep={"n_rows":len(rs),"n_animal_years":len(inds),"fields":list(rs[0]),"levels":{k:dict(C.Counter(r[k] for r in rs)) for k in ["year","Sex","Group","N.ind","Treatment","Time","Respiro"]},"empty_id_rows":sum(not present(r["Animal ID"]) for r in rs),"duplicates_animal_time":len(rs)-len({(r["year"],r["Animal ID"],r["Time"]) for r in rs}),"id_profiles":[],"time_profiles":[],"interaction_groups":[]}
+          for (y,s,g,tr),rows in sorted(C.defaultdict(list,{}).items()):pass
+          for t in sorted({r["Time"] for r in rs}):
+              z=[r for r in rs if r["Time"]==t]
+              rep["time_profiles"].append({"time":t,"n":len(z),"years":dict(C.Counter(r["year"] for r in z)),"sex":dict(C.Counter(r["Sex"] for r in z)),"available":{k:sum(present(r[k]) for r in z) for k in ["n.torp","tot.tolen","tot.arlen","mean.tbmin","body_mass","tot-FI_kJ","TEE","FM","RTL"]}})
+          for (y,i),rr in sorted(inds.items()):
+              rep["id_profiles"].append({"year":y,"id":i,"sex":sorted({r["Sex"] for r in rr}),"groups":sorted({r["Group"] for r in rr}),"treat":sorted({r["Treatment"] for r in rr}),"interaction":sorted({r["Interaction"] for r in rr}),"times":sorted({r["Time"] for r in rr})})
+          cages=C.defaultdict(list)
+          for r in rs:
+              cages[r["year"],r["Interaction"]].append(r)
+          for (year,c),rr in sorted(cages.items()):
+              bytime=C.defaultdict(list)
+              for r in rr:bytime[r["Time"]].append(r)
+              rep["interaction_groups"].append({"year":year,"interaction":c,"n_ids":len({r["Animal ID"] for r in rr}),"housing":sorted({r["Group"] for r in rr}),"sex":sorted({r["Sex"] for r in rr}),"treat":sorted({r["Treatment"] for r in rr}),"same_nest_value_fraction":sum(len({r["Nest temp"] for r in v})==1 for v in bytime.values())/len(bytime),"same_total_torpor_fraction":sum(len({r["tot.tolen"] for r in v})==1 for v in bytime.values())/len(bytime),"time_count":len(bytime)})
+          pathlib.Path("build/receipt.json").write_text(json.dumps(rep,indent=2,ensure_ascii=True));print("RECEIPT "+json.dumps(rep,ensure_ascii=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dormouse-huddling-audit-v1
+          path: build/
+          if-no-files-found: error
