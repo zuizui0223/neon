@@ -1,0 +1,1128 @@
+{
+  "scope": "Coverage audit only. Nowack catalog selected for known torpor, absence from catalog is not evidence of absence. Do not merge COMBINE 0 and Nowack records without definition/source review. No torpor trait inference by unmatched names, no association with HibernationPredictability (definition includes seasonal storage).",
+  "source": "10.6084/m9.figshare.23310731.v1",
+  "n_mammals": 275,
+  "n_rodents": 96,
+  "n_hoarder_join": 166,
+  "n_unique_match": 32,
+  "unmatched_n": 134,
+  "ambiguous": [],
+  "many_to_one_excluded": [],
+  "notes": [
+    [
+      "Notes",
+      null
+    ],
+    [
+      "Species",
+      "Species name used in phylogeny and word table"
+    ],
+    [
+      "Alternate SciName",
+      "Alternative/old names for this species"
+    ],
+    [
+      "Class",
+      "Class"
+    ],
+    [
+      "Order",
+      "Order"
+    ],
+    [
+      "MidRangeLatitude",
+      "Mid Range Latitude for the species"
+    ],
+    [
+      "MidRangeLongitude",
+      "Mid Range Longitude for the species"
+    ],
+    [
+      "Climatezone",
+      "Climatic zone based on Mid Range Latitude"
+    ],
+    [
+      "DailyTorpor",
+      "Does the species use daily torpor (yes; NA (if prolonged torpor or hibernation is described for the species); dd (data deficient)"
+    ],
+    [
+      "ShortTorpor",
+      "Is the species a hibernator or known to use multiday bouts, but also shows short torpor bpouts independent of hibernation (yes;no; NA if the species is a daily heterotherm; dd (data deficient))"
+    ],
+    [
+      "ProlongedTorpor",
+      "Does the species show the use of prolonged torpor bouts independent of hibernation (yes; no; NA if the species is a daily heterotherm; dd (data deficient))"
+    ],
+    [
+      "Hibernation",
+      "Does the species show the use of hibernation (yes; no; NA if the species is a daily heterotherm; dd (data deficient))"
+    ],
+    [
+      "MaxTorporLength",
+      "Maximum torpor bout length (DT: daily torpor, PT: prolonged torpor, HIB: hibernation; dd: data deficient)"
+    ],
+    [
+      "TorporPredictability",
+      "Does the species use torpor predictable (yes) or plastic (no); dd: data deficient"
+    ],
+    [
+      "Seasonality",
+      "Does the species use torpor seasonal (yes) or non-seasonal (no); dd: data deficient"
+    ],
+    [
+      "HibernationPredictability",
+      "Does the species prepare for hibenation via seasonal fattening or food storing (yes;no; dd: data deficient)"
+    ]
+  ],
+  "rodent_catalog_inventory": {
+    "DailyTorpor": {
+      "NA": 59,
+      "yes": 34,
+      "dd": 3
+    },
+    "ShortTorpor": {
+      "yes": 15,
+      "dd": 51,
+      "no": 30
+    },
+    "ProlongedTorpor": {
+      "yes": 8,
+      "dd": 58,
+      "no": 30
+    },
+    "Hibernation": {
+      "no": 31,
+      "yes": 56,
+      "dd": 9
+    },
+    "MaxTorporLength": {
+      "PT": 3,
+      "HIB": 56,
+      "DT": 34,
+      "dd": 3
+    },
+    "TorporPredictability": {
+      "no": 43,
+      "dd": 38,
+      "yes": 15
+    },
+    "Seasonality": {
+      "no": 24,
+      "dd": 47,
+      "yes": 25
+    },
+    "HibernationPredictability": {
+      "NA": 26,
+      "dd": 31,
+      "yes": 29,
+      "na": 9,
+      "no": 1
+    }
+  },
+  "matched_by_strategy": {
+    "S": {
+      "n": 7,
+      "COMBINE": {
+        "0": 4,
+        "1": 3
+      },
+      "traits": {
+        "DailyTorpor": {
+          "yes": 6,
+          "NA": 1
+        },
+        "ShortTorpor": {
+          "no": 6,
+          "yes": 1
+        },
+        "ProlongedTorpor": {
+          "no": 6,
+          "dd": 1
+        },
+        "Hibernation": {
+          "no": 6,
+          "yes": 1
+        },
+        "MaxTorporLength": {
+          "DT": 6,
+          "HIB": 1
+        },
+        "TorporPredictability": {
+          "dd": 2,
+          "no": 5
+        },
+        "Seasonality": {
+          "dd": 2,
+          "yes": 1,
+          "no": 4
+        },
+        "HibernationPredictability": {
+          "NA": 2,
+          "yes": 1,
+          "na": 3,
+          "dd": 1
+        }
+      }
+    },
+    "L": {
+      "n": 18,
+      "COMBINE": {
+        "0": 5,
+        "1": 13
+      },
+      "traits": {
+        "DailyTorpor": {
+          "yes": 6,
+          "NA": 12
+        },
+        "ShortTorpor": {
+          "no": 6,
+          "yes": 5,
+          "dd": 7
+        },
+        "ProlongedTorpor": {
+          "no": 6,
+          "dd": 10,
+          "yes": 2
+        },
+        "Hibernation": {
+          "dd": 1,
+          "yes": 12,
+          "no": 5
+        },
+        "MaxTorporLength": {
+          "DT": 6,
+          "HIB": 12
+        },
+        "TorporPredictability": {
+          "no": 11,
+          "yes": 2,
+          "dd": 5
+        },
+        "Seasonality": {
+          "no": 7,
+          "dd": 7,
+          "yes": 4
+        },
+        "HibernationPredictability": {
+          "dd": 6,
+          "yes": 7,
+          "NA": 4,
+          "na": 1
+        }
+      }
+    },
+    "SL": {
+      "n": 7,
+      "COMBINE": {
+        "0": 5,
+        "1": 1,
+        "NA": 1
+      },
+      "traits": {
+        "DailyTorpor": {
+          "yes": 4,
+          "NA": 3
+        },
+        "ShortTorpor": {
+          "no": 4,
+          "dd": 3
+        },
+        "ProlongedTorpor": {
+          "no": 4,
+          "dd": 3
+        },
+        "Hibernation": {
+          "no": 4,
+          "yes": 3
+        },
+        "MaxTorporLength": {
+          "DT": 4,
+          "HIB": 3
+        },
+        "TorporPredictability": {
+          "no": 5,
+          "dd": 1,
+          "yes": 1
+        },
+        "Seasonality": {
+          "dd": 4,
+          "yes": 2,
+          "no": 1
+        },
+        "HibernationPredictability": {
+          "NA": 4,
+          "no": 1,
+          "yes": 2
+        }
+      }
+    }
+  },
+  "matches": [
+    {
+      "source_name": "Apodemus peninsulae",
+      "strategy": "SL",
+      "family": "Muridae",
+      "COMBINE_torpor": "NA",
+      "COMBINE_bodymass": "29.4",
+      "COMBINE_diet_breadth": "4",
+      "repertoire_row": 4,
+      "Species": "Apodemus_peninsulae",
+      "Alternate SciName": "Apodemus_peninsulae",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 48.26,
+      "MidRangeLongitude": 114.26,
+      "Climatezone": "temperate",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Apodemus speciosus",
+      "strategy": "SL",
+      "family": "Muridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "43.75",
+      "COMBINE_diet_breadth": "4",
+      "repertoire_row": 5,
+      "Species": "Apodemus_speciosus",
+      "Alternate SciName": "Apodemus_speciosus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 36.2,
+      "MidRangeLongitude": 137.69,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Calomys musculinus",
+      "strategy": "SL",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "17.6",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 7,
+      "Species": "Calomys_musculinus",
+      "Alternate SciName": "Calomys_musculinus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": -31.61,
+      "MidRangeLongitude": -63.02,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Chaetodipus californicus",
+      "strategy": "L",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "23.01",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 49,
+      "Species": "Chaetodipus_californicus",
+      "Alternate SciName": "Perognathus_californicus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 34.78,
+      "MidRangeLongitude": -118.8,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "dd",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Chaetodipus hispidus",
+      "strategy": "L",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "35.7",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 50,
+      "Species": "Chaetodipus_hispidus",
+      "Alternate SciName": "Perognathus_hispidus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 33.2,
+      "MidRangeLongitude": -102.34,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Cricetus cricetus",
+      "strategy": "L",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "400",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 10,
+      "Species": "Cricetus_cricetus",
+      "Alternate SciName": "Cricetus_cricetus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 51.6,
+      "MidRangeLongitude": 48.95,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "yes",
+      "Seasonality": "yes",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Dipodomys merriami",
+      "strategy": "S",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "37.805",
+      "COMBINE_diet_breadth": "4",
+      "repertoire_row": 15,
+      "Species": "Dipodomys_merriami",
+      "Alternate SciName": "Dipodomys_merriami",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 30.82,
+      "MidRangeLongitude": -108.63,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Dipodomys ordii",
+      "strategy": "SL",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "49.6",
+      "COMBINE_diet_breadth": "4",
+      "repertoire_row": 16,
+      "Species": "Dipodomys_ordii",
+      "Alternate SciName": "Dipodomys_ordii",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 34.94,
+      "MidRangeLongitude": -109.2,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "yes",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Dryomys nitedula",
+      "strategy": "L",
+      "family": "Gliridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "26",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 19,
+      "Species": "Dryomys_nitedula",
+      "Alternate SciName": "Dryomys_nitedula",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 9.67,
+      "MidRangeLongitude": 51.56,
+      "Climatezone": "tropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Glaucomys volans",
+      "strategy": "S",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "65.4",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 27,
+      "Species": "Glaucomys_volans",
+      "Alternate SciName": "Glaucomys_volans",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 30.9,
+      "MidRangeLongitude": -84.83,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "yes",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Glis glis",
+      "strategy": "L",
+      "family": "Gliridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "140.045",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 29,
+      "Species": "Glis_glis",
+      "Alternate SciName": "Glis_glis",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 45.93,
+      "MidRangeLongitude": 24.98,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "yes",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Jaculus orientalis",
+      "strategy": "L",
+      "family": "Dipodidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "136.13",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 33,
+      "Species": "Jaculus_orientalis",
+      "Alternate SciName": "Jaculus_orientalis",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 29.53,
+      "MidRangeLongitude": 12.46,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "yes",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Mesocricetus auratus",
+      "strategy": "L",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "105",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 43,
+      "Species": "Mesocricetus_auratus",
+      "Alternate SciName": "Mesocricetus_auratus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 36.76,
+      "MidRangeLongitude": 40.3,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "yes",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Microdipodops pallidus",
+      "strategy": "S",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "13.55",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 46,
+      "Species": "Microdipodops_pallidus",
+      "Alternate SciName": "Microdipodops_pallidus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 38.57,
+      "MidRangeLongitude": -117.47,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Mus musculus",
+      "strategy": "L",
+      "family": "Muridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "20.5",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 47,
+      "Species": "Mus_musculus",
+      "Alternate SciName": "Mus_musculus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": "NA",
+      "MidRangeLongitude": "NA",
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Muscardinus avellanarius",
+      "strategy": "L",
+      "family": "Gliridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "27.315",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 48,
+      "Species": "Muscardinus_avellanarius",
+      "Alternate SciName": "Muscardinus_avellanarius",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 47.96,
+      "MidRangeLongitude": 23.21,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "yes",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Perognathus longimembris",
+      "strategy": "SL",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "8.35",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 51,
+      "Species": "Perognathus_longimembris",
+      "Alternate SciName": "Perognathus_longimembris",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 35.77,
+      "MidRangeLongitude": -116.17,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "no"
+    },
+    {
+      "source_name": "Perognathus parvus",
+      "strategy": "SL",
+      "family": "Heteromyidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "20.1",
+      "COMBINE_diet_breadth": "1",
+      "repertoire_row": 52,
+      "Species": "Perognathus_parvus",
+      "Alternate SciName": "Perognathus_parvus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 43.39,
+      "MidRangeLongitude": -115.95,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "yes",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Peromyscus boylii",
+      "strategy": "S",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "23.9",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 53,
+      "Species": "Peromyscus_boylii",
+      "Alternate SciName": "Peromyscus_boylii",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 32.94,
+      "MidRangeLongitude": -110.96,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "na"
+    },
+    {
+      "source_name": "Peromyscus leucopus",
+      "strategy": "S",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "22.3",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 57,
+      "Species": "Peromyscus_leucopus",
+      "Alternate SciName": "Peromyscus_leucopus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 33.49,
+      "MidRangeLongitude": -87.53,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "na"
+    },
+    {
+      "source_name": "Peromyscus maniculatus",
+      "strategy": "S",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "20.5",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 58,
+      "Species": "Peromyscus_maniculatus",
+      "Alternate SciName": "Peromyscus_maniculatus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 40.92,
+      "MidRangeLongitude": -97.65,
+      "Climatezone": "temperate",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "na"
+    },
+    {
+      "source_name": "Phyllotis darwini",
+      "strategy": "S",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "49.91",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 63,
+      "Species": "Phyllotis_darwini",
+      "Alternate SciName": "Phyllotis_darwini",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": -30.74,
+      "MidRangeLongitude": -71.45,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Rattus fuscipes",
+      "strategy": "L",
+      "family": "Muridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "127.29",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 66,
+      "Species": "Rattus_fuscipes",
+      "Alternate SciName": "Rattus_fuscipes",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": -26.98,
+      "MidRangeLongitude": 133.65,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Reithrodontomys megalotis",
+      "strategy": "L",
+      "family": "Cricetidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "10.72",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 67,
+      "Species": "Reithrodontomys_megalotis",
+      "Alternate SciName": "Reithrodontomys_megalotis",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 33.28,
+      "MidRangeLongitude": -105.73,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "na"
+    },
+    {
+      "source_name": "Saccostomus campestris",
+      "strategy": "L",
+      "family": "Nesomyidae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "55.815",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 68,
+      "Species": "Saccostomus_campestris",
+      "Alternate SciName": "Saccostomus_campestris",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": -19.68,
+      "MidRangeLongitude": 24.33,
+      "Climatezone": "tropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "NA"
+    },
+    {
+      "source_name": "Otospermophilus beecheyi",
+      "strategy": "L",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "575.295",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 71,
+      "Species": "Otospermophilus_beecheyi",
+      "Alternate SciName": "Spermophilus_beecheyi",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 38.32,
+      "MidRangeLongitude": -119.65,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "no",
+      "Seasonality": "no",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Callospermophilus lateralis",
+      "strategy": "SL",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "227.3",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 78,
+      "Species": "Callospermophilus_lateralis",
+      "Alternate SciName": "Spermophilus_lateralis",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 44.51,
+      "MidRangeLongitude": -114.27,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "yes",
+      "Seasonality": "dd",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Urocitellus richardsonii",
+      "strategy": "L",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "273.535",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 83,
+      "Species": "Urocitellus_richardsonii",
+      "Alternate SciName": "Spermophilus_richardsonii",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 49.39,
+      "MidRangeLongitude": -105.11,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "dd",
+      "Seasonality": "yes",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Ictidomys tridecemlineatus",
+      "strategy": "L",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "182",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 32,
+      "Species": "Ictidomys_tridecemlineatus",
+      "Alternate SciName": "Ictidomys_tridecemlineatus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 41.11,
+      "MidRangeLongitude": -97.9,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "yes",
+      "Seasonality": "no",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Urocitellus undulatus",
+      "strategy": "L",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "720.455",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 86,
+      "Species": "Urocitellus_undulatus",
+      "Alternate SciName": "Spermophilus_undulatus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 53.49,
+      "MidRangeLongitude": 104.83,
+      "Climatezone": "temperate",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "dd",
+      "Seasonality": "dd",
+      "HibernationPredictability": "dd"
+    },
+    {
+      "source_name": "Otospermophilus variegatus",
+      "strategy": "L",
+      "family": "Sciuridae",
+      "COMBINE_torpor": "1",
+      "COMBINE_bodymass": "663.03",
+      "COMBINE_diet_breadth": "3",
+      "repertoire_row": 87,
+      "Species": "Otospermophilus_variegatus",
+      "Alternate SciName": "Spermophilus_variegatus",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 29.99,
+      "MidRangeLongitude": -107.24,
+      "Climatezone": "subtropical",
+      "DailyTorpor": "NA",
+      "ShortTorpor": "dd",
+      "ProlongedTorpor": "dd",
+      "Hibernation": "yes",
+      "MaxTorporLength": "HIB",
+      "TorporPredictability": "dd",
+      "Seasonality": "yes",
+      "HibernationPredictability": "yes"
+    },
+    {
+      "source_name": "Tatera indica",
+      "strategy": "L",
+      "family": "Muridae",
+      "COMBINE_torpor": "0",
+      "COMBINE_bodymass": "112.64",
+      "COMBINE_diet_breadth": "2",
+      "repertoire_row": 93,
+      "Species": "Tatera_indica ",
+      "Alternate SciName": "Tatera_indica ",
+      "Class": "Placentalia",
+      "Order": "Rodentia",
+      "MidRangeLatitude": 20.87,
+      "MidRangeLongitude": 64.45,
+      "Climatezone": "tropical",
+      "DailyTorpor": "yes",
+      "ShortTorpor": "no",
+      "ProlongedTorpor": "no",
+      "Hibernation": "no",
+      "MaxTorporLength": "DT",
+      "TorporPredictability": "no",
+      "Seasonality": "dd",
+      "HibernationPredictability": "NA"
+    }
+  ],
+  "derived": {
+    "matched_COMBINE": {
+      "0": 14,
+      "1": 17,
+      "NA": 1
+    },
+    "zero_label_repertoire": {
+      "DT": 11,
+      "HIB": 3
+    },
+    "zero_label_species": [
+      {
+        "name": "Apodemus speciosus",
+        "mode": "DT"
+      },
+      {
+        "name": "Calomys musculinus",
+        "mode": "DT"
+      },
+      {
+        "name": "Chaetodipus californicus",
+        "mode": "DT"
+      },
+      {
+        "name": "Dipodomys merriami",
+        "mode": "DT"
+      },
+      {
+        "name": "Dipodomys ordii",
+        "mode": "DT"
+      },
+      {
+        "name": "Glaucomys volans",
+        "mode": "DT"
+      },
+      {
+        "name": "Mus musculus",
+        "mode": "DT"
+      },
+      {
+        "name": "Perognathus longimembris",
+        "mode": "HIB"
+      },
+      {
+        "name": "Perognathus parvus",
+        "mode": "HIB"
+      },
+      {
+        "name": "Peromyscus boylii",
+        "mode": "DT"
+      },
+      {
+        "name": "Phyllotis darwini",
+        "mode": "DT"
+      },
+      {
+        "name": "Rattus fuscipes",
+        "mode": "DT"
+      },
+      {
+        "name": "Urocitellus undulatus",
+        "mode": "HIB"
+      },
+      {
+        "name": "Tatera indica",
+        "mode": "DT"
+      }
+    ],
+    "matched_predictability": {
+      "no": 21,
+      "dd": 8,
+      "yes": 3
+    },
+    "matched_seasonality": {
+      "dd": 13,
+      "no": 12,
+      "yes": 7
+    }
+  },
+  "provenance": {
+    "source_run": 46832855533,
+    "source_sha256": "0eecb773a65763d20ba705cffdf9382fbe179c6b403809cebbb457af25f3dcc7",
+    "hoarder_source_run": 46786000914,
+    "workflow_commit": "2938ecd93e29c0f9f7d8ef512ea6173b129b4498",
+    "run": 46833319669,
+    "job": 143295524448,
+    "conclusion": "success",
+    "artifacts": [
+      {
+        "id": 15579868846,
+        "name": "torpor-repertoire-hoarder-v1",
+        "digest": "sha256:ed5894d4c10bc05573439a88281fb83c08b94fd0334eb3a3442035d7a9c88052"
+      }
+    ],
+    "receipt_origin": "parsed completed stdout; provider ZIP digest not independently downloaded"
+  },
+  "interpretation": "This is a cross-database label-disagreement and repertoire coverage audit, not an estimate of torpor prevalence. COMBINE's zero labels differ from a later specialist catalog for 14 exactly matched hoarders, but source definitions, underlying citations and taxonomic identities require per-species review before relabeling. Among these 14, 11 are classified DT and 3 HIB. The 134 unmatched species are not negative evidence. Predictable/plastic are expert literature classifications, not measured forecast performance. HibernationPredictability incorporates food storing and is excluded from association analyses. No phylogenetic or causal model fitted. Revisit the previous binary-torpor model only after source-level audit; do not automatically recode."
+}
