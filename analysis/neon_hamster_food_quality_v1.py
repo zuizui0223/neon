@@ -27,7 +27,7 @@ assert len(ds)==len({r["id"] for r in ds})==22
 assert C.Counter(r["group"] for r in ds)=={"control":11,"fat":11}
 def eq(a,b,tol=1e-6):return abs(a-b)<=tol
 # Source separates DTB, STB and SSTB; TB24h is union of the two shallow categories.
-audit=[]
+audit=[];union_discrepancies=[]
 for a in ds:
     assert a["group"] in ("control","fat")
     assert all(isinstance(a[k],(int,float)) and a[k]>=0 for k in ["noDTB","noSTB","noSSTB","noTB24h","noTB","timeinDTBh","timeinSTBh","timeinSSTBh","timeinTB24hh","timeinTBh","PelletsIntake","energypelletskJ"])
@@ -36,7 +36,7 @@ for a in ds:
     if a["group"]=="control":
         assert seed is None and a["energysbkkJ"] is None
         seed=0. # structural zero: no sunflower seeds offered
-    else:assert isinstance(seed,(int,float)) and 0<=seed<=500 and eq(a["energysbkkJ"],seed*24.5)
+    else:assert isinstance(seed,(int,float)) and 0<=seed<=500 and eq(a["energysbkkJ"],seed*24.45)
     assert 0<=a["PelletsIntake"]<=(2000 if a["group"]=="control" else 1500)
     assert eq(a["PelletsIntake"]*13.2,a["energypelletskJ"])
     assert eq(a["totalintake"],a["PelletsIntake"]+seed)
@@ -47,18 +47,23 @@ for a in ds:
     for kind,durcol,summarycol in [("DTB","DTBdur","timeinDTBh"),("STB","STBdur","timeinSTBh"),("SSTB","SSTBdur","timeinSSTBh"),("TB24h","TB24hdur","timeinTB24hh")]:
         events=[r for r in records if r["id"+kind]==a["id"]]
         assert all(e["group"+kind]==a["group"] for e in events)
-        assert len(events)==a["no"+kind],(a["id"],kind,len(events),a["no"+kind])
-        assert eq(sum(e[durcol] for e in events),a[summarycol]),(a["id"],kind)
+        mismatch=len(events)!=a["no"+kind] or not eq(sum(e[durcol] for e in events),a[summarycol])
+        if kind=="TB24h" and mismatch:
+            union_discrepancies.append({"id":a["id"],"kind":kind,"events":len(events),"summary_n":a["no"+kind],"events_h":sum(e[durcol] for e in events),"summary_h":a[summarycol]})
+        else:assert not mismatch,(a["id"],kind,len(events),a["no"+kind],sum(e[durcol] for e in events),a[summarycol])
         # bout type according to source categories, not a new classifier
         audit.append({"id":a["id"],"kind":kind,"events":len(events),"hours":sum(e[durcol] for e in events)})
     a.update(seed_g=seed,energy_MJ=(a["energypelletskJ"]+(a["energysbkkJ"] or 0))/1000,
-             offered_energy_MJ=26.4 if a["group"]=="control" else 32.05,
+             offered_energy_MJ=26.4 if a["group"]=="control" else 32.025,
              deep_days=a["timeinDTBh"]/24,shallow_days=a["timeinTB24hh"]/24,total_days=a["timeinTBh"]/24,
              any_deep=int(a["noDTB"]>0),any_torpor=int(a["noTB"]>0),
              PUFA_change=None if a["total_PUFApre"] is None or a["total_PUFApost"] is None else a["total_PUFApost"]-a["total_PUFApre"])
     assert eq(a["total_days"],a["deep_days"]+a["shallow_days"])
-# Printed 32.03 MJ differs from 1500*13.2+500*24.5=32.05 MJ;
-# do not silently alter: use original intake columns and document rounding discrepancy.
+# Original source energy cells use 24.45 kJ/g (all 11 treated rows),
+# rounded to 24.5 in methods. 32.025 MJ reconciles printed 32.03 MJ.
+# Keep individual summaries validated by DTB/STB/SSTB episode panels; the
+# redundant TB24h panel has one recorded discrepancy, not silently repaired.
+assert union_discrepancies==[{"id":12,"kind":"TB24h","events":34,"summary_n":38,"events_h":162,"summary_h":174}],union_discrepancies
 def rows_group(g):return [r for r in ds if r["group"]==g]
 def mean(rs,k):return st.mean(r[k] for r in rs if r[k] is not None)
 def summary(rs):
@@ -109,6 +114,6 @@ within["fat"].update({ "seed_g__"+k:corr_loo(b,"seed_g",k) for k in ["deep_days"
 # Directly compare weight/energy dimensions of experimental provisioning and
 # actual consumption. The intake endpoint is integrated across whole winter.
 source_means={"mean_seed_intake_fat_deep":mean([r for r in b if r["any_deep"]],"seed_g"),"mean_seed_intake_fat_no_deep":mean([r for r in b if not r["any_deep"]],"seed_g"),"mean_total_days_control_torpor_users":mean([r for r in a if r["any_torpor"]],"total_days"),"mean_total_days_fat_torpor_users":mean([r for r in b if r["any_torpor"]],"total_days")}
-report={"scope":"Exploratory individual-data reanalysis of equal offered mass but different energy/composition. Group assignment is intervention; actual intake measured after winter, can be caused by torpor. No sibling IDs or documented random assignment, hence descriptive contrasts and leave-one-out sensitivity only. Subcutaneous body temperature and days in torpor do not measure metabolic rate; no daily feeding history or activity. One experiment, 22 females; no cross-study pooling.","source":"10.1371/journal.pone.0185913.s001","sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"audit":{"n_individuals":len(ds),"n_bout_checks":len(audit),"bout_counts":{k:sum(x["events"] for x in audit if x["kind"]==k) for k in ["DTB","STB","SSTB","TB24h"]},"source_means_reproduced":source_means,"offered_energy_MJ_printed":{"control":26.4,"fat":32.03},"offered_energy_MJ_from_printed_per_g":{"control":26.4,"fat":32.05}},"groups":{"control":A,"fat":B},"contrasts":contrasts,"deep_decomposition":decomp("deep"),"shallow_decomposition":decomp("shallow"),"post_treatment_correlations":within}
+report={"scope":"Exploratory individual-data reanalysis of equal offered mass but different energy/composition. Group assignment is intervention; actual intake measured after winter, can be caused by torpor. No sibling IDs or documented random assignment, hence descriptive contrasts and leave-one-out sensitivity only. Subcutaneous body temperature and days in torpor do not measure metabolic rate; no daily feeding history or activity. One experiment, 22 females; no cross-study pooling.","source":"10.1371/journal.pone.0185913.s001","sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"audit":{"n_individuals":len(ds),"n_bout_checks":len(audit),"independent_component_checks":66,"redundant_union_discrepancies":union_discrepancies,"energy_seed_kJ_per_g_source":24.45,"bout_counts":{k:sum(x["events"] for x in audit if x["kind"]==k) for k in ["DTB","STB","SSTB","TB24h"]},"source_means_reproduced":source_means,"offered_energy_MJ_printed":{"control":26.4,"fat":32.03},"offered_energy_MJ_from_printed_per_g":{"control":26.4,"fat":32.05},"offered_energy_MJ_from_source_conversion":{"control":26.4,"fat":32.025}},"groups":{"control":A,"fat":B},"contrasts":contrasts,"deep_decomposition":decomp("deep"),"shallow_decomposition":decomp("shallow"),"post_treatment_correlations":within}
 (out/"receipt.json").write_text(json.dumps(report,indent=2,allow_nan=False))
 print("RECEIPT "+json.dumps(report,allow_nan=False))
