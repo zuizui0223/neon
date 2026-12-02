@@ -33,15 +33,22 @@ jobs:
           raw=list(csv.DictReader(p.open(encoding="utf-8-sig",newline="")))
           j=list(csv.DictReader(open("audit/table_1_exact_join.csv",encoding="utf8")))
           assert len(j)==166
-          names={r["iucn2020_binomial"]:r for r in raw if r["order"]=="Rodentia"}
-          assert len(names)==sum(r["order"]=="Rodentia" for r in raw)
+          names=C.defaultdict(set)
+          def norm(x):return " ".join(x.replace("_"," ").split()).casefold()
+          for i,r in enumerate(raw):
+              if r["order"].casefold()!="rodentia":continue
+              for k in ["iucn2020_binomial","phylacine_binomial"]:
+                  if r[k]:names[norm(r[k])].add(i)
           fields=["iucn2020_binomial","phylacine_binomial","family","hibernation_torpor","adult_mass_g","det_seed","det_diet_breadth_n"]
           dietfields=[k for k in raw[0] if k.startswith("det_")]
           wanted=list(dict.fromkeys(fields+dietfields))
           assert all(k in raw[0] for k in fields)
           rows=[]
           for x in j:
-              r=names[x["combine_name"]]
+              ix=names[norm(x["source_name"])]
+              assert len(ix)==1,(x["source_name"],len(ix))
+              r=raw[next(iter(ix))]
+              assert r["iucn2020_binomial"]==x["combine_name"]
               assert r["family"]==x["family"] and r["hibernation_torpor"]==x["hibernation_torpor"] and r["adult_mass_g"]==x["adult_mass_g"]
               rows.append({"source_name":x["source_name"],"strategy":x["label"],**{k:r[k] for k in wanted}})
           with (out/"traits.csv").open("w",newline="",encoding="utf8") as f:
