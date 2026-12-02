@@ -1,0 +1,64 @@
+name: Rodent scarcity strategy phylogeny source gate V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-scarcity-strategy-source-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-source-v1
+          run-id: 46273616274
+          github-token: ${{ github.token }}
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          name: rodent-hoarding-table-audit
+          run-id: 46273831490
+          github-token: ${{ github.token }}
+          path: audit
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv, pathlib, collections as C, json, hashlib, urllib.request as u
+          out=pathlib.Path("build")
+          p=next(pathlib.Path("source").glob("27703263_*"))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="14ace2dff03b71c20dc923a9eb293aaadc29934e21c6f11fa30d1b70e5abab92"
+          raw=list(csv.DictReader(p.open(encoding="utf-8-sig",newline="")))
+          j=list(csv.DictReader(open("audit/table_1_exact_join.csv",encoding="utf8")))
+          assert len(j)==166
+          names={r["iucn2020_binomial"]:r for r in raw if r["order"]=="Rodentia"}
+          assert len(names)==sum(r["order"]=="Rodentia" for r in raw)
+          fields=["iucn2020_binomial","phylacine_binomial","family","hibernation_torpor","adult_mass_g","det_seed","det_diet_breadth_n"]
+          dietfields=[k for k in raw[0] if k.startswith("det_")]
+          wanted=list(dict.fromkeys(fields+dietfields))
+          assert all(k in raw[0] for k in fields)
+          rows=[]
+          for x in j:
+              r=names[x["combine_name"]]
+              assert r["family"]==x["family"] and r["hibernation_torpor"]==x["hibernation_torpor"] and r["adult_mass_g"]==x["adult_mass_g"]
+              rows.append({"source_name":x["source_name"],"strategy":x["label"],**{k:r[k] for k in wanted}})
+          with (out/"traits.csv").open("w",newline="",encoding="utf8") as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+          rep={"n":len(rows),"diet_fields":dietfields,"inventories":{k:dict(C.Counter(r[k] for r in rows)) for k in ["strategy","hibernation_torpor","det_diet_breadth_n","det_seed"]},"complete_all":sum(all(r[k] not in ("","NA","NaN") for k in ["hibernation_torpor","det_diet_breadth_n","adult_mass_g","det_seed","phylacine_binomial"]) for r in rows),"phylogeny":{"asset":422772195,"status":"STOP"}}
+          try:
+              url="https://github.com/daijiang/megatrees/releases/download/large_multiPhylo/tree_mammal_n100_phylacine.rda"
+              with u.urlopen(url,timeout=40) as f:b=f.read(7_000_001)
+              h=hashlib.sha256(b).hexdigest()
+              assert len(b)==6027416 and h=="2b233eefc3054f8489feedccb8ec1cbd982fb32336909fc13000031250b46efe"
+              (out/"tree_mammal_n100_phylacine.rda").write_bytes(b)
+              rep["phylogeny"].update(status="GO",sha256=h,bytes=len(b))
+          except Exception as e:rep["phylogeny"]["error"]=str(e)
+          (out/"receipt.json").write_text(json.dumps(rep,indent=2));print(json.dumps(rep,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scarcity-strategy-source-v1
+          path: build/
+          if-no-files-found: error
