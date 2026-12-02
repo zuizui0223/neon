@@ -1,0 +1,33 @@
+name: Rodent scarcity strategy phylogenetic test V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-scarcity-strategy-pgls-v1.yml','analysis/neon_scarcity_strategy_pgls_v1.R']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: scarcity-strategy-source-v1
+          run-id: 46786000914
+          github-token: ${{ github.token }}
+          path: input
+      - run: |
+          echo '2b233eefc3054f8489feedccb8ec1cbd982fb32336909fc13000031250b46efe  input/tree_mammal_n100_phylacine.rda' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-ape
+      - run: |
+          mkdir -p build
+          Rscript analysis/neon_scarcity_strategy_pgls_v1.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scarcity-strategy-pgls-v1
+          path: build/
+          if-no-files-found: warn
