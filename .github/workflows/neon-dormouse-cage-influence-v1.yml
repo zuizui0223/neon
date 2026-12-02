@@ -1,0 +1,50 @@
+name: Dormouse cage influence audit V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-dormouse-cage-influence-v1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dormouse-huddling-cage-v1
+          run-id: 46813671741
+          github-token: ${{ github.token }}
+          path: input
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import csv,json,pathlib,statistics as st,collections as C,itertools
+          r=list(csv.DictReader(open("input/primary_cages.csv")))
+          assert len(r)==32 and len({x["cage"] for x in r})==32
+          assert all(int(x["n_missing"])==0 for x in r)
+          def contrast(rows,sex):
+              v=C.defaultdict(list)
+              for x in rows:
+                  if x["sex"]==sex:v[x["housing"],x["food"]].append(float(x["mean_observed"]))
+              return st.mean(v["single","IF"])-st.mean(v["single","AL"])-st.mean(v["huddling","IF"])+st.mean(v["huddling","AL"])
+          out={}
+          for s,expected in [("F",-1.6814814797361088),("M",20.116666665874998)]:
+              obs=contrast(r,s);assert abs(obs-expected)<1e-9
+              z=[x for x in r if x["sex"]==s];v=[contrast([y for y in r if y["cage"]!=x["cage"]],s) for x in z]
+              cells=C.defaultdict(list)
+              for x in z:cells[x["housing"],x["food"]].append(x)
+              h0,h1=cells["huddling","AL"],cells["huddling","IF"]
+              # All choices of one surviving cage from each grouped treatment,
+              # holding all single-cage data fixed.
+              q=[contrast([x for x in r if x["cage"] not in {a["cage"],b["cage"]}],s) for a,b in itertools.product(h0,h1)]
+              out[s]={"full":obs,"loo_n":len(v),"loo_range":[min(v),max(v)],"loo_positive":sum(x>0 for x in v),"one_grouped_cage_each_n":len(q),"one_grouped_cage_each_range":[min(q),max(q)],"one_grouped_cage_each_positive":sum(x>0 for x in q)}
+          rep={"scope":"Influence diagnostics of same 2018 study and primary weeks 6-8, not uncertainty intervals or independent replication. Grouped cells only two cages each.","results":out}
+          pathlib.Path("build/receipt.json").write_text(json.dumps(rep,indent=2));print("RECEIPT "+json.dumps(rep))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dormouse-cage-influence-v1
+          path: build/
+          if-no-files-found: error
