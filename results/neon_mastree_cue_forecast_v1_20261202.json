@@ -1,0 +1,2680 @@
+{
+  "scope": "Exploratory one-year-ahead forecast of low relative reproductive crop, not measured resource access, physiology, learned anticipation or future animal survival. Same 83 pairs (22 plant species, 26 sites, 8 Study_IDs), US-dominant. Pair roster selected retrospectively based on complete series; prediction scaling and fits use only past data. Source group is not guaranteed independent project. Unequal sample times and shared species/site; no independent replicate p-values. Local history is crop proxy; no fixed annual actual animal demand. No adaptive behavior simulation unless forecast gate passes.",
+  "source_sha256": "218790c1cbc2bfad684b56a96be0228d17037c257842582f8a6a7e62f86c1ea9",
+  "n_candidate_origins": 1650,
+  "n_source_year_folds": 133,
+  "primary": {
+    "threshold": 0.75,
+    "lambda": 0.1,
+    "n_rows": 1325,
+    "n_studies": 8,
+    "n_sites": 26,
+    "n_pairs": 83,
+    "n_origins": 33,
+    "first_origin": 1989,
+    "last_origin": 2021,
+    "positive_events": 672,
+    "scores": {
+      "study_equal": {
+        "local_clim": {
+          "brier": 0.24405446585016063,
+          "logloss": 0.6821402939493676
+        },
+        "pooled_clim": {
+          "brier": 0.28618152871792113,
+          "logloss": 0.7785311510468048
+        },
+        "level": {
+          "brier": 0.28974087211742805,
+          "logloss": 0.7884504348594285
+        },
+        "level_trend": {
+          "brier": 0.28436614141370425,
+          "logloss": 0.7723131538024393
+        }
+      },
+      "site_equal": {
+        "local_clim": {
+          "brier": 0.2526717314552607,
+          "logloss": 0.7004630511049267
+        },
+        "pooled_clim": {
+          "brier": 0.28691485656135046,
+          "logloss": 0.7796617006391509
+        },
+        "level": {
+          "brier": 0.2889828126894765,
+          "logloss": 0.7864279708100382
+        },
+        "level_trend": {
+          "brier": 0.2838682580411802,
+          "logloss": 0.7708611834915945
+        }
+      },
+      "pair_equal": {
+        "local_clim": {
+          "brier": 0.24447718461159054,
+          "logloss": 0.6827266347221738
+        },
+        "pooled_clim": {
+          "brier": 0.3111752581886484,
+          "logloss": 0.8373439529350419
+        },
+        "level": {
+          "brier": 0.3146035311855526,
+          "logloss": 0.8490435219034524
+        },
+        "level_trend": {
+          "brier": 0.30456791542586126,
+          "logloss": 0.8185974290147492
+        }
+      },
+      "row_equal": {
+        "local_clim": {
+          "brier": 0.2545017585644722,
+          "logloss": 0.703346332782931
+        },
+        "pooled_clim": {
+          "brier": 0.25830670549623463,
+          "logloss": 0.7124100051555727
+        },
+        "level": {
+          "brier": 0.2587633993692228,
+          "logloss": 0.713452485979596
+        },
+        "level_trend": {
+          "brier": 0.2582628203944092,
+          "logloss": 0.7121546266690401
+        }
+      },
+      "by_study": {
+        "D00009": {
+          "n": 135,
+          "years": 15,
+          "scores": {
+            "local_clim": {
+              "brier": 0.23908853095549124,
+              "logloss": 0.6726557672414676
+            },
+            "pooled_clim": {
+              "brier": 0.2576520367026592,
+              "logloss": 0.7081519867222824
+            },
+            "level": {
+              "brier": 0.2519470454752982,
+              "logloss": 0.6959325236425186
+            },
+            "level_trend": {
+              "brier": 0.247696767389166,
+              "logloss": 0.6873367808781181
+            }
+          }
+        },
+        "D06205": {
+          "n": 33,
+          "years": 11,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2595997746018255,
+              "logloss": 0.7169684414075186
+            },
+            "pooled_clim": {
+              "brier": 0.2500292309012182,
+              "logloss": 0.6932072486628307
+            },
+            "level": {
+              "brier": 0.24120656151355224,
+              "logloss": 0.6755363762377576
+            },
+            "level_trend": {
+              "brier": 0.2453666178384146,
+              "logloss": 0.6838366896619231
+            }
+          }
+        },
+        "M00058": {
+          "n": 15,
+          "years": 15,
+          "scores": {
+            "local_clim": {
+              "brier": 0.24015319732442372,
+              "logloss": 0.6730826636098217
+            },
+            "pooled_clim": {
+              "brier": 0.29037689151651913,
+              "logloss": 0.7751946389061899
+            },
+            "level": {
+              "brier": 0.29614118006319745,
+              "logloss": 0.7896630753092746
+            },
+            "level_trend": {
+              "brier": 0.29799185805659956,
+              "logloss": 0.7975631814199572
+            }
+          }
+        },
+        "M01003": {
+          "n": 25,
+          "years": 25,
+          "scores": {
+            "local_clim": {
+              "brier": 0.23981160165996518,
+              "logloss": 0.6728960879072542
+            },
+            "pooled_clim": {
+              "brier": 0.2443003122482019,
+              "logloss": 0.6839032585602549
+            },
+            "level": {
+              "brier": 0.2439129313464251,
+              "logloss": 0.6827944530164264
+            },
+            "level_trend": {
+              "brier": 0.24206540194093562,
+              "logloss": 0.6791552009002859
+            }
+          }
+        },
+        "P05001": {
+          "n": 18,
+          "years": 1,
+          "scores": {
+            "local_clim": {
+              "brier": 0.20178880532853083,
+              "logloss": 0.5936368502908483
+            },
+            "pooled_clim": {
+              "brier": 0.5076849122529438,
+              "logloss": 1.3045597877371407
+            },
+            "level": {
+              "brier": 0.523604045597589,
+              "logloss": 1.358803522338055
+            },
+            "level_trend": {
+              "brier": 0.4770102271484277,
+              "logloss": 1.2165037938952519
+            }
+          }
+        },
+        "P05039": {
+          "n": 13,
+          "years": 13,
+          "scores": {
+            "local_clim": {
+              "brier": 0.26181653909653796,
+              "logloss": 0.7170240343088695
+            },
+            "pooled_clim": {
+              "brier": 0.21138217752146551,
+              "logloss": 0.6165589975024713
+            },
+            "level": {
+              "brier": 0.24101083768118509,
+              "logloss": 0.6734939044832428
+            },
+            "level_trend": {
+              "brier": 0.24686871486230944,
+              "logloss": 0.6879694769082972
+            }
+          }
+        },
+        "P05092": {
+          "n": 1032,
+          "years": 31,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2668650956876609,
+              "logloss": 0.7303019686674657
+            },
+            "pooled_clim": {
+              "brier": 0.2601492385145709,
+              "logloss": 0.7159112083612896
+            },
+            "level": {
+              "brier": 0.26050474163771703,
+              "logloss": 0.7168301497351733
+            },
+            "level_trend": {
+              "brier": 0.2613962434060332,
+              "logloss": 0.7188208016977451
+            }
+          }
+        },
+        "P05093": {
+          "n": 54,
+          "years": 22,
+          "scores": {
+            "local_clim": {
+              "brier": 0.24331218214684935,
+              "logloss": 0.6805565381616949
+            },
+            "pooled_clim": {
+              "brier": 0.2678774300857898,
+              "logloss": 0.7307620819219783
+            },
+            "level": {
+              "brier": 0.25959963362446,
+              "logloss": 0.7145494741129794
+            },
+            "level_trend": {
+              "brier": 0.25653330066774827,
+              "logloss": 0.7073193050579369
+            }
+          }
+        }
+      }
+    },
+    "skill_brier": 0.018550129515540026,
+    "skill_logloss": 0.02046708371702055,
+    "study_wins_brier": 4,
+    "study_wins_logloss": 4,
+    "coefficient_trend_median": 0.10042413802215826
+  },
+  "sensitivity": [
+    {
+      "threshold": 0.5,
+      "lambda": 0.03,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 472,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2168791821934743,
+            "logloss": 0.6238639197469603
+          },
+          "pooled_clim": {
+            "brier": 0.27137507354607027,
+            "logloss": 0.7436489922936438
+          },
+          "level": {
+            "brier": 0.27824865616350614,
+            "logloss": 0.76555541522412
+          },
+          "level_trend": {
+            "brier": 0.2630270708474607,
+            "logloss": 0.7281443550368436
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.22036991364606878,
+            "logloss": 0.6328283641723998
+          },
+          "pooled_clim": {
+            "brier": 0.26295845577563565,
+            "logloss": 0.7245423904953447
+          },
+          "level": {
+            "brier": 0.26853221980230124,
+            "logloss": 0.7431615934836088
+          },
+          "level_trend": {
+            "brier": 0.25554750331076403,
+            "logloss": 0.7106373985974206
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.20861070625694722,
+            "logloss": 0.604780461780659
+          },
+          "pooled_clim": {
+            "brier": 0.2914941722806157,
+            "logloss": 0.787134246020492
+          },
+          "level": {
+            "brier": 0.3002439670436028,
+            "logloss": 0.8175346883101627
+          },
+          "level_trend": {
+            "brier": 0.2755784789123421,
+            "logloss": 0.755224915547318
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.2308784714065435,
+            "logloss": 0.6553333282609055
+          },
+          "pooled_clim": {
+            "brier": 0.23762637004891993,
+            "logloss": 0.6705951190326828
+          },
+          "level": {
+            "brier": 0.238069139810144,
+            "logloss": 0.6718781390714987
+          },
+          "level_trend": {
+            "brier": 0.23822297305820736,
+            "logloss": 0.6720992718977062
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.26649313442888184,
+                "logloss": 0.7300253964229607
+              },
+              "pooled_clim": {
+                "brier": 0.278058262509185,
+                "logloss": 0.7511124445912111
+              },
+              "level": {
+                "brier": 0.27363697391837416,
+                "logloss": 0.741144758506783
+              },
+              "level_trend": {
+                "brier": 0.27735665928282743,
+                "logloss": 0.7498582640888739
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2617773920109854,
+                "logloss": 0.7219735467883582
+              },
+              "pooled_clim": {
+                "brier": 0.2613591775542521,
+                "logloss": 0.7166653746011376
+              },
+              "level": {
+                "brier": 0.24969489787597907,
+                "logloss": 0.6919216364060635
+              },
+              "level_trend": {
+                "brier": 0.2576546966453761,
+                "logloss": 0.7098027591263827
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2482483258501453,
+                "logloss": 0.6894957537876647
+              },
+              "pooled_clim": {
+                "brier": 0.29089294986398345,
+                "logloss": 0.7748909556980526
+              },
+              "level": {
+                "brier": 0.28289988853751563,
+                "logloss": 0.7649643309824616
+              },
+              "level_trend": {
+                "brier": 0.2792869490949187,
+                "logloss": 0.7579625517594466
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2175552393903643,
+                "logloss": 0.627956217444579
+              },
+              "pooled_clim": {
+                "brier": 0.20434659466546767,
+                "logloss": 0.6029913912225064
+              },
+              "level": {
+                "brier": 0.225892045483818,
+                "logloss": 0.6497739781261356
+              },
+              "level_trend": {
+                "brier": 0.217773627028906,
+                "logloss": 0.6335834207377743
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.1151861888845646,
+                "logloss": 0.39161542474991495
+              },
+              "pooled_clim": {
+                "brier": 0.4885915747003676,
+                "logloss": 1.2161888305597917
+              },
+              "level": {
+                "brier": 0.530837951306215,
+                "logloss": 1.3607861064558158
+              },
+              "level_trend": {
+                "brier": 0.41102406829340626,
+                "logloss": 1.058810926443191
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.15705944090116516,
+                "logloss": 0.4997854447931034
+              },
+              "pooled_clim": {
+                "brier": 0.1763126514200489,
+                "logloss": 0.5487124483417783
+              },
+              "level": {
+                "brier": 0.2000542488368475,
+                "logloss": 0.5939285958833012
+              },
+              "level_trend": {
+                "brier": 0.2016872925089632,
+                "logloss": 0.6026176606206638
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23105398536855798,
+                "logloss": 0.6591611926779295
+              },
+              "pooled_clim": {
+                "brier": 0.2241454576711137,
+                "logloss": 0.6404690504932745
+              },
+              "level": {
+                "brier": 0.22521550613383945,
+                "logloss": 0.6434251682352263
+              },
+              "level_trend": {
+                "brier": 0.22641879837537457,
+                "logloss": 0.6463688147644653
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2376597507131298,
+                "logloss": 0.6708983813111722
+              },
+              "pooled_clim": {
+                "brier": 0.24729391998414255,
+                "logloss": 0.6981614428413956
+              },
+              "level": {
+                "brier": 0.23775773721546054,
+                "logloss": 0.6784987471971724
+              },
+              "level_trend": {
+                "brier": 0.23301447554991453,
+                "logloss": 0.6661504427539512
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.05470497333543578,
+      "skill_logloss": 0.04886786696731038,
+      "study_wins_brier": 4,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.034177839980456134
+    },
+    {
+      "threshold": 0.5,
+      "lambda": 0.1,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 472,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2168791821934743,
+            "logloss": 0.6238639197469603
+          },
+          "pooled_clim": {
+            "brier": 0.27137507354607027,
+            "logloss": 0.7436489922936438
+          },
+          "level": {
+            "brier": 0.27627933800406423,
+            "logloss": 0.7589337136296967
+          },
+          "level_trend": {
+            "brier": 0.2681963950160913,
+            "logloss": 0.7377467923931915
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.22036991364606878,
+            "logloss": 0.6328283641723998
+          },
+          "pooled_clim": {
+            "brier": 0.26295845577563565,
+            "logloss": 0.7245423904953447
+          },
+          "level": {
+            "brier": 0.26707409681801525,
+            "logloss": 0.7376944916747075
+          },
+          "level_trend": {
+            "brier": 0.2602909137997112,
+            "logloss": 0.7195974166743371
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.20861070625694722,
+            "logloss": 0.604780461780659
+          },
+          "pooled_clim": {
+            "brier": 0.2914941722806157,
+            "logloss": 0.787134246020492
+          },
+          "level": {
+            "brier": 0.2982392003246779,
+            "logloss": 0.8091373817783373
+          },
+          "level_trend": {
+            "brier": 0.2852879304197529,
+            "logloss": 0.7744254261708245
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.2308784714065435,
+            "logloss": 0.6553333282609055
+          },
+          "pooled_clim": {
+            "brier": 0.23762637004891993,
+            "logloss": 0.6705951190326828
+          },
+          "level": {
+            "brier": 0.2377651833656859,
+            "logloss": 0.6708928241948581
+          },
+          "level_trend": {
+            "brier": 0.23779511270972858,
+            "logloss": 0.6707706132831671
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.26649313442888184,
+                "logloss": 0.7300253964229607
+              },
+              "pooled_clim": {
+                "brier": 0.278058262509185,
+                "logloss": 0.7511124445912111
+              },
+              "level": {
+                "brier": 0.2743996102855511,
+                "logloss": 0.7428159348622524
+              },
+              "level_trend": {
+                "brier": 0.27423590028251194,
+                "logloss": 0.7427144740225909
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2617773920109854,
+                "logloss": 0.7219735467883582
+              },
+              "pooled_clim": {
+                "brier": 0.2613591775542521,
+                "logloss": 0.7166653746011376
+              },
+              "level": {
+                "brier": 0.25200880324570835,
+                "logloss": 0.696793895155025
+              },
+              "level_trend": {
+                "brier": 0.25616756517792044,
+                "logloss": 0.706186654606612
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2482483258501453,
+                "logloss": 0.6894957537876647
+              },
+              "pooled_clim": {
+                "brier": 0.29089294986398345,
+                "logloss": 0.7748909556980526
+              },
+              "level": {
+                "brier": 0.28373398782923587,
+                "logloss": 0.7643684547513417
+              },
+              "level_trend": {
+                "brier": 0.280462156092644,
+                "logloss": 0.7587883929730075
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2175552393903643,
+                "logloss": 0.627956217444579
+              },
+              "pooled_clim": {
+                "brier": 0.20434659466546767,
+                "logloss": 0.6029913912225064
+              },
+              "level": {
+                "brier": 0.21934648342037655,
+                "logloss": 0.6360390743107807
+              },
+              "level_trend": {
+                "brier": 0.2164098489631652,
+                "logloss": 0.630086192146758
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.1151861888845646,
+                "logloss": 0.39161542474991495
+              },
+              "pooled_clim": {
+                "brier": 0.4885915747003676,
+                "logloss": 1.2161888305597917
+              },
+              "level": {
+                "brier": 0.5220364026712585,
+                "logloss": 1.3235491259414378
+              },
+              "level_trend": {
+                "brier": 0.45958917567263274,
+                "logloss": 1.1568213096826083
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.15705944090116516,
+                "logloss": 0.4997854447931034
+              },
+              "pooled_clim": {
+                "brier": 0.1763126514200489,
+                "logloss": 0.5487124483417783
+              },
+              "level": {
+                "brier": 0.19442964980528987,
+                "logloss": 0.5838241737381749
+              },
+              "level_trend": {
+                "brier": 0.19742127501731638,
+                "logloss": 0.5913113969667446
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23105398536855798,
+                "logloss": 0.6591611926779295
+              },
+              "pooled_clim": {
+                "brier": 0.2241454576711137,
+                "logloss": 0.6404690504932745
+              },
+              "level": {
+                "brier": 0.22476999421254634,
+                "logloss": 0.6421039031933755
+              },
+              "level_trend": {
+                "brier": 0.22576115493766183,
+                "logloss": 0.6444861948534023
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2376597507131298,
+                "logloss": 0.6708983813111722
+              },
+              "pooled_clim": {
+                "brier": 0.24729391998414255,
+                "logloss": 0.6981614428413956
+              },
+              "level": {
+                "brier": 0.2395097725625468,
+                "logloss": 0.6819751470851847
+              },
+              "level_trend": {
+                "brier": 0.23552408398487715,
+                "logloss": 0.6715797238938098
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.029256415070221475,
+      "skill_logloss": 0.02791669530027341,
+      "study_wins_brier": 5,
+      "study_wins_logloss": 5,
+      "coefficient_trend_median": 0.033865892011517074
+    },
+    {
+      "threshold": 0.5,
+      "lambda": 0.3,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 472,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2168791821934743,
+            "logloss": 0.6238639197469603
+          },
+          "pooled_clim": {
+            "brier": 0.27137507354607027,
+            "logloss": 0.7436489922936438
+          },
+          "level": {
+            "brier": 0.27417624538090096,
+            "logloss": 0.7520075394559991
+          },
+          "level_trend": {
+            "brier": 0.271156701967912,
+            "logloss": 0.7439979628003235
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.22036991364606878,
+            "logloss": 0.6328283641723998
+          },
+          "pooled_clim": {
+            "brier": 0.26295845577563565,
+            "logloss": 0.7245423904953447
+          },
+          "level": {
+            "brier": 0.265417278176679,
+            "logloss": 0.7318585550236043
+          },
+          "level_trend": {
+            "brier": 0.26303126077745115,
+            "logloss": 0.7254176978776402
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.20861070625694722,
+            "logloss": 0.604780461780659
+          },
+          "pooled_clim": {
+            "brier": 0.2914941722806157,
+            "logloss": 0.787134246020492
+          },
+          "level": {
+            "brier": 0.29578432138243693,
+            "logloss": 0.7998771121327635
+          },
+          "level_trend": {
+            "brier": 0.2911992376130939,
+            "logloss": 0.7874080062948481
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.2308784714065435,
+            "logloss": 0.6553333282609055
+          },
+          "pooled_clim": {
+            "brier": 0.23762637004891993,
+            "logloss": 0.6705951190326828
+          },
+          "level": {
+            "brier": 0.23756234091788528,
+            "logloss": 0.670294564356004
+          },
+          "level_trend": {
+            "brier": 0.23754033143419753,
+            "logloss": 0.6702275776689723
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.26649313442888184,
+                "logloss": 0.7300253964229607
+              },
+              "pooled_clim": {
+                "brier": 0.278058262509185,
+                "logloss": 0.7511124445912111
+              },
+              "level": {
+                "brier": 0.27562975966211634,
+                "logloss": 0.7455538834729674
+              },
+              "level_trend": {
+                "brier": 0.27374021497074563,
+                "logloss": 0.7415470098280815
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2617773920109854,
+                "logloss": 0.7219735467883582
+              },
+              "pooled_clim": {
+                "brier": 0.2613591775542521,
+                "logloss": 0.7166653746011376
+              },
+              "level": {
+                "brier": 0.2554015031220966,
+                "logloss": 0.7039658695934222
+              },
+              "level_trend": {
+                "brier": 0.25649038423197373,
+                "logloss": 0.7065246627246367
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2482483258501453,
+                "logloss": 0.6894957537876647
+              },
+              "pooled_clim": {
+                "brier": 0.29089294986398345,
+                "logloss": 0.7748909556980526
+              },
+              "level": {
+                "brier": 0.2857472949110122,
+                "logloss": 0.7661968524187217
+              },
+              "level_trend": {
+                "brier": 0.2827624726760671,
+                "logloss": 0.7611999534967344
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2175552393903643,
+                "logloss": 0.627956217444579
+              },
+              "pooled_clim": {
+                "brier": 0.20434659466546767,
+                "logloss": 0.6029913912225064
+              },
+              "level": {
+                "brier": 0.21246079643863758,
+                "logloss": 0.6212741947113432
+              },
+              "level_trend": {
+                "brier": 0.21270645482885203,
+                "logloss": 0.6217831797440683
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.1151861888845646,
+                "logloss": 0.39161542474991495
+              },
+              "pooled_clim": {
+                "brier": 0.4885915747003676,
+                "logloss": 1.2161888305597917
+              },
+              "level": {
+                "brier": 0.5105030420959864,
+                "logloss": 1.2804298073900087
+              },
+              "level_trend": {
+                "brier": 0.48881998730956655,
+                "logloss": 1.221302589789501
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.15705944090116516,
+                "logloss": 0.4997854447931034
+              },
+              "pooled_clim": {
+                "brier": 0.1763126514200489,
+                "logloss": 0.5487124483417783
+              },
+              "level": {
+                "brier": 0.1870959219955978,
+                "logloss": 0.5701549553264893
+              },
+              "level_trend": {
+                "brier": 0.19054750788982153,
+                "logloss": 0.577151545712395
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23105398536855798,
+                "logloss": 0.6591611926779295
+              },
+              "pooled_clim": {
+                "brier": 0.2241454576711137,
+                "logloss": 0.6404690504932745
+              },
+              "level": {
+                "brier": 0.22435157988537563,
+                "logloss": 0.6409526976785166
+              },
+              "level_trend": {
+                "brier": 0.22503127170724882,
+                "logloss": 0.642622852947231
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2376597507131298,
+                "logloss": 0.6708983813111722
+              },
+              "pooled_clim": {
+                "brier": 0.24729391998414255,
+                "logloss": 0.6981614428413956
+              },
+              "level": {
+                "brier": 0.24222006493638423,
+                "logloss": 0.6875320550565239
+              },
+              "level_trend": {
+                "brier": 0.2391553221290221,
+                "logloss": 0.6798519081599419
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.01101314743293702,
+      "skill_logloss": 0.010650926001978256,
+      "study_wins_brier": 4,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.032733480304706145
+    },
+    {
+      "threshold": 0.75,
+      "lambda": 0.03,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 672,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.24405446585016063,
+            "logloss": 0.6821402939493676
+          },
+          "pooled_clim": {
+            "brier": 0.28618152871792113,
+            "logloss": 0.7785311510468048
+          },
+          "level": {
+            "brier": 0.2912599947911162,
+            "logloss": 0.7925835100354497
+          },
+          "level_trend": {
+            "brier": 0.2807628535242812,
+            "logloss": 0.763178425340254
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.2526717314552607,
+            "logloss": 0.7004630511049267
+          },
+          "pooled_clim": {
+            "brier": 0.28691485656135046,
+            "logloss": 0.7796617006391509
+          },
+          "level": {
+            "brier": 0.28992882023839417,
+            "logloss": 0.789377242281452
+          },
+          "level_trend": {
+            "brier": 0.27994258959273005,
+            "logloss": 0.7609234249524293
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.24447718461159054,
+            "logloss": 0.6827266347221738
+          },
+          "pooled_clim": {
+            "brier": 0.3111752581886484,
+            "logloss": 0.8373439529350419
+          },
+          "level": {
+            "brier": 0.3157384854431774,
+            "logloss": 0.8530765102305697
+          },
+          "level_trend": {
+            "brier": 0.2966485127352241,
+            "logloss": 0.7986230648904822
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.2545017585644722,
+            "logloss": 0.703346332782931
+          },
+          "pooled_clim": {
+            "brier": 0.25830670549623463,
+            "logloss": 0.7124100051555727
+          },
+          "level": {
+            "brier": 0.2593180531958685,
+            "logloss": 0.71489194681511
+          },
+          "level_trend": {
+            "brier": 0.2582332559405989,
+            "logloss": 0.7119821505563206
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23908853095549124,
+                "logloss": 0.6726557672414676
+              },
+              "pooled_clim": {
+                "brier": 0.2576520367026592,
+                "logloss": 0.7081519867222824
+              },
+              "level": {
+                "brier": 0.25083103999861905,
+                "logloss": 0.6933885394667871
+              },
+              "level_trend": {
+                "brier": 0.24718093979516254,
+                "logloss": 0.6860453444213882
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2595997746018255,
+                "logloss": 0.7169684414075186
+              },
+              "pooled_clim": {
+                "brier": 0.2500292309012182,
+                "logloss": 0.6932072486628307
+              },
+              "level": {
+                "brier": 0.23912670506354555,
+                "logloss": 0.671362091770706
+              },
+              "level_trend": {
+                "brier": 0.24898097870949523,
+                "logloss": 0.6911538258016566
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.24015319732442372,
+                "logloss": 0.6730826636098217
+              },
+              "pooled_clim": {
+                "brier": 0.29037689151651913,
+                "logloss": 0.7751946389061899
+              },
+              "level": {
+                "brier": 0.2988784337922885,
+                "logloss": 0.7968896128269688
+              },
+              "level_trend": {
+                "brier": 0.3023933991065958,
+                "logloss": 0.8108032425134555
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23981160165996518,
+                "logloss": 0.6728960879072542
+              },
+              "pooled_clim": {
+                "brier": 0.2443003122482019,
+                "logloss": 0.6839032585602549
+              },
+              "level": {
+                "brier": 0.24522344064089074,
+                "logloss": 0.6850117125499933
+              },
+              "level_trend": {
+                "brier": 0.24103028041700603,
+                "logloss": 0.6771351867460965
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.20178880532853083,
+                "logloss": 0.5936368502908483
+              },
+              "pooled_clim": {
+                "brier": 0.5076849122529438,
+                "logloss": 1.3045597877371407
+              },
+              "level": {
+                "brier": 0.5272223311164301,
+                "logloss": 1.3732047266293648
+              },
+              "level_trend": {
+                "brier": 0.43853078134917467,
+                "logloss": 1.1197854641604192
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.26181653909653796,
+                "logloss": 0.7170240343088695
+              },
+              "pooled_clim": {
+                "brier": 0.21138217752146551,
+                "logloss": 0.6165589975024713
+              },
+              "level": {
+                "brier": 0.24985954469566182,
+                "logloss": 0.6911965044314622
+              },
+              "level_trend": {
+                "brier": 0.25190506888735875,
+                "logloss": 0.698521409234384
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2668650956876609,
+                "logloss": 0.7303019686674657
+              },
+              "pooled_clim": {
+                "brier": 0.2601492385145709,
+                "logloss": 0.7159112083612896
+              },
+              "level": {
+                "brier": 0.2610381523457932,
+                "logloss": 0.7182607238006674
+              },
+              "level_trend": {
+                "brier": 0.26174574171786796,
+                "logloss": 0.7196143700110259
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.24331218214684935,
+                "logloss": 0.6805565381616949
+              },
+              "pooled_clim": {
+                "brier": 0.2678774300857898,
+                "logloss": 0.7307620819219783
+              },
+              "level": {
+                "brier": 0.2579003106756996,
+                "logloss": 0.7113541688076467
+              },
+              "level_trend": {
+                "brier": 0.2543356382115879,
+                "logloss": 0.7023685598336068
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.03604044995730793,
+      "skill_logloss": 0.037100298357053196,
+      "study_wins_brier": 4,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.12338259792272266
+    },
+    {
+      "threshold": 0.75,
+      "lambda": 0.3,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 672,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.24405446585016063,
+            "logloss": 0.6821402939493676
+          },
+          "pooled_clim": {
+            "brier": 0.28618152871792113,
+            "logloss": 0.7785311510468048
+          },
+          "level": {
+            "brier": 0.28819371998354326,
+            "logloss": 0.784330623464492
+          },
+          "level_trend": {
+            "brier": 0.28599639477214406,
+            "logloss": 0.7776016140983237
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.2526717314552607,
+            "logloss": 0.7004630511049267
+          },
+          "pooled_clim": {
+            "brier": 0.28691485656135046,
+            "logloss": 0.7796617006391509
+          },
+          "level": {
+            "brier": 0.28810245194487466,
+            "logloss": 0.7836806114896843
+          },
+          "level_trend": {
+            "brier": 0.2860114334523275,
+            "logloss": 0.777199800472041
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.24447718461159054,
+            "logloss": 0.6827266347221738
+          },
+          "pooled_clim": {
+            "brier": 0.3111752581886484,
+            "logloss": 0.8373439529350419
+          },
+          "level": {
+            "brier": 0.3134665273027305,
+            "logloss": 0.8450570046386355
+          },
+          "level_trend": {
+            "brier": 0.3092904320754048,
+            "logloss": 0.8321162444743687
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.2545017585644722,
+            "logloss": 0.703346332782931
+          },
+          "pooled_clim": {
+            "brier": 0.25830670549623463,
+            "logloss": 0.7124100051555727
+          },
+          "level": {
+            "brier": 0.25832895907309256,
+            "logloss": 0.7123980831130259
+          },
+          "level_trend": {
+            "brier": 0.2580593963211441,
+            "logloss": 0.7118524104209101
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23908853095549124,
+                "logloss": 0.6726557672414676
+              },
+              "pooled_clim": {
+                "brier": 0.2576520367026592,
+                "logloss": 0.7081519867222824
+              },
+              "level": {
+                "brier": 0.2537839956392293,
+                "logloss": 0.6999639827541057
+              },
+              "level_trend": {
+                "brier": 0.2498081975186393,
+                "logloss": 0.6919045526798024
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2595997746018255,
+                "logloss": 0.7169684414075186
+              },
+              "pooled_clim": {
+                "brier": 0.2500292309012182,
+                "logloss": 0.6932072486628307
+              },
+              "level": {
+                "brier": 0.24431942901792755,
+                "logloss": 0.681775689068953
+              },
+              "level_trend": {
+                "brier": 0.24451282530253016,
+                "logloss": 0.682136663524403
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.24015319732442372,
+                "logloss": 0.6730826636098217
+              },
+              "pooled_clim": {
+                "brier": 0.29037689151651913,
+                "logloss": 0.7751946389061899
+              },
+              "level": {
+                "brier": 0.2931798075625309,
+                "logloss": 0.7820743688201466
+              },
+              "level_trend": {
+                "brier": 0.29395998550097757,
+                "logloss": 0.7861105585093725
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.23981160165996518,
+                "logloss": 0.6728960879072542
+              },
+              "pooled_clim": {
+                "brier": 0.2443003122482019,
+                "logloss": 0.6839032585602549
+              },
+              "level": {
+                "brier": 0.24316209237991326,
+                "logloss": 0.6814968245802829
+              },
+              "level_trend": {
+                "brier": 0.24215824778002673,
+                "logloss": 0.6796013265532558
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.20178880532853083,
+                "logloss": 0.5936368502908483
+              },
+              "pooled_clim": {
+                "brier": 0.5076849122529438,
+                "logloss": 1.3045597877371407
+              },
+              "level": {
+                "brier": 0.5194045787525986,
+                "logloss": 1.3430135163336345
+              },
+              "level_trend": {
+                "brier": 0.5005142140907377,
+                "logloss": 1.283081079065602
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.26181653909653796,
+                "logloss": 0.7170240343088695
+              },
+              "pooled_clim": {
+                "brier": 0.21138217752146551,
+                "logloss": 0.6165589975024713
+              },
+              "level": {
+                "brier": 0.22927309418364122,
+                "logloss": 0.6507390272157046
+              },
+              "level_trend": {
+                "brier": 0.23650580018900333,
+                "logloss": 0.666471125544198
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2668650956876609,
+                "logloss": 0.7303019686674657
+              },
+              "pooled_clim": {
+                "brier": 0.2601492385145709,
+                "logloss": 0.7159112083612896
+              },
+              "level": {
+                "brier": 0.2600882758401577,
+                "logloss": 0.7157510942394837
+              },
+              "level_trend": {
+                "brier": 0.2607669348328933,
+                "logloss": 0.7173605976085319
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.24331218214684935,
+                "logloss": 0.6805565381616949
+              },
+              "pooled_clim": {
+                "brier": 0.2678774300857898,
+                "logloss": 0.7307620819219783
+              },
+              "level": {
+                "brier": 0.2623384864923474,
+                "logloss": 0.7198304847036255
+              },
+              "level_trend": {
+                "brier": 0.25974495296234484,
+                "logloss": 0.7141470093014232
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.007624472911917257,
+      "skill_logloss": 0.008579302101510922,
+      "study_wins_brier": 4,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.06615837385108086
+    },
+    {
+      "threshold": 1,
+      "lambda": 0.03,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 829,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2522452984110607,
+            "logloss": 0.6986696117907963
+          },
+          "pooled_clim": {
+            "brier": 0.28256430267708704,
+            "logloss": 0.7756363806948544
+          },
+          "level": {
+            "brier": 0.28839543142831364,
+            "logloss": 0.7918472155689392
+          },
+          "level_trend": {
+            "brier": 0.281091476508816,
+            "logloss": 0.7683656658625752
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.2493537707081751,
+            "logloss": 0.6927260721100313
+          },
+          "pooled_clim": {
+            "brier": 0.279968303604521,
+            "logloss": 0.7694358465263568
+          },
+          "level": {
+            "brier": 0.28481523904601447,
+            "logloss": 0.7829873769407727
+          },
+          "level_trend": {
+            "brier": 0.2787203422928227,
+            "logloss": 0.7620820081087002
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.25003727361075834,
+            "logloss": 0.6942515149730947
+          },
+          "pooled_clim": {
+            "brier": 0.30205339952199023,
+            "logloss": 0.8265264378505819
+          },
+          "level": {
+            "brier": 0.3073909394698979,
+            "logloss": 0.8433550700103523
+          },
+          "level_trend": {
+            "brier": 0.29534056138173137,
+            "logloss": 0.8024071643669457
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.24200116277043937,
+            "logloss": 0.6775258184145784
+          },
+          "pooled_clim": {
+            "brier": 0.2478140526172479,
+            "logloss": 0.6909136334164105
+          },
+          "level": {
+            "brier": 0.2510159662727692,
+            "logloss": 0.6977886004238948
+          },
+          "level_trend": {
+            "brier": 0.2522356122357413,
+            "logloss": 0.6997754684700164
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.20743669136225973,
+                "logloss": 0.6081465946312999
+              },
+              "pooled_clim": {
+                "brier": 0.2266034179517924,
+                "logloss": 0.6460672675500487
+              },
+              "level": {
+                "brier": 0.2234523829501467,
+                "logloss": 0.6390827207273064
+              },
+              "level_trend": {
+                "brier": 0.22179048125108594,
+                "logloss": 0.6356041811817967
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25718727538898967,
+                "logloss": 0.7086931662422418
+              },
+              "pooled_clim": {
+                "brier": 0.24778284476384735,
+                "logloss": 0.6886975408543368
+              },
+              "level": {
+                "brier": 0.2394520020420358,
+                "logloss": 0.6716838785366543
+              },
+              "level_trend": {
+                "brier": 0.2463783205580285,
+                "logloss": 0.6857967993398795
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2225650942580756,
+                "logloss": 0.6363007687363379
+              },
+              "pooled_clim": {
+                "brier": 0.2537539647833251,
+                "logloss": 0.7006781939262792
+              },
+              "level": {
+                "brier": 0.25610069844072425,
+                "logloss": 0.7039186215502821
+              },
+              "level_trend": {
+                "brier": 0.2634944740729611,
+                "logloss": 0.7208917271006183
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25739423931508065,
+                "logloss": 0.7092732114313988
+              },
+              "pooled_clim": {
+                "brier": 0.2558662454319141,
+                "logloss": 0.7059824478981042
+              },
+              "level": {
+                "brier": 0.24272972869115808,
+                "logloss": 0.6766530531455958
+              },
+              "level_trend": {
+                "brier": 0.241554837419028,
+                "logloss": 0.6737819428346333
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.28526331369601327,
+                "logloss": 0.7671534205892526
+              },
+              "pooled_clim": {
+                "brier": 0.5095388473557216,
+                "logloss": 1.345700507985291
+              },
+              "level": {
+                "brier": 0.5248731732007805,
+                "logloss": 1.4038164438217393
+              },
+              "level_trend": {
+                "brier": 0.4634810174674788,
+                "logloss": 1.2015728090174975
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.299591759802785,
+                "logloss": 0.7958196004688936
+              },
+              "pooled_clim": {
+                "brier": 0.25371207543229773,
+                "logloss": 0.7030813527755698
+              },
+              "level": {
+                "brier": 0.3098263547873984,
+                "logloss": 0.8289179389038994
+              },
+              "level_trend": {
+                "brier": 0.30280524631982064,
+                "logloss": 0.8219927895048309
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2485282587238674,
+                "logloss": 0.690709520367407
+              },
+              "pooled_clim": {
+                "brier": 0.2534532613896074,
+                "logloss": 0.7014765516576009
+              },
+              "level": {
+                "brier": 0.25740407235935336,
+                "logloss": 0.7101345253344629
+              },
+              "level_trend": {
+                "brier": 0.25928712572194845,
+                "logloss": 0.7141577553216313
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2399957547414133,
+                "logloss": 0.6732606118595392
+              },
+              "pooled_clim": {
+                "brier": 0.2598037643081916,
+                "logloss": 0.7134071829116049
+              },
+              "level": {
+                "brier": 0.2533250389549114,
+                "logloss": 0.7005705425315757
+              },
+              "level_trend": {
+                "brier": 0.24994030926017796,
+                "logloss": 0.6931273225997131
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.02532618108173179,
+      "skill_logloss": 0.029654141916117815,
+      "study_wins_brier": 5,
+      "study_wins_logloss": 5,
+      "coefficient_trend_median": 0.06929576114511317
+    },
+    {
+      "threshold": 1,
+      "lambda": 0.1,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 829,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2522452984110607,
+            "logloss": 0.6986696117907963
+          },
+          "pooled_clim": {
+            "brier": 0.28256430267708704,
+            "logloss": 0.7756363806948544
+          },
+          "level": {
+            "brier": 0.2868144880840923,
+            "logloss": 0.7872843055679842
+          },
+          "level_trend": {
+            "brier": 0.28308882241163924,
+            "logloss": 0.7744549561634123
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.2493537707081751,
+            "logloss": 0.6927260721100313
+          },
+          "pooled_clim": {
+            "brier": 0.279968303604521,
+            "logloss": 0.7694358465263568
+          },
+          "level": {
+            "brier": 0.28351434522726604,
+            "logloss": 0.7794054525997167
+          },
+          "level_trend": {
+            "brier": 0.28076322163034945,
+            "logloss": 0.7685522019240155
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.25003727361075834,
+            "logloss": 0.6942515149730947
+          },
+          "pooled_clim": {
+            "brier": 0.30205339952199023,
+            "logloss": 0.8265264378505819
+          },
+          "level": {
+            "brier": 0.3061346553489565,
+            "logloss": 0.8395882963440503
+          },
+          "level_trend": {
+            "brier": 0.300069870291182,
+            "logloss": 0.8170247215074578
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.24200116277043937,
+            "logloss": 0.6775258184145784
+          },
+          "pooled_clim": {
+            "brier": 0.2478140526172479,
+            "logloss": 0.6909136334164105
+          },
+          "level": {
+            "brier": 0.2499496392571334,
+            "logloss": 0.6954014810815968
+          },
+          "level_trend": {
+            "brier": 0.2512549824514657,
+            "logloss": 0.6977759195140105
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.20743669136225973,
+                "logloss": 0.6081465946312999
+              },
+              "pooled_clim": {
+                "brier": 0.2266034179517924,
+                "logloss": 0.6460672675500487
+              },
+              "level": {
+                "brier": 0.22382843042341521,
+                "logloss": 0.6400524224016423
+              },
+              "level_trend": {
+                "brier": 0.2213345167385309,
+                "logloss": 0.6349073569456554
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25718727538898967,
+                "logloss": 0.7086931662422418
+              },
+              "pooled_clim": {
+                "brier": 0.24778284476384735,
+                "logloss": 0.6886975408543368
+              },
+              "level": {
+                "brier": 0.24102302829863737,
+                "logloss": 0.6748913707256367
+              },
+              "level_trend": {
+                "brier": 0.24419099926600912,
+                "logloss": 0.6813090406867891
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2225650942580756,
+                "logloss": 0.6363007687363379
+              },
+              "pooled_clim": {
+                "brier": 0.2537539647833251,
+                "logloss": 0.7006781939262792
+              },
+              "level": {
+                "brier": 0.25477249408650227,
+                "logloss": 0.7015333442736571
+              },
+              "level_trend": {
+                "brier": 0.2588153135042447,
+                "logloss": 0.7106802077571333
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25739423931508065,
+                "logloss": 0.7092732114313988
+              },
+              "pooled_clim": {
+                "brier": 0.2558662454319141,
+                "logloss": 0.7059824478981042
+              },
+              "level": {
+                "brier": 0.24444886026738102,
+                "logloss": 0.6810766483840317
+              },
+              "level_trend": {
+                "brier": 0.24367593957690134,
+                "logloss": 0.6791144071617545
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.28526331369601327,
+                "logloss": 0.7671534205892526
+              },
+              "pooled_clim": {
+                "brier": 0.5095388473557216,
+                "logloss": 1.345700507985291
+              },
+              "level": {
+                "brier": 0.5224316964802354,
+                "logloss": 1.3939976369551594
+              },
+              "level_trend": {
+                "brier": 0.48957683459314266,
+                "logloss": 1.2788767576021671
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.299591759802785,
+                "logloss": 0.7958196004688936
+              },
+              "pooled_clim": {
+                "brier": 0.25371207543229773,
+                "logloss": 0.7030813527755698
+              },
+              "level": {
+                "brier": 0.2973977418564784,
+                "logloss": 0.7966336689570865
+              },
+              "level_trend": {
+                "brier": 0.2969601652680835,
+                "logloss": 0.8017855820618146
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2485282587238674,
+                "logloss": 0.690709520367407
+              },
+              "pooled_clim": {
+                "brier": 0.2534532613896074,
+                "logloss": 0.7014765516576009
+              },
+              "level": {
+                "brier": 0.25618245558089864,
+                "logloss": 0.7073410942074331
+              },
+              "level_trend": {
+                "brier": 0.258275627663671,
+                "logloss": 0.7117454157581532
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2399957547414133,
+                "logloss": 0.6732606118595392
+              },
+              "pooled_clim": {
+                "brier": 0.2598037643081916,
+                "logloss": 0.7134071829116049
+              },
+              "level": {
+                "brier": 0.2544311976791897,
+                "logloss": 0.7027482586392264
+              },
+              "level_trend": {
+                "brier": 0.251881182682531,
+                "logloss": 0.6972208813338282
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.012989809884920267,
+      "skill_logloss": 0.016295700693939597,
+      "study_wins_brier": 5,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.06968205408302235
+    },
+    {
+      "threshold": 1,
+      "lambda": 0.3,
+      "n_rows": 1325,
+      "n_studies": 8,
+      "n_sites": 26,
+      "n_pairs": 83,
+      "n_origins": 33,
+      "first_origin": 1989,
+      "last_origin": 2021,
+      "positive_events": 829,
+      "scores": {
+        "study_equal": {
+          "local_clim": {
+            "brier": 0.2522452984110607,
+            "logloss": 0.6986696117907963
+          },
+          "pooled_clim": {
+            "brier": 0.28256430267708704,
+            "logloss": 0.7756363806948544
+          },
+          "level": {
+            "brier": 0.2850837348541249,
+            "logloss": 0.7827260880587369
+          },
+          "level_trend": {
+            "brier": 0.2836446286458645,
+            "logloss": 0.7773061249855677
+          }
+        },
+        "site_equal": {
+          "local_clim": {
+            "brier": 0.2493537707081751,
+            "logloss": 0.6927260721100313
+          },
+          "pooled_clim": {
+            "brier": 0.279968303604521,
+            "logloss": 0.7694358465263568
+          },
+          "level": {
+            "brier": 0.28211528867566743,
+            "logloss": 0.7757458792710671
+          },
+          "level_trend": {
+            "brier": 0.2813284635690005,
+            "logloss": 0.771662186672048
+          }
+        },
+        "pair_equal": {
+          "local_clim": {
+            "brier": 0.25003727361075834,
+            "logloss": 0.6942515149730947
+          },
+          "pooled_clim": {
+            "brier": 0.30205339952199023,
+            "logloss": 0.8265264378505819
+          },
+          "level": {
+            "brier": 0.3048179125388358,
+            "logloss": 0.835748751098327
+          },
+          "level_trend": {
+            "brier": 0.3024519136898532,
+            "logloss": 0.8260942290792886
+          }
+        },
+        "row_equal": {
+          "local_clim": {
+            "brier": 0.24200116277043937,
+            "logloss": 0.6775258184145784
+          },
+          "pooled_clim": {
+            "brier": 0.2478140526172479,
+            "logloss": 0.6909136334164105
+          },
+          "level": {
+            "brier": 0.2488438388519519,
+            "logloss": 0.6930481562588805
+          },
+          "level_trend": {
+            "brier": 0.2498973503911444,
+            "logloss": 0.6950865324743848
+          }
+        },
+        "by_study": {
+          "D00009": {
+            "n": 135,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.20743669136225973,
+                "logloss": 0.6081465946312999
+              },
+              "pooled_clim": {
+                "brier": 0.2266034179517924,
+                "logloss": 0.6460672675500487
+              },
+              "level": {
+                "brier": 0.22459494612012387,
+                "logloss": 0.6418243468131636
+              },
+              "level_trend": {
+                "brier": 0.22206162412910116,
+                "logloss": 0.636631160847708
+              }
+            }
+          },
+          "D06205": {
+            "n": 33,
+            "years": 11,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25718727538898967,
+                "logloss": 0.7086931662422418
+              },
+              "pooled_clim": {
+                "brier": 0.24778284476384735,
+                "logloss": 0.6886975408543368
+              },
+              "level": {
+                "brier": 0.2433902752101801,
+                "logloss": 0.6797274321987838
+              },
+              "level_trend": {
+                "brier": 0.2437913773202358,
+                "logloss": 0.680513374700274
+              }
+            }
+          },
+          "M00058": {
+            "n": 15,
+            "years": 15,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2225650942580756,
+                "logloss": 0.6363007687363379
+              },
+              "pooled_clim": {
+                "brier": 0.2537539647833251,
+                "logloss": 0.7006781939262792
+              },
+              "level": {
+                "brier": 0.2536469199872536,
+                "logloss": 0.6997319620821917
+              },
+              "level_trend": {
+                "brier": 0.2553440385134258,
+                "logloss": 0.7035802537210103
+              }
+            }
+          },
+          "M01003": {
+            "n": 25,
+            "years": 25,
+            "scores": {
+              "local_clim": {
+                "brier": 0.25739423931508065,
+                "logloss": 0.7092732114313988
+              },
+              "pooled_clim": {
+                "brier": 0.2558662454319141,
+                "logloss": 0.7059824478981042
+              },
+              "level": {
+                "brier": 0.247788721958508,
+                "logloss": 0.6887642837732846
+              },
+              "level_trend": {
+                "brier": 0.24641773786171922,
+                "logloss": 0.6858777958322829
+              }
+            }
+          },
+          "P05001": {
+            "n": 18,
+            "years": 1,
+            "scores": {
+              "local_clim": {
+                "brier": 0.28526331369601327,
+                "logloss": 0.7671534205892526
+              },
+              "pooled_clim": {
+                "brier": 0.5095388473557216,
+                "logloss": 1.345700507985291
+              },
+              "level": {
+                "brier": 0.5197646344153126,
+                "logloss": 1.3835446014890853
+              },
+              "level_trend": {
+                "brier": 0.5054281457601597,
+                "logloss": 1.3314284184029554
+              }
+            }
+          },
+          "P05039": {
+            "n": 13,
+            "years": 13,
+            "scores": {
+              "local_clim": {
+                "brier": 0.299591759802785,
+                "logloss": 0.7958196004688936
+              },
+              "pooled_clim": {
+                "brier": 0.25371207543229773,
+                "logloss": 0.7030813527755698
+              },
+              "level": {
+                "brier": 0.2804360094090217,
+                "logloss": 0.7575789736927638
+              },
+              "level_trend": {
+                "brier": 0.2851152394089934,
+                "logloss": 0.7699109281314795
+              }
+            }
+          },
+          "P05092": {
+            "n": 1032,
+            "years": 31,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2485282587238674,
+                "logloss": 0.690709520367407
+              },
+              "pooled_clim": {
+                "brier": 0.2534532613896074,
+                "logloss": 0.7014765516576009
+              },
+              "level": {
+                "brier": 0.25483844616903617,
+                "logloss": 0.7043719199545794
+              },
+              "level_trend": {
+                "brier": 0.25662899145889223,
+                "logloss": 0.7081124864964603
+              }
+            }
+          },
+          "P05093": {
+            "n": 54,
+            "years": 22,
+            "scores": {
+              "local_clim": {
+                "brier": 0.2399957547414133,
+                "logloss": 0.6732606118595392
+              },
+              "pooled_clim": {
+                "brier": 0.2598037643081916,
+                "logloss": 0.7134071829116049
+              },
+              "level": {
+                "brier": 0.2562099255635627,
+                "logloss": 0.7062651844660448
+              },
+              "level_trend": {
+                "brier": 0.2543698747143882,
+                "logloss": 0.7023945817523707
+              }
+            }
+          }
+        }
+      },
+      "skill_brier": 0.005048012328717433,
+      "skill_logloss": 0.006924469691065749,
+      "study_wins_brier": 4,
+      "study_wins_logloss": 4,
+      "coefficient_trend_median": 0.0477577367779608
+    }
+  ],
+  "within_pair": {
+    "n_rows": 1235,
+    "scores": {
+      "study_equal": {
+        "local_clim": {
+          "brier": 0.24445656662043144,
+          "logloss": 0.682604475882179
+        },
+        "level": {
+          "brier": 0.2540218370687806,
+          "logloss": 0.7124493461340081
+        },
+        "level_trend": {
+          "brier": 0.26945021140431485,
+          "logloss": 0.7672480544024298
+        }
+      },
+      "site_equal": {
+        "local_clim": {
+          "brier": 0.2540493948926635,
+          "logloss": 0.7026331885220516
+        },
+        "level": {
+          "brier": 0.26951054002978336,
+          "logloss": 0.7506158661856672
+        },
+        "level_trend": {
+          "brier": 0.27914015044539886,
+          "logloss": 0.7825862616675965
+        }
+      },
+      "pair_equal": {
+        "local_clim": {
+          "brier": 0.25258187821629224,
+          "logloss": 0.6991646770078033
+        },
+        "level": {
+          "brier": 0.2632510328182646,
+          "logloss": 0.7356814937980614
+        },
+        "level_trend": {
+          "brier": 0.2707013498536642,
+          "logloss": 0.7593413487694887
+        }
+      },
+      "row_equal": {
+        "local_clim": {
+          "brier": 0.25190252815048536,
+          "logloss": 0.6976152478630856
+        },
+        "level": {
+          "brier": 0.2614971840022014,
+          "logloss": 0.7320816245737659
+        },
+        "level_trend": {
+          "brier": 0.2674359407118861,
+          "logloss": 0.7516428145010775
+        }
+      },
+      "by_study": {
+        "D00009": {
+          "n": 90,
+          "years": 10,
+          "scores": {
+            "local_clim": {
+              "brier": 0.24591776842100319,
+              "logloss": 0.6867814754098517
+            },
+            "level": {
+              "brier": 0.25999065096421287,
+              "logloss": 0.7266379152141164
+            },
+            "level_trend": {
+              "brier": 0.2638461415310741,
+              "logloss": 0.7391861936415368
+            }
+          }
+        },
+        "D06205": {
+          "n": 18,
+          "years": 6,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2412132808330296,
+              "logloss": 0.6757775796977316
+            },
+            "level": {
+              "brier": 0.2774478424940436,
+              "logloss": 0.765296785575529
+            },
+            "level_trend": {
+              "brier": 0.2929299249944383,
+              "logloss": 0.8347539440048483
+            }
+          }
+        },
+        "M00058": {
+          "n": 10,
+          "years": 10,
+          "scores": {
+            "local_clim": {
+              "brier": 0.21431139320885778,
+              "logloss": 0.6209290586271295
+            },
+            "level": {
+              "brier": 0.2779199851027896,
+              "logloss": 0.7711016952790654
+            },
+            "level_trend": {
+              "brier": 0.31543919661492664,
+              "logloss": 0.9498066947195787
+            }
+          }
+        },
+        "M01003": {
+          "n": 21,
+          "years": 21,
+          "scores": {
+            "local_clim": {
+              "brier": 0.23244684721424427,
+              "logloss": 0.6576629317694869
+            },
+            "level": {
+              "brier": 0.2808385435319927,
+              "logloss": 0.7612806216527851
+            },
+            "level_trend": {
+              "brier": 0.2927493901548388,
+              "logloss": 0.7990327165062585
+            }
+          }
+        },
+        "P05001": {
+          "n": 201,
+          "years": 12,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2509331679439249,
+              "logloss": 0.6954727216667809
+            },
+            "level": {
+              "brier": 0.2521116663697775,
+              "logloss": 0.7052917779617593
+            },
+            "level_trend": {
+              "brier": 0.2646745177553456,
+              "logloss": 0.7343626022058805
+            }
+          }
+        },
+        "P05039": {
+          "n": 9,
+          "years": 9,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2649676398061104,
+              "logloss": 0.7233891678839246
+            },
+            "level": {
+              "brier": 0.15553460923154155,
+              "logloss": 0.5009507340510824
+            },
+            "level_trend": {
+              "brier": 0.1913321949379262,
+              "logloss": 0.5841567696815962
+            }
+          }
+        },
+        "P05092": {
+          "n": 847,
+          "years": 31,
+          "scores": {
+            "local_clim": {
+              "brier": 0.2613752001650061,
+              "logloss": 0.7178733710086693
+            },
+            "level": {
+              "brier": 0.28303454851765075,
+              "logloss": 0.7839167557034249
+            },
+            "level_trend": {
+              "brier": 0.2899078472125236,
+              "logloss": 0.8064685979664749
+            }
+          }
+        },
+        "P05093": {
+          "n": 39,
+          "years": 17,
+          "scores": {
+            "local_clim": {
+              "brier": 0.24448723537127479,
+              "logloss": 0.6829495009938569
+            },
+            "level": {
+              "brier": 0.24529685033823698,
+              "logloss": 0.6851184836343034
+            },
+            "level_trend": {
+              "brier": 0.24472247803344618,
+              "logloss": 0.6902169164932651
+            }
+          }
+        }
+      }
+    },
+    "skill_brier": -0.06073640956842907,
+    "skill_logloss": -0.07691593594095925
+  },
+  "gate": {
+    "minimum_test_studies": 5,
+    "minimum_source_equal_brier_gain": 0.02,
+    "minimum_fraction_studies_improved": 0.6666666666666666,
+    "require_logloss_and_site_pair_brier_improvement": true,
+    "primary_pass": false
+  },
+  "derived": {
+    "relative_excess_brier_of_level_trend_over_local_history": 0.1651749146368553,
+    "relative_excess_logloss_of_level_trend_over_local_history": 0.13219107660537177,
+    "sensitivity_gain_brier_range": [
+      0.005048012328717433,
+      0.05470497333543578
+    ],
+    "sensitivity_study_wins_range": [
+      4,
+      5
+    ],
+    "sensitivity_level_trend_beats_local_brier": 0,
+    "within_pair_studies_improving_brier": 1,
+    "primary_test_rows_single_largest_study": 1032,
+    "primary_one_year_test_study": 1
+  },
+  "interpretation": "STOP forecast-informed policy extension under pre-outcome gate: Brier gain 1.855% < 2%; 4/8 source groups improve < 2/3. Logloss and pair/site mean improve slightly. The local historical frequency strongly outperforms transferred crop models. Within-pair chronology gives negative incremental skill. These are model/scale-specific non-support, not proof of absent temporal predictability or animal learning. Note 1032/1325 test rows in P05092; P05001 contributes 18 predictions from only one origin. Full-series roster selection retrospective; all numerical scaling and fits past-only. All parameter sensitivities use same rows. Threshold .75 is relative to expanding observed crop mean, not actual food shortage. Reproductive negative lag autocorrelation is known (Climate change and plant reproduction: trends and drivers of mast seeding change, PMC8520772; How will global change affect plant reproduction? 10.1111/nph.17682); species-specific weather and resource-reserve interactions remain possible (10.1111/nph.70092). Future empirical work should distinguish immediate response to current supply versus predictive anticipation using measured hoard, demand suppression, and food changes, not automatically add learned forecast behavior.",
+  "provenance": {
+    "source_run": 46680628171,
+    "roster_run": 46681225229,
+    "prior_supply_demand_run": 46789347197,
+    "analysis_commit": "a1bda31b5f4c64d22dd4c937ac4d7d073f33a98a",
+    "workflow_commit": "4be653648bd571d4ca918f827879cf7673b51d44",
+    "run": 46812044185,
+    "job": 143224430802,
+    "conclusion": "success",
+    "artifacts": [
+      {
+        "id": 15570139334,
+        "name": "mastree-cue-forecast-v1",
+        "digest": "sha256:c90deb0d56c6825539581bbd38b7476f73078fedfbba154e0a176f86bf0f6dbb"
+      }
+    ],
+    "receipt_origin": "parsed completed job stdout; detailed forecast rows in artifact, ZIP digest provider-reported"
+  }
+}
