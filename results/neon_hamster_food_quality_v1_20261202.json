@@ -1,0 +1,318 @@
+{
+  "scope": "Exploratory individual-data reanalysis of equal offered mass but different energy/composition. Group assignment is intervention; actual intake measured after winter, can be caused by torpor. No sibling IDs or documented random assignment, hence descriptive contrasts and leave-one-out sensitivity only. Subcutaneous body temperature and days in torpor do not measure metabolic rate; no daily feeding history or activity. One experiment, 22 females; no cross-study pooling.",
+  "source": "10.1371/journal.pone.0185913.s001",
+  "sha256": "1fbab5b1ed7934b975007412225d18653c01fdc74f08ab08f2e6907f8136f399",
+  "audit": {
+    "n_individuals": 22,
+    "n_bout_checks": 88,
+    "independent_component_checks": 66,
+    "redundant_union_discrepancies": [
+      {
+        "id": 12,
+        "kind": "TB24h",
+        "events": 34,
+        "summary_n": 38,
+        "events_h": 162,
+        "summary_h": 174
+      }
+    ],
+    "energy_seed_kJ_per_g_source": 24.45,
+    "bout_counts": {
+      "DTB": 61,
+      "STB": 20,
+      "SSTB": 648,
+      "TB24h": 664
+    },
+    "source_means_reproduced": {
+      "mean_seed_intake_fat_deep": 234.83333333333334,
+      "mean_seed_intake_fat_no_deep": 380.6,
+      "mean_total_days_control_torpor_users": 12.09375,
+      "mean_total_days_fat_torpor_users": 15.221590909090908
+    },
+    "offered_energy_MJ_printed": {
+      "control": 26.4,
+      "fat": 32.03
+    },
+    "offered_energy_MJ_from_printed_per_g": {
+      "control": 26.4,
+      "fat": 32.05
+    },
+    "offered_energy_MJ_from_source_conversion": {
+      "control": 26.4,
+      "fat": 32.025
+    }
+  },
+  "groups": {
+    "control": {
+      "n": 11,
+      "any_deep": 7,
+      "any_torpor": 10,
+      "any_shallow": 10,
+      "mean": {
+        "bmprehib": 318.1818181818182,
+        "energy_MJ": 24.8388,
+        "seed_g": 0,
+        "totalintake": 1881.7272727272727,
+        "deep_days": 6.892045454545454,
+        "shallow_days": 4.1022727272727275,
+        "total_days": 10.994318181818182,
+        "bmchange%": -4.569392694114395,
+        "PUFA_change": -7.519885944613633
+      },
+      "conditional_deep_days": 10.830357142857142,
+      "conditional_shallow_days": 4.5125,
+      "PUFA_paired_n": 11
+    },
+    "fat": {
+      "n": 11,
+      "any_deep": 6,
+      "any_torpor": 11,
+      "any_shallow": 11,
+      "mean": {
+        "bmprehib": 316.09090909090907,
+        "energy_MJ": 26.180072727272726,
+        "seed_g": 301.09090909090907,
+        "totalintake": 1726.7272727272727,
+        "deep_days": 8.443181818181818,
+        "shallow_days": 6.778409090909091,
+        "total_days": 15.221590909090908,
+        "bmchange%": 1.9282959730422455,
+        "PUFA_change": -1.6350048243110478
+      },
+      "conditional_deep_days": 15.479166666666666,
+      "conditional_shallow_days": 6.778409090909091,
+      "PUFA_paired_n": 10
+    }
+  },
+  "contrasts": {
+    "energy_MJ": {
+      "delta_fat_minus_control": 1.3412727272727274,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        0.9196050000000007,
+        1.7835900000000002
+      ]
+    },
+    "totalintake": {
+      "delta_fat_minus_control": -155,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        -173.82727272727266,
+        -134.0272727272727
+      ]
+    },
+    "deep_days": {
+      "delta_fat_minus_control": 1.5511363636363642,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        -0.4670454545454543,
+        3.211931818181818
+      ]
+    },
+    "shallow_days": {
+      "delta_fat_minus_control": 2.6761363636363633,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        2.0727272727272723,
+        3.528409090909091
+      ]
+    },
+    "total_days": {
+      "delta_fat_minus_control": 4.227272727272727,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        2.3931818181818176,
+        5.736931818181818
+      ]
+    },
+    "bmchange%": {
+      "delta_fat_minus_control": 6.49768866715664,
+      "n_control": 11,
+      "n_fat": 11,
+      "leave_one_individual_out_range": [
+        4.384095021207578,
+        7.8766137521709165
+      ]
+    },
+    "PUFA_change": {
+      "delta_fat_minus_control": 5.884881120302586,
+      "n_control": 11,
+      "n_fat": 10,
+      "leave_one_individual_out_range": [
+        5.489849803986697,
+        6.417604325337293
+      ]
+    }
+  },
+  "deep_decomposition": {
+    "occurrence_control": 0.6363636363636364,
+    "occurrence_fat": 0.5454545454545454,
+    "conditional_days_control": 10.830357142857142,
+    "conditional_days_fat": 15.479166666666666,
+    "occurrence_contribution_days": -1.1958874458874462,
+    "conditional_duration_contribution_days": 2.7470238095238093
+  },
+  "shallow_decomposition": {
+    "occurrence_control": 0.9090909090909091,
+    "occurrence_fat": 1,
+    "conditional_days_control": 4.5125,
+    "conditional_days_fat": 6.778409090909091,
+    "occurrence_contribution_days": 0.5132231404958679,
+    "conditional_duration_contribution_days": 2.1629132231404955
+  },
+  "post_treatment_correlations": {
+    "control": {
+      "energy_MJ__total_days": {
+        "n": 11,
+        "rho": 0.009174698042719672,
+        "loo_range": [
+          -0.24316221747202585,
+          0.23928181646454103
+        ]
+      },
+      "energy_MJ__bmchange%": {
+        "n": 11,
+        "rho": -0.6055300708194984,
+        "loo_range": [
+          -0.828283210838796,
+          -0.4724282017376836
+        ]
+      },
+      "deep_days__shallow_days": {
+        "n": 11,
+        "rho": 0.03963576281947108,
+        "loo_range": [
+          -0.1661609253499892,
+          0.2646266588907235
+        ]
+      },
+      "deep_days__PUFA_change": {
+        "n": 11,
+        "rho": -0.4931566315111896,
+        "loo_range": [
+          -0.6564911374796382,
+          -0.3439179697143973
+        ]
+      },
+      "total_days__bmchange%": {
+        "n": 11,
+        "rho": 0.30000000000000004,
+        "loo_range": [
+          0.17575757575757575,
+          0.6606060606060605
+        ]
+      }
+    },
+    "fat": {
+      "energy_MJ__total_days": {
+        "n": 11,
+        "rho": -0.6000000000000001,
+        "loo_range": [
+          -0.6484848484848483,
+          -0.5757575757575757
+        ]
+      },
+      "energy_MJ__bmchange%": {
+        "n": 11,
+        "rho": 0.29090909090909095,
+        "loo_range": [
+          0.10303030303030303,
+          0.4787878787878787
+        ]
+      },
+      "deep_days__shallow_days": {
+        "n": 11,
+        "rho": -0.36231578391332514,
+        "loo_range": [
+          -0.6378115074703368,
+          -0.2626282677819034
+        ]
+      },
+      "deep_days__PUFA_change": {
+        "n": 10,
+        "rho": -0.7378603713872524,
+        "loo_range": [
+          -0.8136762043449725,
+          -0.6353834442382971
+        ]
+      },
+      "total_days__bmchange%": {
+        "n": 11,
+        "rho": 0.009090909090909092,
+        "loo_range": [
+          -0.17575757575757575,
+          0.34545454545454546
+        ]
+      },
+      "seed_g__deep_days": {
+        "n": 11,
+        "rho": -0.7818393231813858,
+        "loo_range": [
+          -0.8210653934707496,
+          -0.7305542477338166
+        ]
+      },
+      "seed_g__shallow_days": {
+        "n": 11,
+        "rho": 0.16363636363636366,
+        "loo_range": [
+          -0.11515151515151514,
+          0.43030303030303024
+        ]
+      },
+      "seed_g__total_days": {
+        "n": 11,
+        "rho": -0.7545454545454545,
+        "loo_range": [
+          -0.8545454545454544,
+          -0.709090909090909
+        ]
+      },
+      "seed_g__bmchange%": {
+        "n": 11,
+        "rho": 0.3090909090909091,
+        "loo_range": [
+          0.11515151515151514,
+          0.5151515151515151
+        ]
+      },
+      "seed_g__PUFA_change": {
+        "n": 10,
+        "rho": 0.8424242424242423,
+        "loo_range": [
+          0.7999999999999999,
+          0.9
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "source_run": 46812744549,
+    "initial_failed_runs": [
+      46812947369,
+      46813040929
+    ],
+    "diagnostic_run": 46813164851,
+    "initial_analysis_commit": "81924b626a3849a4ad09b6b230801049f3932e6c",
+    "source_repairs": [
+      "53aa47d45cb53cb68c6109b01442fc10ab9673f9",
+      "4ad1861728f7ac26003b235d0727fdf7779523b9"
+    ],
+    "run": 46813268861,
+    "job": 143228534076,
+    "artifacts": [
+      {
+        "id": 15571804876,
+        "name": "hamster-food-quality-v1",
+        "digest": "sha256:f3fcd943196a5e4e37a6aaa0ecdcce7a83c7d0f9515ad81db4fb57527b7e0684"
+      }
+    ],
+    "receipt_origin": "parsed completed stdout; provider ZIP digest not independently downloaded"
+  },
+  "interpretation": "All 22 females including the no-torpor control. High-fat group had more realized energy intake and positive mean body-mass change but did not show reduced mean torpor days; original group contrasts not significant. Deep-torpor prevalence decreased by 1/11 while conditional days increased, shallow duration increased in whole roster. LOO contrasts are influence diagnostics, not sampling CIs or confirmation. Within-treated realized seed intake negatively associated with deep/total torpor; source prior art and simultaneous measurement/reverse causality, no assignment or temporal precedence. Source duplicates in temperature headers preserved; 66/66 separate DTB, STB, SSTB count/duration comparisons matched. Redundant combined TB24h panel discrepancy for ID12 not silently corrected; validated component sums used. No food shortage, daily intake, activity, or direct metabolic expenditure inference. Prehibernation body mass and sibling pairing not modeled. New independent 2026 dormouse factorial dataset downloaded and verified via Figshare 31429901, source run 46813107095; pending schema and cage unit audit."
+}
