@@ -1,0 +1,55 @@
+name: Dormouse food availability and huddling source V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-dormouse-huddling-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python -m pip install openpyxl
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,pathlib,hashlib,zipfile,io,json,openpyxl
+          p=pathlib.Path("build")
+          def get(url,limit):
+              with u.urlopen(u.Request(url,headers={"User-Agent":"NEON public research audit"}),timeout=25) as r:b=r.read(limit+1)
+              assert len(b)<=limit
+              return b
+          url="https://api.figshare.com/v2/articles/31429901"
+          d=json.loads(get(url,2_000_000))
+          (p/"metadata.json").write_text(json.dumps(d,indent=2))
+          assert str(d["id"])=="31429901"
+          rep={"title":d["title"],"doi":d["doi"],"version":d["version"],"license":d.get("license"),"description":d.get("description","")[:2000],"files":[]}
+          for f in d["files"]:
+              x={k:f.get(k) for k in ["id","name","size","computed_md5","downloadUrl"]};rep["files"].append(x)
+              if not 0<f["size"]<=10_000_000:
+                  x["status"]="INVENTORY_ONLY_SIZE_CAP";continue
+              try:
+                  b=get(f.get("downloadUrl") or f["download_url"],10_000_000)
+                  assert len(b)==f["size"]
+                  if f.get("computed_md5"):assert hashlib.md5(b).hexdigest()==f["computed_md5"]
+                  dest=p/(str(f["id"])+"_"+pathlib.Path(f["name"]).name);dest.write_bytes(b)
+                  x.update(status="GO",sha256=hashlib.sha256(b).hexdigest())
+                  if dest.suffix.lower()==".xlsx":
+                      book=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+                      x["sheets"]=[]
+                      for sh in book:
+                          sh.reset_dimensions();rr=list(sh.values);x["sheets"].append({"name":sh.title,"n_rows":len(rr),"n_cols":max(map(len,rr),default=0),"first_rows":[list(r)[:40] for r in rr[:4]]})
+                      book.close()
+                  elif dest.suffix.lower() in (".csv",".txt",".tsv"):
+                      x["preview"]=b.decode("utf-8-sig",errors="replace").splitlines()[:6]
+                  elif zipfile.is_zipfile(io.BytesIO(b)):
+                      with zipfile.ZipFile(io.BytesIO(b)) as z:x["members"]=[{"name":v.filename,"size":v.file_size} for v in z.infolist()[:100]]
+              except Exception as e:x.update(status="STOP",error=str(e))
+          (p/"receipt.json").write_text(json.dumps(rep,indent=2,default=str,ensure_ascii=True));print("RECEIPT "+json.dumps(rep,default=str,ensure_ascii=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dormouse-huddling-source-v1
+          path: build/
+          if-no-files-found: error
