@@ -1,0 +1,310 @@
+{
+  "scope": "Three-study published-summary quantitative bridge; no meta-analysis. Heterothermy (not verified torpor) and entry/maintenance costs kept distinct. All new calculations descriptive or explicitly hypothetical. Prior art already established nonlinear thermal limits and transition-versus-maintenance costs; novelty remains untested cross-species/field link.",
+  "chi": {
+    "sourceDOI": "10.1016/j.cbpa.2016.05.019",
+    "source": "Chi et al 2016 Table 1, Methods section 2.6.1, Results 4.1 and 4.2.2",
+    "uniqueIndividuals": 19,
+    "trials": 59,
+    "table": [
+      {
+        "T": 5,
+        "n": 6,
+        "k": 0,
+        "heterothermy": 0,
+        "minTb": 35.7,
+        "loss": 4.6
+      },
+      {
+        "T": 10,
+        "n": 7,
+        "k": 2,
+        "heterothermy": 0.2857142857142857,
+        "minTb": 33.8,
+        "loss": 3.7
+      },
+      {
+        "T": 13,
+        "n": 13,
+        "k": 6,
+        "heterothermy": 0.46153846153846156,
+        "minTb": 33.2,
+        "loss": 3.7
+      },
+      {
+        "T": 16,
+        "n": 6,
+        "k": 4,
+        "heterothermy": 0.6666666666666666,
+        "minTb": 32.7,
+        "loss": 2.9
+      },
+      {
+        "T": 19,
+        "n": 7,
+        "k": 7,
+        "heterothermy": 1,
+        "minTb": 31.8,
+        "loss": 3.6
+      },
+      {
+        "T": 23,
+        "n": 8,
+        "k": 8,
+        "heterothermy": 1,
+        "minTb": 31.4,
+        "loss": 2.5
+      },
+      {
+        "T": 26,
+        "n": 6,
+        "k": 1,
+        "heterothermy": 0.16666666666666666,
+        "minTb": 34.2,
+        "loss": 3.7
+      },
+      {
+        "T": 30,
+        "n": 6,
+        "k": 0,
+        "heterothermy": 0,
+        "minTb": 35.1,
+        "loss": 2.2
+      }
+    ],
+    "temperatureBands": {
+      "low": {
+        "n": 32,
+        "k": 12,
+        "fraction": 0.375,
+        "body_loss_weighted": 3.71875
+      },
+      "middle": {
+        "n": 15,
+        "k": 15,
+        "fraction": 1,
+        "body_loss_weighted": 3.0133333333333336
+      },
+      "high": {
+        "n": 12,
+        "k": 1,
+        "fraction": 0.08333333333333333,
+        "body_loss_weighted": 2.9500000000000006
+      }
+    },
+    "cold_minus_middle_pp": -62.5,
+    "warm_minus_middle_pp": -91.66666666666666,
+    "isotonic": {
+      "increasing": {
+        "f": [
+          0,
+          0.2857142857142857,
+          0.46153846153846156,
+          0.6060606060606061,
+          0.6060606060606061,
+          0.6060606060606061,
+          0.6060606060606061,
+          0.6060606060606061
+        ],
+        "loss": 0.09681561376476631
+      },
+      "decreasing": {
+        "f": [
+          0.574468085106383,
+          0.574468085106383,
+          0.574468085106383,
+          0.574468085106383,
+          0.574468085106383,
+          0.574468085106383,
+          0.16666666666666663,
+          0
+        ],
+        "loss": 0.09316419846531639
+      },
+      "observedUnimodal": true,
+      "scope": "Weighted squared-error projection on observed temperature-cell proportions, not an inferential model or validated predictive comparison."
+    },
+    "overlap_13_23_possible_n": [
+      2,
+      8
+    ],
+    "foodRestrictionAt23C": {
+      "n": 15,
+      "lowestTbFull": 35.3,
+      "lowestTbFasting": 31.9,
+      "bodyLossFull": 0,
+      "bodyLossFasting": 2.9,
+      "scope": "Separate randomized ration experiment, not food x temperature factorial."
+    },
+    "scaleSensitivity": {
+      "rates": [
+        {
+          "T": 13,
+          "observedHeteroRMR": 4.29,
+          "relativeReduction": 0.242,
+          "p": 0.46153846153846156,
+          "impliedNormRMR": 5.6596306068601585,
+          "impliedDifference": 1.3696306068601585,
+          "relativeOpportunity": 0.1116923076923077,
+          "absoluteOpportunity": 0.632137203166227
+        },
+        {
+          "T": 23,
+          "observedHeteroRMR": 2.59,
+          "relativeReduction": 0.176,
+          "p": 1,
+          "impliedNormRMR": 3.1432038834951452,
+          "impliedDifference": 0.5532038834951454,
+          "relativeOpportunity": 0.176,
+          "absoluteOpportunity": 0.5532038834951454
+        }
+      ],
+      "relative13vs23": 0.6346153846153847,
+      "absolute13vs23": 1.1426839579873889,
+      "requiredDurationRatio13vs23ForEqualRelativeIndex": 1.5757575757575755,
+      "requiredDurationRatio13vs23ForEqualAbsoluteIndex": 0.8751326147619168,
+      "scope": "Product of heterothermy trial fraction and conditional reported metabolic reduction (relative or reconstructed absolute); hypothetical equal time in heterothermy among users. Actual duration, matching, per-trial normothermic baseline, energy and covariance missing. RMR reductions are group reported summaries and ratio-derived normothermic rates are not independently measured here."
+    },
+    "limits": "19 repeatedly exposed individuals, subset of temperatures for each. 59 trial observations; not 59 unique animals or independent binomial samples. Only four individuals met source daily torpor criteria at 19/23C; all mid-temperature trials heterothermic, not all torpid. No individual IDs, no paired effect estimate. Text reports inconsistent wording of reduction threshold and TMR near BMR; do not reconstruct strict torpor rate. Table transcription checked in text; PDF screenshot failed."
+  },
+  "bat": {
+    "sourceDOI": "10.1016/j.cbpa.2006.06.039",
+    "source": "Wojciechowski et al 2007 Table 1 and Table 2, Results pp835-836",
+    "treatments": [
+      {
+        "gradient": "low",
+        "food": "fed",
+        "selectedTa": 15.3,
+        "assayTa": 16,
+        "boutMin": 411.7,
+        "transitionMin": 258.9,
+        "maintMin": 152.7,
+        "maintRate_mW_g": 1,
+        "maintenance_J_per_g": 9.162,
+        "maintenance_fraction": 0.37090114160796694
+      },
+      {
+        "gradient": "low",
+        "food": "fasted",
+        "selectedTa": 17.3,
+        "assayTa": 18,
+        "boutMin": 812,
+        "transitionMin": 174.6,
+        "maintMin": 637.4,
+        "maintRate_mW_g": 1.2,
+        "maintenance_J_per_g": 45.892799999999994,
+        "maintenance_fraction": 0.7849753694581281
+      },
+      {
+        "gradient": "high",
+        "food": "fed",
+        "selectedTa": 20.2,
+        "assayTa": 21,
+        "boutMin": 211.6,
+        "transitionMin": 218.8,
+        "maintMin": 0,
+        "maintRate_mW_g": 2.1,
+        "maintenance_J_per_g": 0,
+        "maintenance_fraction": 0
+      },
+      {
+        "gradient": "high",
+        "food": "fasted",
+        "selectedTa": 26.2,
+        "assayTa": 27,
+        "boutMin": 479.8,
+        "transitionMin": 170.9,
+        "maintMin": 308.9,
+        "maintRate_mW_g": 3.3,
+        "maintenance_J_per_g": 61.1622,
+        "maintenance_fraction": 0.6438099208003334
+      }
+    ],
+    "limits": "Thermal gradients were studied in different years and animals (1999 high, 2000 low); gradient-by-food contrast cannot identify temperature alone. Respirometry performed on separate four males in 2002, not feeding groups. Source Table 1 includes observations, not independent individuals. Use the source maintenance duration, 152.7 differs by 0.1 min from rounded 411.7-258.9; warm fed negative clipped to zero by authors. Product of group summaries; not measured total energy or individual energy. Unknown transition cost covariance; no pooled inference.",
+    "contrasts": [
+      {
+        "gradient": "low",
+        "fasted_minus_fed_selectedTa": 2,
+        "bout_ratio": 1.9723099344182657,
+        "maintenance_rate_ratio": 1.2,
+        "maintenance_energy_difference_J_g": 36.730799999999995
+      },
+      {
+        "gradient": "high",
+        "fasted_minus_fed_selectedTa": 6,
+        "bout_ratio": 2.2674858223062384,
+        "maintenance_rate_ratio": 1.5714285714285712,
+        "maintenance_energy_difference_J_g": 61.1622
+      }
+    ],
+    "break_even": {
+      "coldTa": 16,
+      "warmTa": 27,
+      "maintenance_rate_advantage_J_g_h": 8.28,
+      "entry_cost_difference_J_g": 49.14,
+      "unknown_arousal_difference_J_g": [
+        0,
+        25,
+        50,
+        100
+      ],
+      "scenarios": [
+        {
+          "assumed_arousal_gap_J_g": 0,
+          "hours": 5.934782608695652
+        },
+        {
+          "assumed_arousal_gap_J_g": 25,
+          "hours": 8.954106280193237
+        },
+        {
+          "assumed_arousal_gap_J_g": 50,
+          "hours": 11.973429951690822
+        },
+        {
+          "assumed_arousal_gap_J_g": 100,
+          "hours": 18.01207729468599
+        }
+      ],
+      "formula": "E_cold-E_warm=(entry_cold-entry_warm)+(arousal_cold-arousal_warm)-(3.3-1)*3.6*t_hours",
+      "scope": "Hypothetical equal steady-state maintenance duration at 16 vs 27C using published means. Arousal gap not measured here; 0/25/50/100 J/g chosen illustration, no estimated interval. No optimal temperature or full bout cost estimate."
+    }
+  },
+  "matheson": {
+    "sourceDOI": "10.1242/jeb.040188",
+    "scope": "9 male Myotis lucifugus, 52/54 repeated trials; factorial 7/17C and meal size. Published pooled means, no raw matched cells. Non-significant interactions not evidence of equality.",
+    "preTorporEnergy_kJ": {
+      "cold7": 3.03,
+      "warm17": 1.69
+    },
+    "maintenance_J_h": {
+      "cold7": 9.42,
+      "warm17": 20.29
+    },
+    "preTorporEnergyRatio": 1.7928994082840235,
+    "maintenanceRateRatio": 0.46426811237062593,
+    "reportedEffects": {
+      "feeding_on_time_to_entry_p": 0.001,
+      "temperature_on_time_to_entry_p": 0.07,
+      "temperature_on_cooling_duration_p": 0.002,
+      "temperature_on_TMR_p": "<.001",
+      "temperature_on_total_22h_EE_p": 0.64,
+      "food_on_total_EE_p": 0.001,
+      "only_interaction": "pre-torpor mean MR p=.015"
+    },
+    "note": "Do not infer matched daily energy equivalence from p=.64 or attribute all compensation to maintenance rate. Pre-entry and TMR have opposite temperature directions; no phase-duration or covariance data for exact total decomposition."
+  },
+  "gate": {
+    "fullFactorialWithCompatibleEffectVariance": 0,
+    "reason": "Chi separate experiments; Wojciechowski thermal gradient confounded with year and energy measured on separate animals; Matheson paired factorial no covariance or exact contrast cells; no additional poolable interaction with previous Song snapshot endpoint."
+  },
+  "provenance": {
+    "execution": "Executed deterministic JS and independently checked energy units and algebraic identities in script; no Actions replay yet",
+    "analysisCommit": "a8564c7e4e23487e7086f63c906d7ca44499ba67",
+    "pdf_screenshots": "Attempted for Chi, Matheson and Wojciechowski; all failed due to provider access/cache error. Web PDF text inspected; no raw data.",
+    "sourceURLs": [
+      "https://www.une.edu.au/__data/assets/pdf_file/0015/138210/ChiWanGeiserWang_FastingInducedTorporDesertHamsters_CBP2016.pdf",
+      "https://www.home.umk.pl/~mwojc/papers/Wojciechowski%20et%20al%202007.pdf",
+      "https://journals.biologists.com/jeb/article-pdf/213/12/2165/1425001/2165.pdf"
+    ]
+  }
+}
