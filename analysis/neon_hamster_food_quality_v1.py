@@ -12,7 +12,15 @@ out=pathlib.Path("build");out.mkdir(exist_ok=True)
 p=pathlib.Path("input/siutz_2017_s001.xlsx")
 assert hashlib.sha256(p.read_bytes()).hexdigest()=="1fbab5b1ed7934b975007412225d18653c01fdc74f08ab08f2e6907f8136f399"
 w=openpyxl.load_workbook(p,read_only=True,data_only=True);sh=w.active;sh.reset_dimensions();raw=list(sh.values);w.close()
-h=list(raw[0]);assert len(h)==len(set(h))==70,(len(h),h)
+h=list(raw[0]);assert len(h)==70
+# The summary and episode panels reuse two mean-temperature headers. Preserve
+# first column names and suffix only the later repeated headers by position.
+original_headers=h[:];seen=set()
+for i,k in enumerate(h):
+    if k in seen:h[i]=k+"__col"+str(i+1)
+    seen.add(k)
+assert len(set(h))==70
+print("HEADER_AUDIT",[(i+1,x,h[i]) for i,x in enumerate(original_headers) if x!=h[i]],flush=True)
 records=[dict(zip(h,r)) for r in raw[1:]]
 ds=[r for r in records if r["id"] is not None]
 assert len(ds)==len({r["id"] for r in ds})==22
