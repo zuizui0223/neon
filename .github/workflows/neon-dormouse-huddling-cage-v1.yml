@@ -1,0 +1,26 @@
+name: Dormouse cage level food huddling V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-dormouse-huddling-cage-v1.yml','analysis/neon_dormouse_huddling_cage_v1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dormouse-huddling-source-v1
+          run-id: 46813107095
+          github-token: ${{ github.token }}
+          path: input
+      - run: python analysis/neon_dormouse_huddling_cage_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dormouse-huddling-cage-v1
+          path: build/
+          if-no-files-found: error
