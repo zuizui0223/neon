@@ -1,0 +1,33 @@
+name: MASTREE crop cue forecast V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-mastree-cue-forecast-v1.yml','analysis/neon_mastree_cue_forecast_v1.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mast-synchrony-source-v1
+          run-id: 46680628171
+          github-token: ${{ github.token }}
+          path: input
+      - uses: actions/download-artifact@v4
+        with:
+          name: mastree-compensation-v1
+          run-id: 46681225229
+          github-token: ${{ github.token }}
+          path: previous
+      - run: python -m pip install numpy
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/neon_mastree_cue_forecast_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mastree-cue-forecast-v1
+          path: build/
+          if-no-files-found: error
