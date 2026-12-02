@@ -1,0 +1,673 @@
+{
+  "scope": "Exploratory, non-systematic targeted screening and harmonized within-study descriptive contrasts. No pooled effect, no publication-bias test, no meta-regression. One direct food-by-huddling time-fraction study only. Different thermal and acquisition-cost manipulations support hypotheses, not interchangeable causal effects.",
+  "dormouse": {
+    "source": "10.1016/j.isci.2026.116211; data 10.6084/m9.figshare.31429901.v1",
+    "cages": 32,
+    "individuals": 56,
+    "window": "weeks 6-8, 2018-19 only",
+    "cell_means": {
+      "F|huddling|AL": {
+        "n_cages": 2,
+        "mean_h": 1.2888888888749999,
+        "sd_h": 1.8227641470390137
+      },
+      "F|huddling|IF": {
+        "n_cages": 2,
+        "mean_h": 10.755555554166666,
+        "sd_h": 1.2570787236807657
+      },
+      "M|huddling|AL": {
+        "n_cages": 2,
+        "mean_h": 0.9194444445,
+        "sd_h": 1.3002908032604965
+      },
+      "M|huddling|IF": {
+        "n_cages": 2,
+        "mean_h": 8.525000000458334,
+        "sd_h": 3.170195403439274
+      },
+      "F|single|AL": {
+        "n_cages": 6,
+        "mean_h": 13.962962963777779,
+        "sd_h": 11.73731133374795
+      },
+      "F|single|IF": {
+        "n_cages": 6,
+        "mean_h": 21.748148149333336,
+        "sd_h": 8.800086046104893
+      },
+      "M|single|AL": {
+        "n_cages": 6,
+        "mean_h": 2.7962962963333333,
+        "sd_h": 3.5727754311438815
+      },
+      "M|single|IF": {
+        "n_cages": 6,
+        "mean_h": 30.518518518166665,
+        "sd_h": 21.58765383918232
+      }
+    },
+    "female": {
+      "estimate_h_per_week": -1.6814814797361088,
+      "SE": 6.190236128021334,
+      "Welch_df": 10.33022688617848,
+      "approx_95_interval_h": [
+        -15.41465507080764,
+        12.051692111335424
+      ],
+      "fraction_of_week": -0.010008818331762552,
+      "approx_95_interval_fraction": [
+        -0.09175389923099786,
+        0.07173626256747276
+      ],
+      "weights": {
+        "F|single|IF": 1,
+        "F|single|AL": -1,
+        "F|huddling|IF": -1,
+        "F|huddling|AL": 1
+      }
+    },
+    "male": {
+      "estimate_h_per_week": 20.116666665874998,
+      "SE": 9.255756837133331,
+      "Welch_df": 5.950212429504322,
+      "approx_95_interval_h": [
+        -2.5773701425631828,
+        42.81070347431318
+      ],
+      "fraction_of_week": 0.11974206348735118,
+      "approx_95_interval_fraction": [
+        -0.015341488943828469,
+        0.2548256159185308
+      ],
+      "weights": {
+        "M|single|IF": 1,
+        "M|single|AL": -1,
+        "M|huddling|IF": -1,
+        "M|huddling|AL": 1
+      }
+    },
+    "equal_sex": {
+      "estimate_h_per_week": 9.217592593069444,
+      "SE": 5.567496249410524,
+      "Welch_df": 11.175733911541132,
+      "approx_95_interval_h": [
+        -3.0129157594669813,
+        21.44810094560587
+      ],
+      "fraction_of_week": 0.05486662257779431,
+      "approx_95_interval_fraction": [
+        -0.017934022377779652,
+        0.12766726753336827
+      ],
+      "weights": {
+        "F|single|IF": 0.5,
+        "F|single|AL": -0.5,
+        "F|huddling|IF": -0.5,
+        "F|huddling|AL": 0.5,
+        "M|single|IF": 0.5,
+        "M|single|AL": -0.5,
+        "M|huddling|IF": -0.5,
+        "M|huddling|AL": 0.5
+      }
+    },
+    "male_minus_female": {
+      "estimate_h_per_week": 21.79814814561111,
+      "SE": 11.134992498821047,
+      "Welch_df": 11.175733911541132,
+      "approx_95_interval_h": [
+        -2.6628685594617423,
+        46.25916485068396
+      ],
+      "fraction_of_week": 0.12975088181911373,
+      "approx_95_interval_fraction": [
+        -0.01585040809203418,
+        0.27535217173026166
+      ],
+      "weights": {
+        "F|single|IF": -1,
+        "F|single|AL": 1,
+        "F|huddling|IF": 1,
+        "F|huddling|AL": -1,
+        "M|single|IF": 1,
+        "M|single|AL": -1,
+        "M|huddling|IF": -1,
+        "M|huddling|AL": 1
+      }
+    },
+    "limits": "Cage-independent sampling approximation, not exact randomization or mixed-model CI; two huddle cages per sex-diet cell; late-window predeclared in preceding analysis, same cohort not independent replication; clustered cage effects and sex contrast uncertain. Torpor proxy from nest temperatures. No causal equivalence claim."
+  },
+  "dunnart": {
+    "source": "10.1086/639610; Table 1 p335, Methods pp331-332, Results p333",
+    "table_counts": {
+      "water_available": {
+        "18": {
+          "fed": [
+            14,
+            8,
+            18.6,
+            5.9
+          ],
+          "fast": [
+            17,
+            4,
+            -91.9,
+            -105.3
+          ]
+        },
+        "28": {
+          "fed": [
+            8,
+            14,
+            28.3,
+            7.4
+          ],
+          "fast": [
+            10,
+            11,
+            -58.2,
+            -78.7
+          ]
+        }
+      },
+      "water_withheld": {
+        "18": {
+          "fed": [
+            14,
+            8,
+            19.1,
+            -14.1
+          ],
+          "fast": [
+            18,
+            3,
+            -117.9,
+            -156.7
+          ]
+        },
+        "28": {
+          "fed": [
+            8,
+            13,
+            16.3,
+            2.7
+          ],
+          "fast": [
+            11,
+            10,
+            -126.3,
+            -143.4
+          ]
+        }
+      }
+    },
+    "contrasts": {
+      "water_available": {
+        "cells": {
+          "18": {
+            "fed": {
+              "torpid_observations": 14,
+              "normothermic_observations": 8,
+              "n_observations": 22,
+              "torpid_fraction": 0.6363636363636364,
+              "marginal_mass_change_mg_g": 13.981818181818182,
+              "conditional_mass_change_torpid": 18.6,
+              "conditional_mass_change_normothermic": 5.9
+            },
+            "fast": {
+              "torpid_observations": 17,
+              "normothermic_observations": 4,
+              "n_observations": 21,
+              "torpid_fraction": 0.8095238095238095,
+              "marginal_mass_change_mg_g": -94.45238095238096,
+              "conditional_mass_change_torpid": -91.9,
+              "conditional_mass_change_normothermic": -105.3
+            }
+          },
+          "28": {
+            "fed": {
+              "torpid_observations": 8,
+              "normothermic_observations": 14,
+              "n_observations": 22,
+              "torpid_fraction": 0.36363636363636365,
+              "marginal_mass_change_mg_g": 15,
+              "conditional_mass_change_torpid": 28.3,
+              "conditional_mass_change_normothermic": 7.4
+            },
+            "fast": {
+              "torpid_observations": 10,
+              "normothermic_observations": 11,
+              "n_observations": 21,
+              "torpid_fraction": 0.47619047619047616,
+              "marginal_mass_change_mg_g": -68.93809523809524,
+              "conditional_mass_change_torpid": -58.2,
+              "conditional_mass_change_normothermic": -78.7
+            }
+          }
+        },
+        "food_withdrawal_torpid_fraction_change_pp": {
+          "18": 17.31601731601732,
+          "28": 11.255411255411252
+        },
+        "warming_attenuation_of_fasting_response_pp": 6.060606060606066,
+        "food_withdrawal_mass_change_mg_g": {
+          "18": -108.43419913419915,
+          "28": -83.93809523809524
+        },
+        "warming_attenuation_of_fasting_mass_loss_mg_g": 24.496103896103904
+      },
+      "water_withheld": {
+        "cells": {
+          "18": {
+            "fed": {
+              "torpid_observations": 14,
+              "normothermic_observations": 8,
+              "n_observations": 22,
+              "torpid_fraction": 0.6363636363636364,
+              "marginal_mass_change_mg_g": 7.027272727272728,
+              "conditional_mass_change_torpid": 19.1,
+              "conditional_mass_change_normothermic": -14.1
+            },
+            "fast": {
+              "torpid_observations": 18,
+              "normothermic_observations": 3,
+              "n_observations": 21,
+              "torpid_fraction": 0.8571428571428571,
+              "marginal_mass_change_mg_g": -123.44285714285715,
+              "conditional_mass_change_torpid": -117.9,
+              "conditional_mass_change_normothermic": -156.7
+            }
+          },
+          "28": {
+            "fed": {
+              "torpid_observations": 8,
+              "normothermic_observations": 13,
+              "n_observations": 21,
+              "torpid_fraction": 0.38095238095238093,
+              "marginal_mass_change_mg_g": 7.880952380952381,
+              "conditional_mass_change_torpid": 16.3,
+              "conditional_mass_change_normothermic": 2.7
+            },
+            "fast": {
+              "torpid_observations": 11,
+              "normothermic_observations": 10,
+              "n_observations": 21,
+              "torpid_fraction": 0.5238095238095238,
+              "marginal_mass_change_mg_g": -134.44285714285715,
+              "conditional_mass_change_torpid": -126.3,
+              "conditional_mass_change_normothermic": -143.4
+            }
+          }
+        },
+        "food_withdrawal_torpid_fraction_change_pp": {
+          "18": 22.077922077922075,
+          "28": 14.28571428571429
+        },
+        "warming_attenuation_of_fasting_response_pp": 7.792207792207783,
+        "food_withdrawal_mass_change_mg_g": {
+          "18": -130.47012987012988,
+          "28": -142.32380952380953
+        },
+        "warming_attenuation_of_fasting_mass_loss_mg_g": -11.853679653679649
+      }
+    },
+    "warm_fed_conflict": {
+      "table_n": 22,
+      "table_torpid_n": 8,
+      "prose_n": 24,
+      "prose_percent": 33.3,
+      "hypothetical_extra_two_torpid_0_to_2_interaction_pp": [
+        3.030303030303033,
+        7.196969696969702,
+        11.36363636363637
+      ],
+      "range_pp": [
+        3.030303030303033,
+        11.36363636363637
+      ]
+    },
+    "ADMR_conditional_by_realized_torpor": {
+      "18": {
+        "torpor": 3.15,
+        "normothermic": 3.8,
+        "relative_reduction": 0.17105263157894735
+      },
+      "28": {
+        "torpor": 2.26,
+        "normothermic": 2.46,
+        "relative_reduction": 0.08130081300813019
+      }
+    },
+    "limits": "12 adult males, repeated 24h treatments; counts in Table 1 are measurements and torpor is snapshot at 0900, not occurrence per whole day or torpor duration. Original frequency averaged by animal; trial-weighted proportions here. No covariance, no binomial p values or CI; cannot pool with dormouse time fraction. Conditional mass and ADMR by realized torpor are not causal. Water-withheld fed group had moist food; dry-food no consumption condition excluded. Table text transcribed; PDF screenshot failed with cache miss. Author-provided university PDF."
+  },
+  "mouse": {
+    "source": "10.1098/rsbl.2009.0569 Table 1, PMC2817250",
+    "source_rows": [
+      [
+        3,
+        "L",
+        28,
+        0,
+        null
+      ],
+      [
+        8,
+        "L",
+        29,
+        8,
+        416.5
+      ],
+      [
+        12,
+        "L",
+        16,
+        0,
+        null
+      ],
+      [
+        18,
+        "L",
+        29,
+        29,
+        228.9
+      ],
+      [
+        22,
+        "L",
+        29,
+        0,
+        null
+      ],
+      [
+        6,
+        "H",
+        29,
+        13,
+        323.7
+      ],
+      [
+        7,
+        "H",
+        29,
+        2,
+        282.5
+      ],
+      [
+        11,
+        "H",
+        19,
+        3,
+        416.7
+      ],
+      [
+        17,
+        "H",
+        29,
+        10,
+        340.5
+      ],
+      [
+        2,
+        "N",
+        21,
+        0,
+        null
+      ],
+      [
+        4,
+        "N",
+        20,
+        13,
+        188.9
+      ],
+      [
+        9,
+        "N",
+        20,
+        0,
+        null
+      ],
+      [
+        10,
+        "N",
+        24,
+        5,
+        191.2
+      ],
+      [
+        16,
+        "N",
+        19,
+        0,
+        null
+      ],
+      [
+        21,
+        "N",
+        19,
+        0,
+        null
+      ]
+    ],
+    "groups": {
+      "L": {
+        "n": 5,
+        "any_torpor": 2,
+        "total_bouts": 37,
+        "mean_days_scored": 26.2,
+        "mean_individual_torpor_fraction": 0.04774952107279694,
+        "user_mean_torpor_fraction": 0.11937380268199234,
+        "per_mouse_fraction": [
+          0,
+          0.07978927203065134,
+          0,
+          0.15895833333333334,
+          0
+        ],
+        "mean_bout_minutes_users": 322.7
+      },
+      "H": {
+        "n": 4,
+        "any_torpor": 4,
+        "total_bouts": 28,
+        "mean_days_scored": 26.5,
+        "mean_individual_torpor_fraction": 0.060381629360758214,
+        "user_mean_torpor_fraction": 0.060381629360758214,
+        "per_mouse_fraction": [
+          0.10076867816091953,
+          0.013529693486590038,
+          0.045690789473684205,
+          0.08153735632183907
+        ],
+        "mean_bout_minutes_users": 340.85
+      },
+      "N": {
+        "n": 6,
+        "any_torpor": 2,
+        "total_bouts": 18,
+        "mean_days_scored": 20.5,
+        "mean_individual_torpor_fraction": 0.01882156635802469,
+        "user_mean_torpor_fraction": 0.05646469907407408,
+        "per_mouse_fraction": [
+          0,
+          0.08526736111111112,
+          0,
+          0.027662037037037037,
+          0,
+          0
+        ],
+        "mean_bout_minutes_users": 190.05
+      }
+    },
+    "high_vs_pair_fed_no_cost": {
+      "incidence_RD_pp": 66.66666666666667,
+      "incidence_Fisher_two_sided_descriptive": 0.0761904761904762,
+      "fraction_difference_pp": 4.1560063002733525,
+      "fraction_ratio": 3.2081086245520756,
+      "occurrence_component_pp": 3.89487761449441,
+      "conditional_time_component_pp": 0.2611286857789422,
+      "loo_fraction_difference_pp": [
+        2.8097713402679747,
+        5.717737496078958
+      ],
+      "hypothetical_unknown_9_excluded_incidence_RD_pp": [
+        -15.555555555555555,
+        86.66666666666667
+      ]
+    },
+    "limits": "15 analyzed of 24 trained; assignment of excluded animals and missing outcomes unknown. Authors pair-fed no-cost animals previous-day intake of high-cost mice; food timing, access pattern, wheel availability and scored days differ, pairing IDs unavailable, not a 2x2 food-by-cost interaction. Fisher on analyzed independent mice assumes no pairing, unequal observation lengths; descriptive only. Approximate time fractions use counts times rounded mean bout duration / observed days, not reconstructed raw telemetry. High-low cost contrast also changes actual intake; cannot attribute to work alone. No comparison of metabolic energy from time."
+  },
+  "gate": {
+    "primary_eligible_studies": 1,
+    "minimum_independent_studies_for_planned_exploratory_pool": 3,
+    "pass": false,
+    "reason": "Same food-shortage x huddling factorial and compatible all-animal observation-time metric with variance unavailable in >=3 independent studies. Cross-modifier pooling unjustified."
+  },
+  "screen_columns": [
+    "study",
+    "doi",
+    "species",
+    "design",
+    "factorial",
+    "endpoint",
+    "limitation",
+    "status"
+  ],
+  "screen": [
+    [
+      "Charlanne 2026",
+      "10.1016/j.isci.2026.116211",
+      "Eliomys quercinus",
+      "food x huddling",
+      "YES",
+      "time fraction",
+      "one study; cage-level approximation",
+      "PILOT_PRIMARY"
+    ],
+    [
+      "Song & Geiser 1997",
+      "10.1086/639610",
+      "Sminthopsis macroura",
+      "food x ambient temperature x water",
+      "YES_DIFFERENT_MODIFIER",
+      "0900 torpor state, mass, ADMR",
+      "repeated-measure covariance unavailable",
+      "SEPARATE_ESTIMAND"
+    ],
+    [
+      "Schubert et al 2010",
+      "10.1098/rsbl.2009.0569",
+      "Mus musculus",
+      "foraging cost and pair-fed control",
+      "NO",
+      "time fraction, ever torpor",
+      "not full factorial, attrition",
+      "MECHANISM_CONTRAST"
+    ],
+    [
+      "Eto et al 2014",
+      "10.1016/j.physbeh.2014.04.051",
+      "Apodemus speciosus",
+      "cage mate number",
+      "NO",
+      "torpor frequency/depth",
+      "abstract only; food independent factor not established",
+      "DIRECTION_COUNTEREXAMPLE"
+    ],
+    [
+      "Nowack & Geiser 2016",
+      "10.1242/jeb.128926",
+      "Petaurus breviceps",
+      "food restriction in two social groups",
+      "NO",
+      "bout length, depth",
+      "composition not independently assigned",
+      "MECHANISM_CONTEXT"
+    ],
+    [
+      "Matheson et al 2010",
+      "10.1242/jeb.040188",
+      "Myotis lucifugus",
+      "meal size x temperature",
+      "YES_DIFFERENT_MODIFIER",
+      "entry timing, metabolic rate",
+      "means/covariance not extracted",
+      "ACQUIRE_PRIMARY"
+    ],
+    [
+      "Wolff & Bateman 1978",
+      "10.2307/1380135",
+      "Perognathus flavus",
+      "food ration x temperature",
+      "CANDIDATE",
+      "time in torpor",
+      "abstract only; design/covariance unverified",
+      "ACQUIRE_PRIMARY"
+    ],
+    [
+      "Siutz & Millesi 2017",
+      "10.1007/s00360-017-1093-6",
+      "Cricetus cricetus",
+      "access to food stores",
+      "NO",
+      "torpor incidence and duration",
+      "store access changes supply itself",
+      "SEPARATE_MAIN_EFFECT"
+    ],
+    [
+      "Siutz et al 2017",
+      "10.1371/journal.pone.0185913",
+      "Cricetus cricetus",
+      "food composition",
+      "NO",
+      "unconditional duration",
+      "energy and composition jointly change",
+      "SEPARATE_MAIN_EFFECT"
+    ],
+    [
+      "Munn et al 2010",
+      "10.1007/s00114-010-0670-2",
+      "Sminthopsis crassicaudata",
+      "food unpredictability",
+      "NO",
+      "torpor frequency and duration",
+      "erratum for ration; no table extraction",
+      "SEPARATE_MAIN_EFFECT"
+    ],
+    [
+      "Genin & Perret 2003",
+      "PMID:12941640",
+      "Microcebus murinus",
+      "photoperiod x food restriction",
+      "YES_DIFFERENT_MODIFIER",
+      "torpor frequency/duration",
+      "sequential feeding; covariance unavailable",
+      "ACQUIRE_PRIMARY"
+    ]
+  ],
+  "derived": {
+    "mouse_occurrence_share_of_observed_fraction_difference": 0.9371683614238585,
+    "dormouse_male_CI_crosses_zero": true,
+    "dormouse_sex_interaction_CI_crosses_zero": true
+  },
+  "provenance": {
+    "analysis_commit": "a53613ae71ae9cbb5f84360a5c550562a3879a9e",
+    "workflow_commit": "512dfd0876e5cc016e65fae713f722447f8e3e66",
+    "dormouse_source_run": 46813107095,
+    "dormouse_cage_run": 46813671741,
+    "run": 46820425766,
+    "job": 143252475314,
+    "conclusion": "success",
+    "artifacts": [
+      {
+        "id": 15574737833,
+        "name": "scarcity-mechanism-meta-pilot-v1",
+        "digest": "sha256:03a559e0293fd4403a7600b7c05a365d353127b97f6c8c034ec567ad3d43a0c6"
+      }
+    ],
+    "receipt_origin": "parsed completed stdout; provider ZIP digest not independently downloaded",
+    "song_source": "https://www.une.edu.au/about-une/faculty-of-science-agriculture-business-and-law/school-of-environmental-and-rural-science/media/documents/files/1997-song-geiser-daily-torporand-energy-expenditure.pdf",
+    "schubert_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817250/"
+  },
+  "interpretation": "Do not promote the pilot to meta-analysis: only one same-modifier factorial study. The male dormouse direction survives cage deletion but approximate sampling interval includes zero; sex moderation also uncertain. Schubert's time fraction increase is overwhelmingly associated with fraction of animals ever entering torpor, not mean fraction conditional on entering; decomposition is arithmetic on observed sample, not mediation. The unequal follow-up duration and attrition mean the ever-entry probability is not standardized time-to-event risk. Song's warm attenuation descriptive and limited to morning measurements; water-withheld body-mass response reverses direction. Do not infer equivalent energy budgets, behavior learning, or a new general principle. No merge/submission."
+}
