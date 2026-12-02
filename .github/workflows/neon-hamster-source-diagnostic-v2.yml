@@ -1,0 +1,40 @@
+name: Hamster source measurement diagnostic V2
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-hamster-source-diagnostic-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hamster-food-quality-source-v1
+          run-id: 46812744549
+          github-token: ${{ github.token }}
+          path: input
+      - run: python -m pip install openpyxl
+      - run: |
+          python - <<'PY'
+          import openpyxl, hashlib, pathlib, json, collections
+          p=pathlib.Path("input/siutz_2017_s001.xlsx")
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=="1fbab5b1ed7934b975007412225d18653c01fdc74f08ab08f2e6907f8136f399"
+          w=openpyxl.load_workbook(p,read_only=True,data_only=True);s=w.active;s.reset_dimensions();rs=list(s.values);w.close()
+          h=list(rs[0]);seen=set()
+          for i,k in enumerate(h):
+              if k in seen:h[i]=k+"__col"+str(i+1)
+              seen.add(k)
+          rr=[dict(zip(h,r)) for r in rs[1:]];ind=[r for r in rr if r["id"] is not None];assert len(ind)==22
+          result={"schema":h,"individuals":[{k:r[k] for k in ["id","group","bmprehib","noDTB","timeinDTBh","noSTB","timeinSTBh","noSSTB","timeinSSTBh","noTB24h","timeinTB24hh","noTB","timeinTBh","PelletsIntake","SBKIntake","totalintake","energypelletskJ","energysbkkJ","bmchange%","total_PUFApre","total_PUFApost"]} for r in ind],"event_mismatches":[]}
+          for a in ind:
+              for kind,col,summ in [("DTB","DTBdur","timeinDTBh"),("STB","STBdur","timeinSTBh"),("SSTB","SSTBdur","timeinSSTBh"),("TB24h","TB24hdur","timeinTB24hh")]:
+                  ev=[r for r in rr if r["id"+kind]==a["id"]]
+                  actual=sum(e[col] for e in ev)
+                  if len(ev)!=a["no"+kind] or abs(actual-a[summ])>1e-6 or any(e["group"+kind]!=a["group"] for e in ev):
+                      result["event_mismatches"].append({"id":a["id"],"kind":kind,"events":len(ev),"summary_n":a["no"+kind],"events_h":actual,"summary_h":a[summ]})
+          print("DIAGNOSTIC "+json.dumps(result,default=str))
+          PY
