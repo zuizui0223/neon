@@ -1,0 +1,3709 @@
+{
+  "scope": "Exploratory cage-weighted contrasts from published 2018-19 source labels; pre/post DLW rates and paired mass endpoints are separate. Workbook primary matches only, no filling rejected TEE/FM entries. Phase differences are paired within individual then cage mean; equal sex-food stratum weighting. No equivalence or causal mediation. Nest-temperature torpor is not individual metabolism. Whole winter respirometry has only 12 cages, grouped summaries repeated across four individuals; chamber scaling sensitivity only, not verified units.",
+  "source": {
+    "doi": "10.1016/j.isci.2026.116211",
+    "data": "10.6084/m9.figshare.31429901.v1",
+    "CSV_sha": "168f8b5267abaf4de1e2625c3396d9e49cbeff17ed7af21786c6451b2a17aa5d",
+    "workbook_sha": "9c8b8aa62d31a82a3bfe9832d2137513c1d9bf582f095a74acf25dc17ee118d8"
+  },
+  "audit": {
+    "n_animals": 56,
+    "n_cages": 32,
+    "workbook_date_year_counts": {
+      "2018": 56
+    },
+    "n_workbook_dates_matching_roster": 56,
+    "n_workbook_key_records": 112,
+    "matches": {
+      "prehib|TEE|PRIMARY_UNMATCHED": 6,
+      "prehib|FM|PRIMARY_UNMATCHED": 1,
+      "prehib|FFM|PRIMARY_UNMATCHED": 1,
+      "posthib|TEE|PRIMARY_MATCH": 55,
+      "posthib|FM|PRIMARY_MATCH": 52,
+      "posthib|FFM|PRIMARY_MATCH": 54,
+      "prehib|TEE|PRIMARY_MATCH": 49,
+      "prehib|FM|PRIMARY_MATCH": 55,
+      "prehib|FFM|PRIMARY_MATCH": 55,
+      "posthib|TEE|CSV_MISSING": 1,
+      "prehib|TEE|CSV_MISSING": 1,
+      "posthib|FM|CSV_MISSING": 4,
+      "posthib|FFM|CSV_MISSING": 2
+    },
+    "nonmatching_nonmissing": [
+      {
+        "id": "9406",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 81.40915285,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9406",
+        "phase": "prehib",
+        "field": "FM",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 32.53142701,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9406",
+        "phase": "prehib",
+        "field": "FFM",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 46.96857299,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9839",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 53.48841253,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9909",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 106.2211927,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9913",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 56.97275918,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9947",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 65.75591749,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      },
+      {
+        "id": "9956",
+        "phase": "prehib",
+        "field": "TEE",
+        "status": "PRIMARY_UNMATCHED",
+        "csv": 64.62867163,
+        "n_workbook_candidates": 1,
+        "matched_rows": [],
+        "matched_quality": [],
+        "alternative_match": false
+      }
+    ],
+    "n_TEE_paired_strict": 48,
+    "n_TEE_paired_literal": 54
+  },
+  "strict": {
+    "pre_TEE": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 67.9338846695,
+        "huddling_mean": 57.60629918875,
+        "delta": -10.327585480750002,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 70.9550618375,
+            "huddling": 55.314460595,
+            "huddling_minus_single": -15.640601242499997
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 66.855045408,
+            "huddling": 51.58696700125,
+            "huddling_minus_single": -15.268078406749993
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 72.22477919,
+            "huddling": 60.886723893749995,
+            "huddling_minus_single": -11.338055296250012
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 61.7006522425,
+            "huddling": 62.637045265,
+            "huddling_minus_single": 0.936393022499999
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -15.202406767983245,
+        "loo_delta_range": [
+          -13.631173508458332,
+          -8.708442350958336
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "post_TEE": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 76.52239059825,
+        "huddling_mean": 69.61040792802083,
+        "delta": -6.911982670229165,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 72.862755025,
+            "huddling": 57.434841713750004,
+            "huddling_minus_single": -15.427913311249995
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 62.469031906,
+            "huddling": 62.317903935000004,
+            "huddling_minus_single": -0.15112797099999398
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 105.270055982,
+            "huddling": 95.23329982999999,
+            "huddling_minus_single": -10.03675615200001
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 65.48771948,
+            "huddling": 63.455586233333335,
+            "huddling_minus_single": -2.0321332466666604
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -9.03262772659279,
+        "loo_delta_range": [
+          -8.592709409729167,
+          -3.6741742191041737
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "change_TEE": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 8.588505928750001,
+        "huddling_mean": 12.004108739270833,
+        "delta": 3.4156028105208325,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 1.9076931874999996,
+            "huddling": 2.120381118750001,
+            "huddling_minus_single": 0.2126879312500014
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -4.386013502000002,
+            "huddling": 10.730936933750002,
+            "huddling_minus_single": 15.116950435750002
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 33.045276792,
+            "huddling": 34.34657593625,
+            "huddling_minus_single": 1.3012991442499953
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 3.7870672375000005,
+            "huddling": 0.8185409683333329,
+            "huddling_minus_single": -2.9685262691666674
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          1.3100714220833325,
+          6.168245141562499
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "pre_TEE_mass075": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 2.5094634644430918,
+        "huddling_mean": 2.0806228398997133,
+        "delta": -0.42884062454337846,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 2.7455735142509186,
+            "huddling": 2.044834832882793,
+            "huddling_minus_single": -0.7007386813681253
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 2.580441280518573,
+            "huddling": 1.9153013174331495,
+            "huddling_minus_single": -0.6651399630854233
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 2.537772216272819,
+            "huddling": 2.1906639350581414,
+            "huddling_minus_single": -0.34710828121467774
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 2.174066846730057,
+            "huddling": 2.1716912742247683,
+            "huddling_minus_single": -0.0023755725052887477
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -17.088936763562256,
+        "loo_delta_range": [
+          -0.5416169694414945,
+          -0.3674302443054036
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "post_TEE_mass075": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 3.455446285973171,
+        "huddling_mean": 3.0249630300719725,
+        "delta": -0.4304832559011986,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 3.467131054748565,
+            "huddling": 2.529194699842074,
+            "huddling_minus_single": -0.937936354906491
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 2.9044759259871644,
+            "huddling": 2.8153185387584205,
+            "huddling_minus_single": -0.08915738722874389
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 4.620945815987716,
+            "huddling": 4.149201116150748,
+            "huddling_minus_single": -0.4717446998369681
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 2.8292323471692384,
+            "huddling": 2.6061377655366473,
+            "huddling_minus_single": -0.2230945816325911
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -12.458108744120155,
+        "loo_delta_range": [
+          -0.5251354926780638,
+          -0.26104567892787056
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "pre_mass": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 83.52083333333333,
+        "huddling_mean": 83.40625,
+        "delta": -0.1145833333333286,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 78.83333333333333,
+            "huddling": 81.375,
+            "huddling_minus_single": 2.5416666666666714
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 79.08333333333333,
+            "huddling": 80.8125,
+            "huddling_minus_single": 1.7291666666666714
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 86.5,
+            "huddling": 84.4375,
+            "huddling_minus_single": -2.0625
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 89.66666666666667,
+            "huddling": 87,
+            "huddling_minus_single": -2.6666666666666714
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -0.13719131953104924,
+        "loo_delta_range": [
+          -1.3645833333333286,
+          1.1354166666666714
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 83.52083333333333,
+        "huddling_mean": 83.40625,
+        "delta": -0.1145833333333286,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 78.83333333333333,
+            "huddling": 81.375,
+            "huddling_minus_single": 2.5416666666666714
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 79.08333333333333,
+            "huddling": 80.8125,
+            "huddling_minus_single": 1.7291666666666714
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 86.5,
+            "huddling": 84.4375,
+            "huddling_minus_single": -2.0625
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 89.66666666666667,
+            "huddling": 87,
+            "huddling_minus_single": -2.6666666666666714
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -0.13719131953104924
+      }
+    },
+    "post_mass": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 64.125,
+        "huddling_mean": 65.4375,
+        "delta": 1.3125,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 59.666666666666664,
+            "huddling": 64.6875,
+            "huddling_minus_single": 5.020833333333336
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 61.833333333333336,
+            "huddling": 62.5,
+            "huddling_minus_single": 0.6666666666666643
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 65.83333333333333,
+            "huddling": 65.125,
+            "huddling_minus_single": -0.7083333333333286
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 69.16666666666667,
+            "huddling": 69.4375,
+            "huddling_minus_single": 0.2708333333333286
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": 2.0467836257309857,
+        "loo_delta_range": [
+          0.265625,
+          2.359375
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 64.125,
+        "huddling_mean": 65.4375,
+        "delta": 1.3125,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 59.666666666666664,
+            "huddling": 64.6875,
+            "huddling_minus_single": 5.020833333333336
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 61.833333333333336,
+            "huddling": 62.5,
+            "huddling_minus_single": 0.6666666666666643
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 65.83333333333333,
+            "huddling": 65.125,
+            "huddling_minus_single": -0.7083333333333286
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 69.16666666666667,
+            "huddling": 69.4375,
+            "huddling_minus_single": 0.2708333333333286
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": 2.0467836257309857
+      }
+    },
+    "mass_change": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": -19.395833333333336,
+        "huddling_mean": -17.96875,
+        "delta": 1.4270833333333357,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -19.166666666666668,
+            "huddling": -16.6875,
+            "huddling_minus_single": 2.479166666666668
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -17.25,
+            "huddling": -18.3125,
+            "huddling_minus_single": -1.0625
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -20.666666666666668,
+            "huddling": -19.3125,
+            "huddling_minus_single": 1.3541666666666679
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -20.5,
+            "huddling": -17.5625,
+            "huddling_minus_single": 2.9375
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          0.8802083333333357,
+          1.9739583333333357
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": -19.395833333333336,
+        "huddling_mean": -17.96875,
+        "delta": 1.4270833333333357,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -19.166666666666668,
+            "huddling": -16.6875,
+            "huddling_minus_single": 2.479166666666668
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -17.25,
+            "huddling": -18.3125,
+            "huddling_minus_single": -1.0625
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -20.666666666666668,
+            "huddling": -19.3125,
+            "huddling_minus_single": 1.3541666666666679
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -20.5,
+            "huddling": -17.5625,
+            "huddling_minus_single": 2.9375
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null
+      }
+    },
+    "mass_retention": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 76.73913918620605,
+        "huddling_mean": 78.4516483334013,
+        "delta": 1.7125091471952487,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 75.59739935968582,
+            "huddling": 79.48034839484384,
+            "huddling_minus_single": 3.8829490351580205
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 78.1781913657378,
+            "huddling": 77.3357996679927,
+            "huddling_minus_single": -0.8423916977451
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 76.07787269245948,
+            "huddling": 77.22230594105305,
+            "huddling_minus_single": 1.1444332485935718
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 77.10309332694108,
+            "huddling": 79.76813932971555,
+            "huddling_minus_single": 2.6650460027744742
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": 2.2315980676299807,
+        "loo_delta_range": [
+          1.0386163288784473,
+          2.386401965512036
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 76.73913918620605,
+        "huddling_mean": 78.4516483334013,
+        "delta": 1.7125091471952487,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 75.59739935968582,
+            "huddling": 79.48034839484384,
+            "huddling_minus_single": 3.8829490351580205
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 78.1781913657378,
+            "huddling": 77.3357996679927,
+            "huddling_minus_single": -0.8423916977451
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 76.07787269245948,
+            "huddling": 77.22230594105305,
+            "huddling_minus_single": 1.1444332485935718
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 77.10309332694108,
+            "huddling": 79.76813932971555,
+            "huddling_minus_single": 2.6650460027744742
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": 2.2315980676299807
+      }
+    },
+    "pre_growth": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 44.229166666666664,
+        "huddling_mean": 43.8125,
+        "delta": -0.4166666666666643,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 39.166666666666664,
+            "huddling": 41.1875,
+            "huddling_minus_single": 2.0208333333333357
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 40.416666666666664,
+            "huddling": 42.3125,
+            "huddling_minus_single": 1.8958333333333357
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 48.75,
+            "huddling": 45,
+            "huddling_minus_single": -3.75
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 48.583333333333336,
+            "huddling": 46.75,
+            "huddling_minus_single": -1.8333333333333357
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -0.9420631182289196,
+        "loo_delta_range": [
+          -1.7447916666666643,
+          0.9114583333333357
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 44.229166666666664,
+        "huddling_mean": 43.8125,
+        "delta": -0.4166666666666643,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 39.166666666666664,
+            "huddling": 41.1875,
+            "huddling_minus_single": 2.0208333333333357
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 40.416666666666664,
+            "huddling": 42.3125,
+            "huddling_minus_single": 1.8958333333333357
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 48.75,
+            "huddling": 45,
+            "huddling_minus_single": -3.75
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 48.583333333333336,
+            "huddling": 46.75,
+            "huddling_minus_single": -1.8333333333333357
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -0.9420631182289196
+      }
+    },
+    "torpor_week6_8": {
+      "all_observed_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 17.256481481902778,
+        "huddling_mean": 5.3722222219999995,
+        "delta": -11.884259259902779,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 13.962962963777779,
+            "huddling": 1.288888888875,
+            "huddling_minus_single": -12.674074074902778
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 21.748148149333336,
+            "huddling": 10.755555554166666,
+            "huddling_minus_single": -10.99259259516667
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 2.7962962963333333,
+            "huddling": 0.9194444445,
+            "huddling_minus_single": -1.8768518518333335
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 30.518518518166665,
+            "huddling": 8.525000000458334,
+            "huddling_minus_single": -21.99351851770833
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -68.86838010614181,
+        "loo_delta_range": [
+          -12.904629630377778,
+          -9.943518519311112
+        ],
+        "n_loo": 32
+      },
+      "complete_cages": {
+        "n_cages": 32,
+        "n_animals": 56,
+        "single_mean": 17.256481481902778,
+        "huddling_mean": 5.3722222219999995,
+        "delta": -11.884259259902779,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 13.962962963777779,
+            "huddling": 1.288888888875,
+            "huddling_minus_single": -12.674074074902778
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 21.748148149333336,
+            "huddling": 10.755555554166666,
+            "huddling_minus_single": -10.99259259516667
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 2.7962962963333333,
+            "huddling": 0.9194444445,
+            "huddling_minus_single": -1.8768518518333335
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 30.518518518166665,
+            "huddling": 8.525000000458334,
+            "huddling_minus_single": -21.99351851770833
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -68.86838010614181
+      }
+    },
+    "pre_FM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 51,
+        "single_mean": 38.698208343666664,
+        "huddling_mean": 38.27122146020833,
+        "delta": -0.42698688345833347,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 38.98634336666667,
+            "huddling": 39.54016834125,
+            "huddling_minus_single": 0.5538249745833355
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 34.648478159999996,
+            "huddling": 40.346915249999995,
+            "huddling_minus_single": 5.698437089999999
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 39.461324378,
+            "huddling": 34.841735963333335,
+            "huddling_minus_single": -4.619588414666666
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 41.69668747,
+            "huddling": 38.35606628625,
+            "huddling_minus_single": -3.3406211837500024
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -1.1033763621984716,
+        "loo_delta_range": [
+          -1.5036421918958354,
+          0.6496684249791684
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 28,
+        "n_animals": 46,
+        "single_mean": 38.698208343666664,
+        "huddling_mean": 37.458742388125,
+        "delta": -1.239465955541661,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 38.98634336666667,
+            "huddling": 39.54016834125,
+            "huddling_minus_single": 0.5538249745833355
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 34.648478159999996,
+            "huddling": 37.182624005,
+            "huddling_minus_single": 2.5341458450000047
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 39.461324378,
+            "huddling": 34.75611092,
+            "huddling_minus_single": -4.705213458000003
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 41.69668747,
+            "huddling": 38.35606628625,
+            "huddling_minus_single": -3.3406211837500024
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -3.2029026887610668
+      }
+    },
+    "post_FM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 51,
+        "single_mean": 17.099119259033333,
+        "huddling_mean": 19.46300972925,
+        "delta": 2.363890470216667,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 15.062031325,
+            "huddling": 21.670342625,
+            "huddling_minus_single": 6.6083113
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 17.9591647668,
+            "huddling": 18.23663146125,
+            "huddling_minus_single": 0.2774666944499984
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 15.992363634,
+            "huddling": 17.9715104575,
+            "huddling_minus_single": 1.979146823499999
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 19.382917310333333,
+            "huddling": 19.97355437325,
+            "huddling_minus_single": 0.5906370629166666
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 13.82463292059819,
+        "loo_delta_range": [
+          1.7074730502166666,
+          3.190868361041666
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 28,
+        "n_animals": 46,
+        "single_mean": 17.099119259033333,
+        "huddling_mean": 19.7565139726875,
+        "delta": 2.657394713654167,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 15.062031325,
+            "huddling": 21.670342625,
+            "huddling_minus_single": 6.6083113
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 17.9591647668,
+            "huddling": 19.3945638475,
+            "huddling_minus_single": 1.435399080699998
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 15.992363634,
+            "huddling": 17.987595045,
+            "huddling_minus_single": 1.995231410999999
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 19.382917310333333,
+            "huddling": 19.97355437325,
+            "huddling_minus_single": 0.5906370629166666
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 15.541120413265052
+      }
+    },
+    "change_FM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 51,
+        "single_mean": -21.599089084633334,
+        "huddling_mean": -18.808211730958334,
+        "delta": 2.7908773536750004,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -23.924312041666667,
+            "huddling": -17.86982571625,
+            "huddling_minus_single": 6.0544863254166685
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -16.6893133932,
+            "huddling": -22.110283788750003,
+            "huddling_minus_single": -5.420970395550004
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -23.468960744,
+            "huddling": -16.870225505833332,
+            "huddling_minus_single": 6.598735238166668
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -22.313770159666667,
+            "huddling": -18.382511913000002,
+            "huddling_minus_single": 3.9312582466666655
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          1.6618949273000005,
+          3.9198597800500004
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 28,
+        "n_animals": 46,
+        "single_mean": -21.599089084633334,
+        "huddling_mean": -17.7022284154375,
+        "delta": 3.896860669195835,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -23.924312041666667,
+            "huddling": -17.86982571625,
+            "huddling_minus_single": 6.0544863254166685
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -16.6893133932,
+            "huddling": -17.788060157500002,
+            "huddling_minus_single": -1.098746764300003
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -23.468960744,
+            "huddling": -16.768515875,
+            "huddling_minus_single": 6.700444869000002
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -22.313770159666667,
+            "huddling": -18.382511913000002,
+            "huddling_minus_single": 3.9312582466666655
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null
+      }
+    },
+    "pre_FFM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 53,
+        "single_mean": 48.40179165633333,
+        "huddling_mean": 47.85963291177083,
+        "delta": -0.5421587445624994,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 45.76365663333333,
+            "huddling": 46.02233165875,
+            "huddling_minus_single": 0.25867502541666454
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 45.55152184,
+            "huddling": 43.63483557125,
+            "huddling_minus_single": -1.9166862687499986
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 50.238675622,
+            "huddling": 52.26243070333334,
+            "huddling_minus_single": 2.0237550813333343
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 52.05331253,
+            "huddling": 49.51893371375,
+            "huddling_minus_single": -2.5343788162499976
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -1.12012123107339,
+        "loo_delta_range": [
+          -0.9627938504999918,
+          0.1158287944374976
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 29,
+        "n_animals": 50,
+        "single_mean": 48.40179165633333,
+        "huddling_mean": 47.698747505937504,
+        "delta": -0.7030441503958258,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 45.76365663333333,
+            "huddling": 46.02233165875,
+            "huddling_minus_single": 0.25867502541666454
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 45.55152184,
+            "huddling": 43.63483557125,
+            "huddling_minus_single": -1.9166862687499986
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 50.238675622,
+            "huddling": 51.61888908,
+            "huddling_minus_single": 1.380213458
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 52.05331253,
+            "huddling": 49.51893371375,
+            "huddling_minus_single": -2.5343788162499976
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -1.4525167898486901
+      }
+    },
+    "post_FFM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 53,
+        "single_mean": 46.65921407458333,
+        "huddling_mean": 47.527490219791666,
+        "delta": 0.8682761452083341,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 44.604635341666665,
+            "huddling": 43.017157375,
+            "huddling_minus_single": -1.5874779666666683
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 42.240835234,
+            "huddling": 51.433701668750004,
+            "huddling_minus_single": 9.192866434750002
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 50.007636366,
+            "huddling": 46.19515620916667,
+            "huddling_minus_single": -3.812480156833331
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 49.78374935666667,
+            "huddling": 49.46394562625,
+            "huddling_minus_single": -0.3198037304166661
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 1.860888920718673,
+        "loo_delta_range": [
+          -0.6825402338541693,
+          2.4190925242708374
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 29,
+        "n_animals": 50,
+        "single_mean": 46.65921407458333,
+        "huddling_mean": 47.35680240625,
+        "delta": 0.6975883316666653,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 44.604635341666665,
+            "huddling": 43.017157375,
+            "huddling_minus_single": -1.5874779666666683
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 42.240835234,
+            "huddling": 51.433701668750004,
+            "huddling_minus_single": 9.192866434750002
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 50.007636366,
+            "huddling": 45.512404955,
+            "huddling_minus_single": -4.495231410999999
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 49.78374935666667,
+            "huddling": 49.46394562625,
+            "huddling_minus_single": -0.3198037304166661
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 1.4950708997189421
+      }
+    },
+    "change_FFM": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 53,
+        "single_mean": -1.7425775817499993,
+        "huddling_mean": -0.3321426919791661,
+        "delta": 1.4104348897708332,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -1.1590212916666662,
+            "huddling": -3.0051742837499997,
+            "huddling_minus_single": -1.8461529920833335
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -3.310686606,
+            "huddling": 7.7988660975,
+            "huddling_minus_single": 11.1095527035
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -0.2310392559999997,
+            "huddling": -6.067274494166666,
+            "huddling_minus_single": -5.836235238166666
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -2.2695631733333315,
+            "huddling": -0.05498808749999906,
+            "huddling_minus_single": 2.2145750858333324
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          -0.5610165952291666,
+          3.381886374770833
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 29,
+        "n_animals": 50,
+        "single_mean": -1.7425775817499993,
+        "huddling_mean": -0.3419450996875,
+        "delta": 1.4006324820624994,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -1.1590212916666662,
+            "huddling": -3.0051742837499997,
+            "huddling_minus_single": -1.8461529920833335
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -3.310686606,
+            "huddling": 7.7988660975,
+            "huddling_minus_single": 11.1095527035
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -0.2310392559999997,
+            "huddling": -6.1064841250000015,
+            "huddling_minus_single": -5.875444869000002
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -2.2695631733333315,
+            "huddling": -0.05498808749999906,
+            "huddling_minus_single": 2.2145750858333324
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null
+      }
+    }
+  },
+  "literal_CSV_sensitivity": {
+    "pre_TEE": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 70.247793235625,
+        "huddling_mean": 57.143395475625,
+        "delta": -13.104397759999998,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 70.9550618375,
+            "huddling": 55.314460595,
+            "huddling_minus_single": -15.640601242499997
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 66.48398311166667,
+            "huddling": 51.58696700125,
+            "huddling_minus_single": -14.897016110416672
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 73.75550813333334,
+            "huddling": 60.886723893749995,
+            "huddling_minus_single": -12.868784239583341
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 69.79661985999999,
+            "huddling": 60.78543041249999,
+            "huddling_minus_single": -9.011189447500001
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -18.65453298446722,
+        "loo_delta_range": [
+          -15.491348957500009,
+          -11.283169118000004
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 70.247793235625,
+        "huddling_mean": 57.143395475625,
+        "delta": -13.104397759999998,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 70.9550618375,
+            "huddling": 55.314460595,
+            "huddling_minus_single": -15.640601242499997
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 66.48398311166667,
+            "huddling": 51.58696700125,
+            "huddling_minus_single": -14.897016110416672
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 73.75550813333334,
+            "huddling": 60.886723893749995,
+            "huddling_minus_single": -12.868784239583341
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 69.79661985999999,
+            "huddling": 60.78543041249999,
+            "huddling_minus_single": -9.011189447500001
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -18.65453298446722
+      }
+    },
+    "post_TEE": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 77.89152715291667,
+        "huddling_mean": 69.2151039953125,
+        "delta": -8.676423157604162,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 72.862755025,
+            "huddling": 57.434841713750004,
+            "huddling_minus_single": -15.427913311249995
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 70.28518032166667,
+            "huddling": 62.317903935000004,
+            "huddling_minus_single": -7.9672763866666685
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 102.29820726,
+            "huddling": 95.23329982999999,
+            "huddling_minus_single": -7.064907430000005
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 66.119966005,
+            "huddling": 61.8743705025,
+            "huddling_minus_single": -4.245595502499995
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -11.139110343247738,
+        "loo_delta_range": [
+          -9.872412113104161,
+          -5.937583960604158
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 77.89152715291667,
+        "huddling_mean": 69.2151039953125,
+        "delta": -8.676423157604162,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 72.862755025,
+            "huddling": 57.434841713750004,
+            "huddling_minus_single": -15.427913311249995
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 70.28518032166667,
+            "huddling": 62.317903935000004,
+            "huddling_minus_single": -7.9672763866666685
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 102.29820726,
+            "huddling": 95.23329982999999,
+            "huddling_minus_single": -7.064907430000005
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 66.119966005,
+            "huddling": 61.8743705025,
+            "huddling_minus_single": -4.245595502499995
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": -11.139110343247738
+      }
+    },
+    "change_TEE": {
+      "all_observed_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 7.643733917291668,
+        "huddling_mean": 12.071708519687501,
+        "delta": 4.4279746023958335,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 1.9076931874999996,
+            "huddling": 2.120381118750001,
+            "huddling_minus_single": 0.2126879312500014
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 3.8011972099999993,
+            "huddling": 10.730936933750002,
+            "huddling_minus_single": 6.929739723750002
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 28.54269912666667,
+            "huddling": 34.34657593625,
+            "huddling_minus_single": 5.803876809583329
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -3.676653854999999,
+            "huddling": 1.0889400900000004,
+            "huddling_minus_single": 4.765593944999999
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          2.3224432139583318,
+          6.7841315635625
+        ],
+        "n_loo": 30
+      },
+      "complete_cages": {
+        "n_cages": 30,
+        "n_animals": 54,
+        "single_mean": 7.643733917291668,
+        "huddling_mean": 12.071708519687501,
+        "delta": 4.4279746023958335,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 1.9076931874999996,
+            "huddling": 2.120381118750001,
+            "huddling_minus_single": 0.2126879312500014
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 3.8011972099999993,
+            "huddling": 10.730936933750002,
+            "huddling_minus_single": 6.929739723750002
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 28.54269912666667,
+            "huddling": 34.34657593625,
+            "huddling_minus_single": 5.803876809583329
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -3.676653854999999,
+            "huddling": 1.0889400900000004,
+            "huddling_minus_single": 4.765593944999999
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null
+      }
+    },
+    "change_FM": {
+      "all_observed_cages": {
+        "n_cages": 31,
+        "n_animals": 52,
+        "single_mean": -21.316306544466666,
+        "huddling_mean": -18.808211730958334,
+        "delta": 2.5080948135083325,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -23.924312041666667,
+            "huddling": -17.86982571625,
+            "huddling_minus_single": 6.0544863254166685
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -16.6893133932,
+            "huddling": -22.110283788750003,
+            "huddling_minus_single": -5.420970395550004
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -22.337830583333336,
+            "huddling": -16.870225505833332,
+            "huddling_minus_single": 5.467605077500004
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -22.313770159666667,
+            "huddling": -18.382511913000002,
+            "huddling_minus_single": 3.9312582466666655
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          1.3791123871333326,
+          3.6370772398833324
+        ],
+        "n_loo": 31
+      },
+      "complete_cages": {
+        "n_cages": 29,
+        "n_animals": 47,
+        "single_mean": -21.316306544466666,
+        "huddling_mean": -17.7022284154375,
+        "delta": 3.614078129029167,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -23.924312041666667,
+            "huddling": -17.86982571625,
+            "huddling_minus_single": 6.0544863254166685
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -16.6893133932,
+            "huddling": -17.788060157500002,
+            "huddling_minus_single": -1.098746764300003
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -22.337830583333336,
+            "huddling": -16.768515875,
+            "huddling_minus_single": 5.569314708333337
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -22.313770159666667,
+            "huddling": -18.382511913000002,
+            "huddling_minus_single": 3.9312582466666655
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null
+      }
+    },
+    "change_FFM": {
+      "all_observed_cages": {
+        "n_cages": 31,
+        "n_animals": 54,
+        "single_mean": -1.6420267885833328,
+        "huddling_mean": -0.3321426919791661,
+        "delta": 1.3098840966041667,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -1.1590212916666662,
+            "huddling": -3.0051742837499997,
+            "huddling_minus_single": -1.8461529920833335
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -3.310686606,
+            "huddling": 7.7988660975,
+            "huddling_minus_single": 11.1095527035
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 0.17116391666666667,
+            "huddling": -6.067274494166666,
+            "huddling_minus_single": -6.238438410833333
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -2.2695631733333315,
+            "huddling": -0.05498808749999906,
+            "huddling_minus_single": 2.2145750858333324
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 7
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          -0.6615673883958331,
+          3.281335581604167
+        ],
+        "n_loo": 31
+      },
+      "complete_cages": {
+        "n_cages": 30,
+        "n_animals": 51,
+        "single_mean": -1.6420267885833328,
+        "huddling_mean": -0.3419450996875,
+        "delta": 1.3000816888958329,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -1.1590212916666662,
+            "huddling": -3.0051742837499997,
+            "huddling_minus_single": -1.8461529920833335
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -3.310686606,
+            "huddling": 7.7988660975,
+            "huddling_minus_single": 11.1095527035
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 0.17116391666666667,
+            "huddling": -6.1064841250000015,
+            "huddling_minus_single": -6.2776480416666685
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -2.2695631733333315,
+            "huddling": -0.05498808749999906,
+            "huddling_minus_single": 2.2145750858333324
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 1,
+            "animals": 4
+          },
+          "F|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "M|AL|single": {
+            "cages": 6,
+            "animals": 6
+          },
+          "M|IF|single": {
+            "cages": 6,
+            "animals": 6
+          }
+        },
+        "percent_change": null
+      }
+    }
+  },
+  "strict_TEE_roster": {
+    "pre_mass": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 81.8875,
+        "huddling_mean": 83.80208333333333,
+        "delta": 1.9145833333333258,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 77,
+            "huddling": 81.375,
+            "huddling_minus_single": 4.375
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 77.6,
+            "huddling": 80.8125,
+            "huddling_minus_single": 3.2125000000000057
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 87.2,
+            "huddling": 84.4375,
+            "huddling_minus_single": -2.762500000000003
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 85.75,
+            "huddling": 88.58333333333333,
+            "huddling_minus_single": 2.8333333333333286
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 2.3380654353024832,
+        "loo_delta_range": [
+          0.6645833333333258,
+          3.1645833333333258
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "post_mass": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 62.83125,
+        "huddling_mean": 65.72395833333334,
+        "delta": 2.8927083333333456,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 59,
+            "huddling": 64.6875,
+            "huddling_minus_single": 5.6875
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 60.2,
+            "huddling": 62.5,
+            "huddling_minus_single": 2.299999999999997
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 66,
+            "huddling": 65.125,
+            "huddling_minus_single": -0.875
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 66.125,
+            "huddling": 70.58333333333334,
+            "huddling_minus_single": 4.458333333333343
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": 4.603932491130358,
+        "loo_delta_range": [
+          1.8458333333333456,
+          3.9395833333333456
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "mass_change": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": -19.05625,
+        "huddling_mean": -18.078125,
+        "delta": 0.9781249999999986,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": -18,
+            "huddling": -16.6875,
+            "huddling_minus_single": 1.3125
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": -17.4,
+            "huddling": -18.3125,
+            "huddling_minus_single": -0.9125000000000014
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": -21.2,
+            "huddling": -19.3125,
+            "huddling_minus_single": 1.8874999999999993
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": -19.625,
+            "huddling": -18,
+            "huddling_minus_single": 1.625
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": null,
+        "loo_delta_range": [
+          0.4312499999999986,
+          1.5249999999999986
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    },
+    "torpor_week6_8": {
+      "all_observed_cages": {
+        "n_cages": 26,
+        "n_animals": 48,
+        "single_mean": 19.880000000158333,
+        "huddling_mean": 5.178935184982638,
+        "delta": -14.701064815175695,
+        "strata": [
+          {
+            "sex": "F",
+            "food": "AL",
+            "single": 17.577777779166667,
+            "huddling": 1.288888888875,
+            "huddling_minus_single": -16.288888890291666
+          },
+          {
+            "sex": "F",
+            "food": "IF",
+            "single": 20.813333333866666,
+            "huddling": 10.755555554166666,
+            "huddling_minus_single": -10.0577777797
+          },
+          {
+            "sex": "M",
+            "food": "AL",
+            "single": 3.0844444442666665,
+            "huddling": 0.9194444445,
+            "huddling_minus_single": -2.1649999997666667
+          },
+          {
+            "sex": "M",
+            "food": "IF",
+            "single": 38.04444444333333,
+            "huddling": 7.751851852388889,
+            "huddling_minus_single": -30.292592590944444
+          }
+        ],
+        "cell_support": {
+          "F|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "F|IF|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|AL|huddling": {
+            "cages": 2,
+            "animals": 8
+          },
+          "M|IF|huddling": {
+            "cages": 2,
+            "animals": 6
+          },
+          "F|IF|single": {
+            "cages": 5,
+            "animals": 5
+          },
+          "F|AL|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|IF|single": {
+            "cages": 4,
+            "animals": 4
+          },
+          "M|AL|single": {
+            "cages": 5,
+            "animals": 5
+          }
+        },
+        "percent_change": -73.94901818439943,
+        "loo_delta_range": [
+          -16.24180555573125,
+          -12.093657407953472
+        ],
+        "n_loo": 26
+      },
+      "complete_cages": null
+    }
+  },
+  "respiratory_scaling_sensitivity": [
+    {
+      "phase": "hib-part1",
+      "sex": "F",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0002404713237945,
+        "maxEMR": 3.937311293629906,
+        "meanTMR": 2.088539172083476,
+        "meanEMR": 3.0685600171987213,
+        "totMR": 3.0498275050964403
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5000601178309486,
+        "maxEMR": 0.9843278234074765,
+        "meanTMR": 0.522134793020869,
+        "meanEMR": 0.7671400042996803,
+        "totMR": 0.7624568762741101
+      }
+    },
+    {
+      "phase": "hib-part1",
+      "sex": "F",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0079622890359765,
+        "maxEMR": 4.4937154882716905,
+        "meanTMR": 2.152136203019595,
+        "meanEMR": 3.6018885527519218,
+        "totMR": 2.6631248623651174
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5019905722589941,
+        "maxEMR": 1.1234288720679226,
+        "meanTMR": 0.5380340507548987,
+        "meanEMR": 0.9004721381879804,
+        "totMR": 0.6657812155912793
+      }
+    },
+    {
+      "phase": "hib-part1",
+      "sex": "M",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.027747084100675,
+        "maxEMR": 4.351590697337832,
+        "meanTMR": 1.8613074975997206,
+        "meanEMR": 4.003951783273269,
+        "totMR": 2.405620608899297
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5069367710251688,
+        "maxEMR": 1.087897674334458,
+        "meanTMR": 0.46532687439993015,
+        "meanEMR": 1.0009879458183173,
+        "totMR": 0.6014051522248243
+      }
+    },
+    {
+      "phase": "hib-part1",
+      "sex": "M",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.012419911286348,
+        "maxEMR": 3.48345953173369,
+        "meanTMR": 2.071123139377537,
+        "meanEMR": 2.903893553493778,
+        "totMR": 3.7132850357434153
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.503104977821587,
+        "maxEMR": 0.8708648829334225,
+        "meanTMR": 0.5177807848443843,
+        "meanEMR": 0.7259733883734445,
+        "totMR": 0.9283212589358538
+      }
+    },
+    {
+      "phase": "hib-part2",
+      "sex": "F",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 1.8626149832959589,
+        "maxEMR": 3.848857779191855,
+        "meanTMR": 1.8595297029702973,
+        "meanEMR": 4.461246825709074,
+        "totMR": 2.2529856202778453
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.4656537458239897,
+        "maxEMR": 0.9622144447979637,
+        "meanTMR": 0.4648824257425743,
+        "meanEMR": 1.1153117064272684,
+        "totMR": 0.5632464050694613
+      }
+    },
+    {
+      "phase": "hib-part2",
+      "sex": "F",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 1.979522184300341,
+        "maxEMR": 4.348256016068601,
+        "meanTMR": 2.62819089900111,
+        "meanEMR": 4.505103162390478,
+        "totMR": 3.5094512895079206
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.49488054607508525,
+        "maxEMR": 1.0870640040171502,
+        "meanTMR": 0.6570477247502775,
+        "meanEMR": 1.1262757905976195,
+        "totMR": 0.8773628223769802
+      }
+    },
+    {
+      "phase": "hib-part2",
+      "sex": "M",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0181997048696503,
+        "maxEMR": 2.9152272369432533,
+        "meanTMR": 2.4383561643835616,
+        "meanEMR": 3.7427346355407343,
+        "totMR": 4.010913829613943
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5045499262174126,
+        "maxEMR": 0.7288068092358133,
+        "meanTMR": 0.6095890410958904,
+        "meanEMR": 0.9356836588851836,
+        "totMR": 1.0027284574034858
+      }
+    },
+    {
+      "phase": "hib-part2",
+      "sex": "M",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0089463220675943,
+        "maxEMR": 2.74446293215012,
+        "meanTMR": 1.807817589576547,
+        "meanEMR": 3.171206426033675,
+        "totMR": 3.1364107883817423
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5022365805168986,
+        "maxEMR": 0.68611573303753,
+        "meanTMR": 0.45195439739413673,
+        "meanEMR": 0.7928016065084188,
+        "totMR": 0.7841026970954356
+      }
+    },
+    {
+      "phase": "hib-full",
+      "sex": "F",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 1.949207850555687,
+        "maxEMR": 3.908250907725053,
+        "meanTMR": 2.0189753320683113,
+        "meanEMR": 3.427622841965472,
+        "totMR": 2.821373149352011
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.4873019626389217,
+        "maxEMR": 0.9770627269312633,
+        "meanTMR": 0.5047438330170778,
+        "meanEMR": 0.856905710491368,
+        "totMR": 0.7053432873380028
+      }
+    },
+    {
+      "phase": "hib-full",
+      "sex": "F",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 1.9984378051161884,
+        "maxEMR": 4.4470299605977255,
+        "meanTMR": 2.2600896860986546,
+        "meanEMR": 3.897803011602074,
+        "totMR": 2.887147716229349
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.4996094512790471,
+        "maxEMR": 1.1117574901494314,
+        "meanTMR": 0.5650224215246636,
+        "meanEMR": 0.9744507529005185,
+        "totMR": 0.7217869290573372
+      }
+    },
+    {
+      "phase": "hib-full",
+      "sex": "M",
+      "food": "AL",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0231014991398375,
+        "maxEMR": 3.5620863118877417,
+        "meanTMR": 2.104733131923464,
+        "meanEMR": 3.8740762931895345,
+        "totMR": 3.12974799794284
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5057753747849594,
+        "maxEMR": 0.8905215779719354,
+        "meanTMR": 0.526183282980866,
+        "meanEMR": 0.9685190732973836,
+        "totMR": 0.78243699948571
+      }
+    },
+    {
+      "phase": "hib-full",
+      "sex": "M",
+      "food": "IF",
+      "n_single_cages": 2,
+      "n_grouped_cages": 1,
+      "ratio_group_raw_to_single": {
+        "minTMR": 2.0111881188118814,
+        "maxEMR": 3.0836334533813528,
+        "meanTMR": 1.966189856957087,
+        "meanEMR": 3.035701589558682,
+        "totMR": 3.467850446674755
+      },
+      "ratio_if_chamber_total_divided_by_4": {
+        "minTMR": 0.5027970297029704,
+        "maxEMR": 0.7709083633453382,
+        "meanTMR": 0.49154746423927176,
+        "meanEMR": 0.7589253973896705,
+        "totMR": 0.8669626116686887
+      }
+    }
+  ],
+  "derived": {
+    "pre_TEE_delta": -10.327585480750002,
+    "pre_TEE_relative_change": -15.202406767983245,
+    "post_TEE_delta": -6.911982670229165,
+    "post_TEE_relative_change": -9.03262772659279,
+    "pre_TEE_strata_lower": 3,
+    "post_TEE_strata_lower": 4,
+    "pre_TEE_literal_percent_change": -18.65453298446722,
+    "mass_retention_delta_pp": 1.7125091471952487,
+    "FM_loss_relative_reduction": 0.12921273405277867,
+    "resp_hibfull_mean_ratio_if_chamber_total_divided_by_4": {
+      "minTMR": 0.4988709546014747,
+      "maxEMR": 0.9375625395994921,
+      "meanTMR": 0.5218742504404698,
+      "meanEMR": 0.8897002335197352,
+      "totMR": 0.7691324568874346
+    }
+  },
+  "interpretation": "Primary TEE strict paired roster of 48 individuals across 26 cages excludes six nonmatching prehib measurements and two with missing pre/post values from source-literal complete roster of 54. Exact workbook primary matches do not establish measurement validity; quality notes preserved, no alternative TEE replacements, selective missingness possible. No complete-cage factorial sensitivity possible for strict TEE because male IF grouped cell contains no all-four-matched cage. Original article claims DLW in 2019–20; CSV labels and all 56 dated workbook prehib IDs support 2018. Preserve discrepancy, do not edit source or claim author confirmed correction. Prehib TEE lower in three of four sex x diet strata; male IF +0.94, literal CSV gives -9.01. This means previous male-specific torpor response does not establish male-specific energy buffering. Torpor time weeks 6–8 is not necessarily simultaneous with DLW period. Group-level descriptive concurrence, not mediation, equivalence, new independent experiment, or survival effect. Fat mass (51 paired primary matches) differs from FFM (53); no cross-endpoint sum/balance or conversion to whole-winter energy; abnormal FFM and hydration remain possible. Respiratory values repeated for four cage mates, deduplicated to 12 cages; per-capita divide-by-4 only conditional on aggregate chamber scale. No confirmed unit/calibration for raw MR columns, no inference from absolute values. Article already reports TEE and fat-mass differences. Added value is source reconciliation, matched cohort weighting, sensitivity, and scope limits; no new ecological principle claimed.",
+  "provenance": {
+    "source_run": 46813107095,
+    "source_audit_run": 46818879799,
+    "previous_cage_run": 46813671741,
+    "analysis_commit": "42bd395e4f51c310524a62180a11d94fc7ba0af9",
+    "workflow_commit": "d5a5bcda9c7b8cfac3fcec186dccc0b90454f73e",
+    "run": 46819158987,
+    "job": 143248250964,
+    "conclusion": "success",
+    "artifacts": [
+      {
+        "id": 15573709237,
+        "name": "dormouse-energetic-substitution-v1",
+        "digest": "sha256:aed76a6eb08ab583f99b4d7821cbe1c151ebc6ecc39c6f92fd39505affdf0412"
+      }
+    ],
+    "receipt_origin": "parsed compact completed stdout; full receipt in provider artifact; ZIP not independently downloaded"
+  }
+}
