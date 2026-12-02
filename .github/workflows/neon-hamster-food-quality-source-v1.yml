@@ -1,0 +1,36 @@
+name: Hamster food quality and torpor source V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-hamster-food-quality-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python -m pip install openpyxl
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u,pathlib,hashlib,zipfile,io,json,openpyxl
+          p=pathlib.Path("build")
+          url="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0185913.s001&type=supplementary"
+          with u.urlopen(url,timeout=30) as r:b=r.read(10_000_001)
+          assert len(b)<=10_000_000 and zipfile.is_zipfile(io.BytesIO(b))
+          (p/"siutz_2017_s001.xlsx").write_bytes(b)
+          book=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+          rep={"source":url,"sha256":hashlib.sha256(b).hexdigest(),"bytes":len(b),"sheets":[]}
+          for sh in book:
+              sh.reset_dimensions()
+              rr=list(sh.values)
+              rep["sheets"].append({"name":sh.title,"rows":len(rr),"columns":max(map(len,rr),default=0),"first_rows":[list(r)[:65] for r in rr[:8]],"last_rows":[list(r)[:65] for r in rr[-3:]]})
+          book.close()
+          (p/"receipt.json").write_text(json.dumps(rep,indent=2,default=str,ensure_ascii=True));print("RECEIPT "+json.dumps(rep,default=str,ensure_ascii=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hamster-food-quality-source-v1
+          path: build/
+          if-no-files-found: error
