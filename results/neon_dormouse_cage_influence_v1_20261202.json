@@ -1,0 +1,42 @@
+{
+  "scope": "Influence diagnostics of same 2018 study and primary weeks 6-8, not uncertainty intervals or independent replication. Grouped cells only two cages each.",
+  "results": {
+    "F": {
+      "full": -1.6814814797361088,
+      "loo_n": 16,
+      "loo_range": [
+        -4.442962961202776,
+        1.9303703715083365
+      ],
+      "loo_positive": 4,
+      "one_grouped_cage_each_n": 4,
+      "one_grouped_cage_each_range": [
+        -3.859259258611109,
+        0.49629629913888973
+      ],
+      "one_grouped_cage_each_positive": 1
+    },
+    "M": {
+      "full": 20.116666665874998,
+      "loo_n": 16,
+      "loo_range": [
+        12.353703703508332,
+        24.198148147774997
+      ],
+      "loo_positive": 16,
+      "one_grouped_cage_each_n": 4,
+      "one_grouped_cage_each_range": [
+        16.955555553916664,
+        23.277777777833332
+      ],
+      "one_grouped_cage_each_positive": 4
+    }
+  },
+  "provenance": {
+    "source_run": 46813671741,
+    "run": 46813816135,
+    "job": 143230360539,
+    "workflow_commit": "b47edd52ad1bdc51e33a3852fc7d9d6f1218f077",
+    "receipt_origin": "parsed completed stdout"
+  }
+}
