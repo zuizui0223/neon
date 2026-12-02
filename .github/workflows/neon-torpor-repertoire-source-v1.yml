@@ -1,0 +1,53 @@
+name: Torpor repertoire source gate V1
+on:
+  push:
+    branches: [analysis/rodent-hoarding-macro-v1-20261129]
+    paths: ['.github/workflows/neon-torpor-repertoire-source-v1.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: python -m pip install openpyxl
+      - run: |
+          mkdir -p build
+          python - <<'PY'
+          import urllib.request as u, pathlib, json, hashlib, io, openpyxl, zipfile
+          root=pathlib.Path('build')
+          def get(url,cap):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'NEON public ecology research'}),timeout=25) as r:b=r.read(cap+1)
+              assert len(b)<=cap
+              return b
+          ver=json.loads(get('https://api.figshare.com/v2/articles/23310731/versions',500000))
+          v=max(x['version'] for x in ver)
+          raw=get(f'https://api.figshare.com/v2/articles/23310731/versions/{v}',2000000)
+          d=json.loads(raw);(root/'metadata.json').write_bytes(raw)
+          r={'title':d['title'],'doi':d['doi'],'version':v,'license':d.get('license'),'description':d.get('description'),'files':[]}
+          for f in d['files']:
+              x={'id':f['id'],'name':f['name'],'size':f['size']};r['files'].append(x)
+              try:
+                  assert 0<f['size']<=2000000
+                  b=get(f.get('downloadUrl') or f['download_url'],2000000)
+                  assert len(b)==f['size']
+                  md5=f.get('computed_md5') or f.get('supplied_md5')
+                  if md5:assert hashlib.md5(b).hexdigest()==md5
+                  p=root/(str(f['id'])+'_'+pathlib.Path(f['name']).name);p.write_bytes(b)
+                  x.update(status='GO',sha256=hashlib.sha256(b).hexdigest())
+                  if p.suffix.lower()=='.xlsx':
+                      w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+                      x['sheets']=[]
+                      for sh in w:
+                          sh.reset_dimensions()
+                          rr=list(sh.values)
+                          x['sheets'].append({'name':sh.title,'rows':len(rr),'cols':max(map(len,rr),default=0),'head':[list(z) for z in rr[:8]],'tail':[list(z) for z in rr[-4:]]})
+                      w.close()
+              except Exception as e:x.update(status='STOP',error=str(e))
+          (root/'receipt.json').write_text(json.dumps(r,indent=2,default=str,ensure_ascii=True));print('RECEIPT '+json.dumps(r,default=str,ensure_ascii=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: torpor-repertoire-source-v1
+          path: build/
+          if-no-files-found: error
